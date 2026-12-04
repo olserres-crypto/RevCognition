@@ -556,7 +556,7 @@
     "eyebrow": "Politique de confidentialité",
     "heading": "Nous traitons vos données comme nous aimerions que l'on traite les nôtres.",
     "intro": "Un texte en langage clair. Si vous avez besoin de la version juridique complète ou souhaitez exercer l'un de vos droits, écrivez-nous à <email>privacy@revcognition.com</email>.",
-    "version": "Version 2.4 · 17 novembre 2026",
+    "version": "Version 2.5 · 4 décembre 2026",
     "backLink": "← Retour à l'accueil",
     "sections": [
       {
@@ -576,8 +576,12 @@
             "body": "(traitées par Stripe, non stockées par nous) : pour exécuter le paiement des packs souscrits depuis l'application."
           },
           {
-            "label": "Données de contact commercial",
-            "body": "collectées lors de la prospection : traitées sur la base de l'intérêt légitime dans les communications B2B, toujours avec une option de désinscription immédiate dans chaque message envoyé."
+            "label": "Base de contacts professionnels.",
+            "body": "Nous tenons une base de contacts professionnels : nom, fonction, entreprise, adresse e-mail professionnelle, profil professionnel public et langue. Nous la constituons à partir de fournisseurs spécialisés en données professionnelles et de sources publiques, comme le site de votre entreprise, des profils professionnels publics, des registres d'entreprises et la presse. Nous ne collectons pas de données relatives à votre vie privée ni de données sensibles. Cette base permet aux entreprises clientes de la plateforme d'écrire à des professionnels dont la fonction correspond à ce qu'elles proposent. Si vous avez reçu un e-mail, l'entreprise qui vous écrit est responsable de ce contact, et RevCognition est responsable de la base."
+          },
+          {
+            "label": "Mesure des e-mails.",
+            "body": "Les e-mails envoyés avec la plateforme peuvent enregistrer si l'on clique sur un lien et, selon le pays du destinataire, si le message est ouvert. Cela sert à ne pas relancer les personnes qui ne montrent pas d'intérêt et à préserver la qualité des envois."
           },
           {
             "label": "Visites de ce site",
@@ -641,19 +645,28 @@
             "body": "— outils de réservation de rendez-vous et de messagerie, pour vous prévenir quand un prospect répond."
           }
         ],
-        "outro": "Si vous voulez savoir quel prestataire précis se trouve derrière une catégorie, écrivez-nous à <email>privacy@revcognition.com</email> et nous vous le dirons. Nous ne vendons pas de données à des tiers, nous ne les utilisons pas pour entraîner des modèles généralistes et nous ne les partageons pas avec des annonceurs."
+        "outro": "Si vous voulez savoir quel prestataire précis se trouve derrière une catégorie, écrivez-nous à <email>privacy@revcognition.com</email> et nous vous le dirons. Nous ne vendons pas de données à des tiers, nous ne les utilisons pas pour entraîner des modèles généralistes et nous ne les partageons pas avec des annonceurs. Lorsqu'un prestataire traite des données en dehors de l'Espace économique européen, le transfert est encadré par le Cadre de protection des données UE-États-Unis, si le prestataire est certifié, ou par les clauses contractuelles types de la Commission européenne. Vous pouvez nous en demander le détail à <email>privacy@revcognition.com</email>."
       },
       {
         "heading": "Contenu généré par IA",
-        "body": "Les messages de prospection sont rédigés par un modèle d'IA à partir du site du client et de signaux publics sur l'entreprise destinataire. Le client les relit et les approuve avant leur envoi."
+        "body": "Les messages de prospection sont rédigés par un modèle d'IA à partir du site du client et de signaux publics sur l'entreprise destinataire. Par défaut, le client relit et approuve les messages avant leur envoi."
       },
       {
         "heading": "Combien de temps nous les conservons",
-        "body": "Le minimum nécessaire. Les demandes d'analyse sont archivées pendant 12 mois afin de pouvoir répondre à d'éventuelles questions ultérieures. Les données fiscales liées aux paiements sont conservées pendant la durée légale comptable."
+        "body": "Le minimum nécessaire. Les demandes d'analyse sont archivées pendant 12 mois afin de pouvoir répondre à d'éventuelles questions ultérieures. Les données fiscales liées aux paiements sont conservées pendant la durée légale comptable.",
+        "paragraphs": [
+          "<strong>Contacts professionnels :</strong> avant de vous écrire, nous vérifions que vos données professionnelles sont toujours à jour. Dans tous les cas, nous les supprimons 36 mois après les avoir obtenues ou après votre dernière interaction avec un e-mail (une réponse ou un clic).",
+          "<strong>Si vous vous désinscrivez ou vous opposez :</strong> nous ne conservons que la donnée minimale nécessaire pour ne plus vous écrire."
+        ]
       },
       {
         "heading": "Vos droits",
-        "body": "Accès, rectification, effacement, opposition, limitation et portabilité. Pour ne plus recevoir d'emails, il suffit d'utiliser le <optOutLink>formulaire de désinscription</optOutLink>. Pour exercer l'un d'eux, il suffit d'écrire à <rightsEmail>privacy@revcognition.com</rightsEmail>. Nous répondons en moins de 30 jours. Si vous estimez que nous n'avons pas agi correctement, vous pouvez déposer une réclamation auprès de l'Agence espagnole de protection des données (<aepd>aepd.es</aepd>)."
+        "body": "Accès, rectification, effacement, opposition, limitation et portabilité. Pour ne plus recevoir d'emails, il suffit d'utiliser le <optOutLink>formulaire de désinscription</optOutLink>. Pour exercer l'un d'eux, il suffit d'écrire à <rightsEmail>privacy@revcognition.com</rightsEmail>. Nous répondons en moins de 30 jours.",
+        "paragraphs": [
+          "Sur demande, nous vous indiquerons quelles données nous détenons à votre sujet, de quelle source précise elles proviennent et à quel type de destinataires elles ont été communiquées.",
+          "<strong>Deux façons de vous désinscrire.</strong> Le lien de désinscription d'un e-mail s'applique à l'entreprise qui vous a écrit. Pour ne plus recevoir d'e-mails d'aucune entreprise via RevCognition, utilisez le <optOutLink>formulaire de désinscription</optOutLink>.",
+          "Vous pouvez introduire une réclamation auprès de l'Agencia Española de Protección de Datos (<aepd>aepd.es</aepd>) ou de l'autorité de protection des données de votre pays ; en France, la CNIL (cnil.fr)."
+        ]
       },
       {
         "heading": "Cookies",
@@ -715,7 +728,7 @@
           },
           {
             "label": "E-mail :",
-            "body": "<email>olivier.serres@revcognition.com</email>"
+            "body": "<email>privacy@revcognition.com</email>"
           },
           {
             "label": "Registre :",

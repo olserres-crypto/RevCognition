@@ -556,7 +556,7 @@
     "eyebrow": "Política de privacidad",
     "heading": "Tratamos tus datos como nos gustaría que trataran los nuestros.",
     "intro": "Texto en lenguaje claro. Si necesitas la versión legal completa o quieres ejercer cualquiera de tus derechos, escríbenos a <email>privacy@revcognition.com</email>.",
-    "version": "Versión 2.4 · 17 de noviembre de 2026",
+    "version": "Versión 2.5 · 4 de diciembre de 2026",
     "backLink": "← Volver al inicio",
     "sections": [
       {
@@ -576,8 +576,12 @@
             "body": "(procesados por Stripe, no almacenados por nosotros): para ejecutar el pago de los packs contratados desde la app."
           },
           {
-            "label": "Datos de contacto comercial",
-            "body": "recogidos durante la prospección: tratados conforme al interés legítimo en comunicaciones B2B y siempre con opción inmediata de baja en cada mensaje enviado."
+            "label": "Base de contactos profesionales.",
+            "body": "Mantenemos una base de contactos profesionales: nombre, cargo, empresa, correo electrónico profesional, perfil profesional público e idioma. La formamos con datos de proveedores especializados en datos profesionales y con fuentes públicas, como la web de tu empresa, perfiles profesionales públicos, registros de empresas y prensa. No recogemos datos de tu vida privada ni datos sensibles. Esta base permite que las empresas clientes de la plataforma escriban a profesionales cuyo puesto encaja con lo que ofrecen. Si has recibido un correo, la empresa que te escribe es la responsable de ese contacto, y RevCognition es la responsable de la base."
+          },
+          {
+            "label": "Medición de los correos.",
+            "body": "Los correos enviados con la plataforma pueden registrar si se hace clic en un enlace y, según el país del destinatario, si se abre el mensaje. Sirve para no insistir a quien no muestra interés y para cuidar la calidad de los envíos."
           },
           {
             "label": "Visitas a esta web",
@@ -641,19 +645,28 @@
             "body": "— herramientas de reserva de reuniones y de mensajería, para avisarte cuando un prospecto responde."
           }
         ],
-        "outro": "Si quieres saber qué proveedor concreto hay detrás de una categoría, escríbenos a <email>privacy@revcognition.com</email> y te lo decimos. No vendemos datos a terceros, no los usamos para entrenar modelos generales y no los compartimos con anunciantes."
+        "outro": "Si quieres saber qué proveedor concreto hay detrás de una categoría, escríbenos a <email>privacy@revcognition.com</email> y te lo decimos. No vendemos datos a terceros, no los usamos para entrenar modelos generales y no los compartimos con anunciantes. Cuando un proveedor trata datos fuera del Espacio Económico Europeo, la transferencia se ampara en el Marco de Privacidad de Datos UE-EE. UU., si el proveedor está certificado, o en las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos el detalle en <email>privacy@revcognition.com</email>."
       },
       {
         "heading": "Contenido generado por IA",
-        "body": "Los mensajes de prospección los redacta un modelo de IA a partir de la web del cliente y de señales públicas de la empresa destinataria. El cliente los revisa y los aprueba antes de que se envíen."
+        "body": "Los mensajes de prospección los redacta un modelo de IA a partir de la web del cliente y de señales públicas de la empresa destinataria. Por defecto, el cliente revisa y aprueba los mensajes antes de enviarlos."
       },
       {
         "heading": "Cuánto tiempo los conservamos",
-        "body": "El mínimo necesario. Las solicitudes de análisis se archivan durante 12 meses para poder responder a posibles dudas posteriores. Los datos fiscales asociados a pagos se conservan durante el plazo legal contable."
+        "body": "El mínimo necesario. Las solicitudes de análisis se archivan durante 12 meses para poder responder a posibles dudas posteriores. Los datos fiscales asociados a pagos se conservan durante el plazo legal contable.",
+        "paragraphs": [
+          "<strong>Contactos profesionales:</strong> antes de escribirte comprobamos que tus datos profesionales siguen vigentes. En todo caso, los eliminamos a los 36 meses de haberlos obtenido o de tu última interacción con un correo (una respuesta o un clic).",
+          "<strong>Si te das de baja o te opones:</strong> conservamos solo el dato mínimo necesario para no volver a escribirte."
+        ]
       },
       {
         "heading": "Tus derechos",
-        "body": "Acceso, rectificación, supresión, oposición, limitación y portabilidad. Para dejar de recibir correos basta con el <optOutLink>formulario de baja</optOutLink>. Ejercer cualquiera de ellos es tan sencillo como escribir a <rightsEmail>privacy@revcognition.com</rightsEmail>. Respondemos en menos de 30 días. Si crees que no lo hemos hecho bien, puedes presentar reclamación ante la Agencia Española de Protección de Datos (<aepd>aepd.es</aepd>)."
+        "body": "Acceso, rectificación, supresión, oposición, limitación y portabilidad. Para dejar de recibir correos basta con el <optOutLink>formulario de baja</optOutLink>. Ejercer cualquiera de ellos es tan sencillo como escribir a <rightsEmail>privacy@revcognition.com</rightsEmail>. Respondemos en menos de 30 días.",
+        "paragraphs": [
+          "Si nos lo pides, te diremos qué datos tuyos tenemos, de qué fuente concreta proceden y a qué tipo de destinatarios se han facilitado.",
+          "<strong>Dos formas de darte de baja.</strong> El enlace de baja de un correo se aplica a la empresa que te escribió. Para no recibir correos de ninguna empresa a través de RevCognition, usa el <optOutLink>formulario de baja</optOutLink>.",
+          "Puedes reclamar ante la Agencia Española de Protección de Datos (<aepd>aepd.es</aepd>) o ante la autoridad de protección de datos de tu país; en Francia, la CNIL (cnil.fr)."
+        ]
       },
       {
         "heading": "Cookies",
@@ -715,7 +728,7 @@
           },
           {
             "label": "Correo electrónico:",
-            "body": "<email>olivier.serres@revcognition.com</email>"
+            "body": "<email>privacy@revcognition.com</email>"
           },
           {
             "label": "Registro:",
