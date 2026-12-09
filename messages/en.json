@@ -198,6 +198,10 @@
         "description": "Your sending domain shows a page with your logo, your colours and a contact form, written from your profile. Visitors know who's writing to them; if they fill in the form or reply with interest, the sequence pauses and we tell you right away."
       },
       {
+        "title": "You decide how each interested lead is handled",
+        "description": "Every reply reaches the app already classified and we notify you by email and Telegram so you can answer it yourself; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit. If you prefer, your emails lead to a personalised page we generate for each contact."
+      },
+      {
         "title": "Bring your own contacts",
         "description": "Already have a list? Upload it as CSV and it enters the same personalization and sending machinery as automatic search."
       },
@@ -290,6 +294,7 @@
       "sections": {
         "setup": "Getting started",
         "diaADia": "Day to day",
+        "clientes": "Your leads",
         "motor": "The engine",
         "entregabilidad": "Deliverability",
         "faq": "FAQ"
@@ -356,6 +361,30 @@
           "body": "Not per seat, not a subscription. Top up credits whenever you want, securely with Stripe."
         }
       ]
+    },
+    "clientes": {
+      "eyebrow": "When someone replies",
+      "title": "Handle every interested lead your way, with nothing to set up.",
+      "intro": "We alert you to each reply so you answer it yourself, let them book your calendar or have them write to you through a form: you choose, and RevCognition prepares it from what your website already offers.",
+      "depth": [
+        {
+          "title": "We notify you of every reply",
+          "body": "Every reply reaches the app already classified and we notify you by email and Telegram so you can answer it yourself. You see the conversation with each contact in one place, even though your emails go out from several mailboxes."
+        },
+        {
+          "title": "Calendar included, with Cal.com",
+          "body": "If you already use a booking tool, you connect it. If not, RevCognition includes one with Cal.com. Whoever wants to talk to you picks a slot without trading emails and, once they book, their sequence pauses."
+        },
+        {
+          "title": "Forms built from your website",
+          "body": "We read what your website offers and prepare the form with the questions that fit your service. You review it and change fields and wording whenever you like. If someone fills it in, we let you know and their sequence pauses."
+        },
+        {
+          "title": "A personalised capture page, if you want one",
+          "body": "If you would rather your emails lead to a page, we generate it with your website's colours and logo, and each contact sees it with their own details and the form. We show you a draft and you edit it as you like. It is one option: your emails can also ask for a reply or a meeting."
+        }
+      ],
+      "oneLiners": []
     },
     "motor": {
       "eyebrow": "The engine",
@@ -572,6 +601,16 @@
           }
         ],
         "statusLabel": "Reply classified · Interested"
+      },
+      "clientes": {
+        "title": "Replies",
+        "metaText": "Interested",
+        "fromLabel": "From:",
+        "fromValue": "Marta Gil · Prado Advisory",
+        "body": "Thanks for getting in touch. We're interested: shall we look at it Thursday morning?",
+        "calendarLabel": "Calendar",
+        "calendarValue": "Cal.com · connected",
+        "reply": "Alert by email and Telegram"
       }
     }
   },
@@ -698,28 +737,28 @@
     ]
   },
   "trust": {
-    "eyebrow": "Trust and compliance",
-    "heading": "What your legal team will ask, answered briefly.",
-    "intro": "Four statements you can check. The detail, by category of recipient, is in the privacy policy.",
+    "eyebrow": "Compliance and privacy",
+    "heading": "What your legal team will want to know, in four answers.",
+    "intro": "Every answer can be checked; the detail by category of recipient is in the privacy policy.",
     "items": [
       {
-        "title": "Platform hosted in the European Union",
-        "body": "The platform and its database run on a Hetzner server in Nuremberg (Germany), and your account emails are sent from our email provider's European region (Ireland). Some providers, such as the AI and sign-in providers, are in the US: we set this out by category in the <privacyLink>privacy policy</privacyLink>."
+        "title": "The platform is hosted in the European Union",
+        "body": "The platform and its database run on a Hetzner server in Nuremberg (Germany). Your account's emails are sent from our email provider's European region, in Ireland. Some providers, such as the AI and sign-in providers, are in the US; we list them by category in the <privacyLink>privacy policy</privacyLink>."
       },
       {
-        "title": "Legal basis: legitimate interest, business to business only",
-        "body": "We only write to professionals, about their company's business. The legal basis is legitimate interest under Article 6(1)(f) GDPR, documented in the <privacyLink>privacy policy</privacyLink>."
+        "title": "We write to businesses, under legitimate interest",
+        "body": "We only write to professionals, about their company's business. The legal basis is legitimate interest (Article 6(1)(f) GDPR), documented in the <privacyLink>privacy policy</privacyLink>."
       },
       {
-        "title": "Unsubscribe in every email",
+        "title": "Every email lets people unsubscribe",
         "body": "Every email sent from RevCognition includes a way to unsubscribe."
       },
       {
-        "title": "AI-generated content, and we say so",
-        "body": "The emails are drafted by an AI from your website and from each company's public signals. You review and approve them before they go out."
+        "title": "AI drafts; you approve before sending",
+        "body": "An AI writes the drafts from your website and from each company's public signals. You review and approve them before they go out; if one day you would rather delegate, you can switch approval off."
       }
     ],
-    "footnote": "Retention periods, data processors and how to exercise your rights: <privacyLink>privacy policy</privacyLink>."
+    "footnote": "Retention periods, data processors and how to exercise your rights: see the <privacyLink>privacy policy</privacyLink>."
   },
   "legal": {
     "metaTitle": "Legal notice — RevCognition",

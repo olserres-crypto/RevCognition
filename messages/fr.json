@@ -198,6 +198,10 @@
         "description": "Votre domaine d'envoi affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
       },
       {
+        "title": "Vous choisissez comment traiter chaque prospect intéressé",
+        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez, vos e-mails mènent à une page personnalisée que nous générons pour chaque contact."
+      },
+      {
         "title": "Apportez vos propres contacts",
         "description": "Vous avez déjà une liste ? Importez-la en CSV et elle entre dans la même mécanique de personnalisation et d'envoi que la recherche automatique."
       },
@@ -290,6 +294,7 @@
       "sections": {
         "setup": "Mise en route",
         "diaADia": "Le quotidien",
+        "clientes": "Vos prospects",
         "motor": "Le moteur",
         "entregabilidad": "Délivrabilité",
         "faq": "Questions"
@@ -356,6 +361,30 @@
           "body": "Pas par poste ni par abonnement. Rechargez vos crédits quand vous voulez, en toute sécurité avec Stripe."
         }
       ]
+    },
+    "clientes": {
+      "eyebrow": "Quand quelqu'un répond",
+      "title": "Traitez chaque prospect intéressé à votre façon, sans rien monter.",
+      "intro": "Vous prévenir de chaque réponse pour que vous y répondiez, le laisser réserver dans votre agenda ou lui proposer un formulaire : vous choisissez, et RevCognition le prépare à partir de ce que votre site propose déjà.",
+      "depth": [
+        {
+          "title": "Nous vous prévenons de chaque réponse",
+          "body": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même. Vous voyez la conversation avec chaque contact au même endroit, même si vos e-mails partent de plusieurs boîtes."
+        },
+        {
+          "title": "Agenda inclus, avec Cal.com",
+          "body": "Si vous utilisez déjà un outil de prise de rendez-vous, vous le connectez. Sinon, RevCognition en inclut un avec Cal.com. Qui veut vous parler choisit un créneau sans échanger d'e-mails et, dès qu'il réserve, sa séquence se met en pause."
+        },
+        {
+          "title": "Des formulaires construits à partir de votre site",
+          "body": "Nous lisons ce que propose votre site et préparons le formulaire avec les questions adaptées à votre service. Vous le relisez et modifiez champs et textes quand vous voulez. Si quelqu'un le remplit, nous vous prévenons et sa séquence se met en pause."
+        },
+        {
+          "title": "Une page de capture personnalisée, si vous la voulez",
+          "body": "Si vous préférez que vos e-mails mènent à une page, nous la générons avec les couleurs et le logo de votre site, et chaque contact la voit avec ses propres données et le formulaire. Nous vous montrons une proposition que vous modifiez à votre goût. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
+        }
+      ],
+      "oneLiners": []
     },
     "motor": {
       "eyebrow": "Le moteur",
@@ -572,6 +601,16 @@
           }
         ],
         "statusLabel": "Réponse classée · Intéressé"
+      },
+      "clientes": {
+        "title": "Réponses",
+        "metaText": "Intéressé",
+        "fromLabel": "De :",
+        "fromValue": "Marta Gil · Cabinet Prado",
+        "body": "Merci pour votre message. Cela nous intéresse : on en parle jeudi matin ?",
+        "calendarLabel": "Agenda",
+        "calendarValue": "Cal.com · connecté",
+        "reply": "Alerte par e-mail et Telegram"
       }
     }
   },
@@ -698,28 +737,28 @@
     ]
   },
   "trust": {
-    "eyebrow": "Confiance et conformité",
-    "heading": "Ce que votre service juridique va demander, en bref.",
-    "intro": "Quatre affirmations que vous pouvez vérifier. Le détail, par catégories de destinataires, figure dans la politique de confidentialité.",
+    "eyebrow": "Conformité et confidentialité",
+    "heading": "Ce que votre service juridique voudra savoir, en quatre réponses.",
+    "intro": "Chaque réponse est vérifiable ; le détail par catégories de destinataires figure dans la politique de confidentialité.",
     "items": [
       {
-        "title": "Plateforme hébergée dans l'Union européenne",
-        "body": "La plateforme et sa base de données sont sur un serveur Hetzner à Nuremberg (Allemagne), et les e-mails de votre compte partent de la région européenne de notre prestataire d'e-mails (Irlande). Certains prestataires, comme ceux d'IA ou de connexion, sont aux États-Unis : nous le détaillons par catégories dans la <privacyLink>politique de confidentialité</privacyLink>."
+        "title": "La plateforme, hébergée dans l'Union européenne",
+        "body": "La plateforme et sa base de données tournent sur un serveur Hetzner à Nuremberg (Allemagne). Les e-mails de votre compte partent de la région européenne de notre prestataire d'e-mails, en Irlande. Certains prestataires, comme ceux d'IA et de connexion, sont aux États-Unis ; nous les détaillons par catégories dans la <privacyLink>politique de confidentialité</privacyLink>."
       },
       {
-        "title": "Base juridique : intérêt légitime, entre entreprises uniquement",
-        "body": "Nous n'écrivons qu'à des professionnels, au sujet de leur entreprise. La base juridique est l'intérêt légitime de l'article 6.1.f du RGPD, documentée dans la <privacyLink>politique de confidentialité</privacyLink>."
+        "title": "Nous écrivons aux entreprises, sur la base de l'intérêt légitime",
+        "body": "Nous n'écrivons qu'à des professionnels, au sujet de leur entreprise. La base juridique est l'intérêt légitime (article 6.1.f du RGPD), documentée dans la <privacyLink>politique de confidentialité</privacyLink>."
       },
       {
-        "title": "Désinscription dans chaque e-mail",
+        "title": "Chaque e-mail permet de se désinscrire",
         "body": "Chaque e-mail envoyé depuis RevCognition comprend un moyen de se désinscrire."
       },
       {
-        "title": "Contenu généré par IA, et nous le disons",
-        "body": "Les e-mails sont rédigés par une IA à partir de votre site et des signaux publics de chaque entreprise. Vous les relisez et les approuvez avant leur envoi."
+        "title": "L'IA rédige, vous approuvez avant l'envoi",
+        "body": "Une IA écrit les brouillons à partir de votre site et des signaux publics de chaque entreprise. Vous les relisez et les approuvez avant leur envoi ; si un jour vous préférez déléguer, vous pouvez désactiver l'approbation."
       }
     ],
-    "footnote": "Durées de conservation, sous-traitants et exercice de vos droits : <privacyLink>politique de confidentialité</privacyLink>."
+    "footnote": "Durées de conservation, sous-traitants et exercice de vos droits : voir la <privacyLink>politique de confidentialité</privacyLink>."
   },
   "legal": {
     "metaTitle": "Mentions légales — RevCognition",

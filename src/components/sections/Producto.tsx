@@ -91,6 +91,26 @@ function MockupSecuencia() {
   );
 }
 
+function MockupClientes() {
+  const t = useTranslations("producto.mockups.clientes");
+  return (
+    <MockupShell icon="✦" title={t("title")} meta={{ text: t("metaText"), tone: "success" }}>
+      <div className="p-4 flex flex-col gap-3">
+        <div className="text-[10px] text-[var(--color-slate)]">
+          <span className="font-semibold">{t("fromLabel")}</span> {t("fromValue")}
+        </div>
+        <div className="text-[11px] text-[var(--color-slate)] leading-relaxed border-t border-[var(--color-border)] pt-2.5">
+          {t("body")}
+        </div>
+        <MockupRow label={t("calendarLabel")} value={t("calendarValue")} />
+        <span aria-hidden="true" className="h-8 rounded-lg bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
+          {t("reply")}
+        </span>
+      </div>
+    </MockupShell>
+  );
+}
+
 function MockupRamp() {
   const t = useTranslations("producto.mockups.ramp");
   const semanas = t.raw("weeks") as { label: string; value: string }[];
@@ -238,7 +258,7 @@ function Faq() {
   const t = useTranslations("producto.faq");
   const faqs = t.raw("items") as { q: string; a: string }[];
   return (
-    <section id="faq" className="scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 bg-[var(--color-surface)]">
+    <section id="faq" className="scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 bg-[var(--color-surface)] border-t border-[var(--color-border)]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-[var(--color-warm)] mb-4">
           {t("eyebrow")}
@@ -272,6 +292,7 @@ export function Producto() {
   const sections = [
     { id: "setup", label: t("nav.sections.setup") },
     { id: "dia-a-dia", label: t("nav.sections.diaADia") },
+    { id: "clientes", label: t("nav.sections.clientes") },
     { id: "motor", label: t("nav.sections.motor") },
     { id: "entregabilidad", label: t("nav.sections.entregabilidad") },
     { id: "faq", label: t("nav.sections.faq") },
@@ -284,6 +305,11 @@ export function Producto() {
   const diaADia = {
     depth: t.raw("diaADia.depth") as Feature[],
     oneLiners: t.raw("diaADia.oneLiners") as Feature[],
+  };
+  // B-2898: como atiendes a cada interesado (responder, agenda, formulario, landing).
+  const clientes = {
+    depth: t.raw("clientes.depth") as Feature[],
+    oneLiners: t.raw("clientes.oneLiners") as Feature[],
   };
   const motor = {
     depth: t.raw("motor.depth") as Feature[],
@@ -363,8 +389,19 @@ export function Producto() {
       />
 
       <ThemeBlock
-        id="motor"
+        id="clientes"
         band="surface"
+        eyebrow={t("clientes.eyebrow")}
+        title={t("clientes.title")}
+        intro={t("clientes.intro")}
+        depth={clientes.depth}
+        oneLiners={clientes.oneLiners}
+        mockup={<MockupClientes />}
+      />
+
+      <ThemeBlock
+        id="motor"
+        band="paper"
         eyebrow={t("motor.eyebrow")}
         title={t("motor.title")}
         intro={t("motor.intro")}
@@ -376,7 +413,7 @@ export function Producto() {
 
       <ThemeBlock
         id="entregabilidad"
-        band="paper"
+        band="surface"
         eyebrow={t("entregabilidad.eyebrow")}
         title={t("entregabilidad.title")}
         intro={t("entregabilidad.intro")}
