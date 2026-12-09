@@ -199,7 +199,7 @@
       },
       {
         "title": "Tú decides cómo atiendes a cada interesado",
-        "description": "Contestas sus respuestas desde la aplicación, te reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres así, generamos también tu página de captación."
+        "description": "Contestas las respuestas desde la aplicación; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres así, generamos también tu página de captación."
       },
       {
         "title": "Trae tus propios contactos",
@@ -751,7 +751,7 @@
       },
       {
         "title": "Cada correo permite darse de baja",
-        "body": "Todos los correos que salen de RevCognition incluyen la forma de darse de baja. Quien no quiera recibir más lo tiene a mano en el propio correo."
+        "body": "Todos los correos que salen de RevCognition incluyen la forma de darse de baja."
       },
       {
         "title": "La IA redacta; tú apruebas cada correo",

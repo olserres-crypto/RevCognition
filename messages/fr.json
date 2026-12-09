@@ -199,7 +199,7 @@
       },
       {
         "title": "Vous choisissez comment traiter chaque prospect intéressé",
-        "description": "Vous répondez depuis l'application, il vous réserve dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez fonctionner ainsi, nous générons aussi votre page de capture."
+        "description": "Vous répondez depuis l'application ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez fonctionner ainsi, nous générons aussi votre page de capture."
       },
       {
         "title": "Apportez vos propres contacts",
@@ -751,7 +751,7 @@
       },
       {
         "title": "Chaque e-mail permet de se désinscrire",
-        "body": "Chaque e-mail envoyé depuis RevCognition comprend un moyen de se désinscrire. Qui ne veut plus en recevoir l'a sous la main, dans l'e-mail même."
+        "body": "Chaque e-mail envoyé depuis RevCognition comprend un moyen de se désinscrire."
       },
       {
         "title": "L'IA rédige, vous approuvez chaque e-mail",
