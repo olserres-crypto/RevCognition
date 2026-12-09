@@ -198,6 +198,10 @@
         "description": "Tu dominio de envío muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
       },
       {
+        "title": "Tú decides cómo atiendes a cada interesado",
+        "description": "Contestas sus respuestas desde la aplicación, te reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres así, generamos también tu página de captación."
+      },
+      {
         "title": "Trae tus propios contactos",
         "description": "¿Ya tienes una lista? Súbela en CSV y entra en la misma maquinaria de personalización y envío que la búsqueda automática."
       },
@@ -290,6 +294,7 @@
       "sections": {
         "setup": "Puesta en marcha",
         "diaADia": "El día a día",
+        "clientes": "Tus clientes",
         "motor": "El motor",
         "entregabilidad": "Entregabilidad",
         "faq": "Preguntas"
@@ -356,6 +361,30 @@
           "body": "No por asientos ni suscripciones. Recargas créditos cuando quieras, de forma segura con Stripe."
         }
       ]
+    },
+    "clientes": {
+      "eyebrow": "Cuando alguien responde",
+      "title": "Atiende a cada interesado a tu manera, sin montar nada.",
+      "intro": "Contestar desde la aplicación, que reserven en tu agenda o que te escriban por un formulario: tú eliges, y RevCognition lo prepara a partir de lo que ya ofrece tu web.",
+      "depth": [
+        {
+          "title": "Contesta desde la aplicación",
+          "body": "Cada respuesta llega a la aplicación ya clasificada, y la contestas desde ahí. Ves la conversación con cada contacto en un solo sitio, aunque tus correos salgan de varios buzones."
+        },
+        {
+          "title": "Agenda incluida, con Cal.com",
+          "body": "Si ya usas una herramienta para reservar reuniones, la conectas. Si no, RevCognition incluye una con Cal.com. Quien quiere hablar contigo elige hueco sin intercambiar correos y, cuando reserva, su secuencia se pausa."
+        },
+        {
+          "title": "Formularios hechos a partir de tu web",
+          "body": "Leemos lo que ofreces en tu web y preparamos el formulario con las preguntas que encajan con tu servicio. Lo revisas y cambias campos y textos cuando quieras. Si alguien lo rellena, te avisamos y su secuencia se pausa."
+        },
+        {
+          "title": "Tu página de captación, si la quieres",
+          "body": "Para quien prefiera gestionarlo así, generamos la página a la que llevan tus correos, con tu logo, tus colores, lo que ofreces y el formulario. Es opcional: si ya tienes tu propia página, tus correos enlazan a ella."
+        }
+      ],
+      "oneLiners": []
     },
     "motor": {
       "eyebrow": "El motor",
@@ -572,6 +601,16 @@
           }
         ],
         "statusLabel": "Respuesta clasificada · Interesado"
+      },
+      "clientes": {
+        "title": "Respuestas",
+        "metaText": "Interesado",
+        "fromLabel": "De:",
+        "fromValue": "Marta Gil · Gestoría Prado",
+        "body": "Gracias por escribir. Nos interesa: ¿lo vemos el jueves por la mañana?",
+        "calendarLabel": "Agenda",
+        "calendarValue": "Cal.com · conectada",
+        "reply": "Responder"
       }
     }
   },
@@ -698,28 +737,28 @@
     ]
   },
   "trust": {
-    "eyebrow": "Confianza y cumplimiento",
-    "heading": "Lo que tu equipo legal va a preguntar, contestado en corto.",
-    "intro": "Cuatro afirmaciones que puedes comprobar. El detalle, por categorías de destinatarios, está en la política de privacidad.",
+    "eyebrow": "Cumplimiento y privacidad",
+    "heading": "Las cuatro preguntas que hará tu equipo legal, con su respuesta.",
+    "intro": "Cada respuesta se puede comprobar; el detalle por categorías de destinatarios está en la política de privacidad.",
     "items": [
       {
-        "title": "Plataforma alojada en la Unión Europea",
-        "body": "La plataforma y su base de datos están en un servidor de Hetzner en Núremberg (Alemania), y los correos de tu cuenta salen de la región europea de nuestro proveedor de correo (Irlanda). Algunos proveedores, como los de IA o el de inicio de sesión, están en EE. UU.: lo detallamos por categorías en la <privacyLink>política de privacidad</privacyLink>."
+        "title": "La plataforma, alojada en la Unión Europea",
+        "body": "La plataforma y su base de datos funcionan en un servidor de Hetzner en Núremberg (Alemania). Los correos de tu cuenta salen de la región europea de nuestro proveedor de correo, en Irlanda. Algunos proveedores, como los de IA y el de inicio de sesión, están en EE. UU.; los detallamos por categorías en la <privacyLink>política de privacidad</privacyLink>."
       },
       {
-        "title": "Base jurídica: interés legítimo, solo entre empresas",
-        "body": "Escribimos solo a profesionales y por asuntos de su empresa. La base jurídica es el interés legítimo del artículo 6.1.f del RGPD, y está documentada en la <privacyLink>política de privacidad</privacyLink>."
+        "title": "Escribimos a empresas, con base en el interés legítimo",
+        "body": "Solo escribimos a profesionales y sobre asuntos de su empresa. La base jurídica es el interés legítimo (artículo 6.1.f del RGPD), documentado en la <privacyLink>política de privacidad</privacyLink>."
       },
       {
-        "title": "Baja en cada correo",
-        "body": "Cada correo que sale de RevCognition incluye la forma de darse de baja."
+        "title": "Cada correo permite darse de baja",
+        "body": "Todos los correos que salen de RevCognition incluyen la forma de darse de baja. Quien no quiera recibir más lo tiene a mano en el propio correo."
       },
       {
-        "title": "Contenido generado por IA, y dicho",
-        "body": "Los correos los redacta una IA a partir de tu web y de señales públicas de cada empresa. Tú los revisas y los apruebas antes de que salgan."
+        "title": "La IA redacta; tú apruebas cada correo",
+        "body": "Una IA escribe los borradores a partir de tu web y de señales públicas de cada empresa. Ningún correo sale sin que tú lo hayas revisado y aprobado."
       }
     ],
-    "footnote": "Plazos de conservación, encargados de tratamiento y cómo ejercer tus derechos: <privacyLink>política de privacidad</privacyLink>."
+    "footnote": "Plazos de conservación, encargados del tratamiento y cómo ejercer tus derechos: en la <privacyLink>política de privacidad</privacyLink>."
   },
   "legal": {
     "metaTitle": "Aviso legal — RevCognition",
