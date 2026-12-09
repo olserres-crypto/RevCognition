@@ -199,7 +199,7 @@
       },
       {
         "title": "You decide how each interested lead is handled",
-        "description": "You answer replies from the app; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit. If you prefer, your emails lead to a personalised page we generate for each contact."
+        "description": "Every reply reaches the app already classified and we notify you by email and Telegram so you can answer it yourself; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit. If you prefer, your emails lead to a personalised page we generate for each contact."
       },
       {
         "title": "Bring your own contacts",
@@ -365,11 +365,11 @@
     "clientes": {
       "eyebrow": "When someone replies",
       "title": "Handle every interested lead your way, with nothing to set up.",
-      "intro": "Answer from the app, let them book your calendar or have them write to you through a form: you choose, and RevCognition prepares it from what your website already offers.",
+      "intro": "We alert you to each reply so you answer it yourself, let them book your calendar or have them write to you through a form: you choose, and RevCognition prepares it from what your website already offers.",
       "depth": [
         {
-          "title": "Answer from the app",
-          "body": "Every reply reaches the app already classified, and you answer it from there. You see the conversation with each contact in one place, even though your emails go out from several mailboxes."
+          "title": "We notify you of every reply",
+          "body": "Every reply reaches the app already classified and we notify you by email and Telegram so you can answer it yourself. You see the conversation with each contact in one place, even though your emails go out from several mailboxes."
         },
         {
           "title": "Calendar included, with Cal.com",
@@ -610,7 +610,7 @@
         "body": "Thanks for getting in touch. We're interested: shall we look at it Thursday morning?",
         "calendarLabel": "Calendar",
         "calendarValue": "Cal.com · connected",
-        "reply": "Reply"
+        "reply": "Alert by email and Telegram"
       }
     }
   },

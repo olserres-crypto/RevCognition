@@ -199,7 +199,7 @@
       },
       {
         "title": "Tú decides cómo atiendes a cada interesado",
-        "description": "Contestas las respuestas desde la aplicación; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres, tus correos llevan a una página personalizada que generamos para cada contacto."
+        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que la contestes tú; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres, tus correos llevan a una página personalizada que generamos para cada contacto."
       },
       {
         "title": "Trae tus propios contactos",
@@ -365,11 +365,11 @@
     "clientes": {
       "eyebrow": "Cuando alguien responde",
       "title": "Atiende a cada interesado a tu manera, sin montar nada.",
-      "intro": "Contestar desde la aplicación, que reserven en tu agenda o que te escriban por un formulario: tú eliges, y RevCognition lo prepara a partir de lo que ya ofrece tu web.",
+      "intro": "Que te avisemos de cada respuesta para que la contestes tú, que reserven en tu agenda o que te escriban por un formulario: tú eliges, y RevCognition lo prepara a partir de lo que ya ofrece tu web.",
       "depth": [
         {
-          "title": "Contesta desde la aplicación",
-          "body": "Cada respuesta llega a la aplicación ya clasificada, y la contestas desde ahí. Ves la conversación con cada contacto en un solo sitio, aunque tus correos salgan de varios buzones."
+          "title": "Te avisamos de cada respuesta",
+          "body": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que la contestes tú. Ves la conversación con cada contacto en un solo sitio, aunque tus correos salgan de varios buzones."
         },
         {
           "title": "Agenda incluida, con Cal.com",
@@ -610,7 +610,7 @@
         "body": "Gracias por escribir. Nos interesa: ¿lo vemos el jueves por la mañana?",
         "calendarLabel": "Agenda",
         "calendarValue": "Cal.com · conectada",
-        "reply": "Responder"
+        "reply": "Aviso por correo y Telegram"
       }
     }
   },

@@ -199,7 +199,7 @@
       },
       {
         "title": "Vous choisissez comment traiter chaque prospect intéressé",
-        "description": "Vous répondez depuis l'application ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez, vos e-mails mènent à une page personnalisée que nous générons pour chaque contact."
+        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez, vos e-mails mènent à une page personnalisée que nous générons pour chaque contact."
       },
       {
         "title": "Apportez vos propres contacts",
@@ -365,11 +365,11 @@
     "clientes": {
       "eyebrow": "Quand quelqu'un répond",
       "title": "Traitez chaque prospect intéressé à votre façon, sans rien monter.",
-      "intro": "Répondre depuis l'application, le laisser réserver dans votre agenda ou lui proposer un formulaire : vous choisissez, et RevCognition le prépare à partir de ce que votre site propose déjà.",
+      "intro": "Vous prévenir de chaque réponse pour que vous y répondiez, le laisser réserver dans votre agenda ou lui proposer un formulaire : vous choisissez, et RevCognition le prépare à partir de ce que votre site propose déjà.",
       "depth": [
         {
-          "title": "Répondez depuis l'application",
-          "body": "Chaque réponse arrive dans l'application déjà classée, et vous y répondez de là. Vous voyez la conversation avec chaque contact au même endroit, même si vos e-mails partent de plusieurs boîtes."
+          "title": "Nous vous prévenons de chaque réponse",
+          "body": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même. Vous voyez la conversation avec chaque contact au même endroit, même si vos e-mails partent de plusieurs boîtes."
         },
         {
           "title": "Agenda inclus, avec Cal.com",
@@ -610,7 +610,7 @@
         "body": "Merci pour votre message. Cela nous intéresse : on en parle jeudi matin ?",
         "calendarLabel": "Agenda",
         "calendarValue": "Cal.com · connecté",
-        "reply": "Répondre"
+        "reply": "Alerte par e-mail et Telegram"
       }
     }
   },
