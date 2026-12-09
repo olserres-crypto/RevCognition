@@ -199,7 +199,7 @@
       },
       {
         "title": "You decide how each interested lead is handled",
-        "description": "You answer replies from the app; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit. If you would rather work that way, we also generate your capture page."
+        "description": "You answer replies from the app; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit. If you prefer, your emails lead to a personalised page we generate for each contact."
       },
       {
         "title": "Bring your own contacts",
@@ -380,8 +380,8 @@
           "body": "We read what your website offers and prepare the form with the questions that fit your service. You review it and change fields and wording whenever you like. If someone fills it in, we let you know and their sequence pauses."
         },
         {
-          "title": "Your capture page, if you want it",
-          "body": "For those who'd rather run it this way, we generate the page your emails link to, with your logo, your colours, what you offer and the form. It's optional: if you already have your own page, your emails link to it."
+          "title": "A personalised page, if you want one",
+          "body": "If you would rather your emails lead to a page, we generate it with your website's colours and logo, and each contact sees it with their own details and the form. We show you a draft and you edit it as you like. It is one option: your emails can also ask for a reply or a meeting."
         }
       ],
       "oneLiners": []
@@ -738,7 +738,7 @@
   },
   "trust": {
     "eyebrow": "Compliance and privacy",
-    "heading": "The four questions your legal team will ask, answered.",
+    "heading": "What your legal team will want to know, in four answers.",
     "intro": "Every answer can be checked; the detail by category of recipient is in the privacy policy.",
     "items": [
       {
@@ -754,8 +754,8 @@
         "body": "Every email sent from RevCognition includes a way to unsubscribe."
       },
       {
-        "title": "AI drafts; you approve every email",
-        "body": "An AI writes the drafts from your website and from each company's public signals. No email goes out until you have reviewed and approved it."
+        "title": "AI drafts; you approve before sending",
+        "body": "An AI writes the drafts from your website and from each company's public signals. You review and approve them before they go out; if one day you would rather delegate, you can switch approval off."
       }
     ],
     "footnote": "Retention periods, data processors and how to exercise your rights: see the <privacyLink>privacy policy</privacyLink>."

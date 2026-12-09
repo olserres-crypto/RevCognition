@@ -199,7 +199,7 @@
       },
       {
         "title": "Tú decides cómo atiendes a cada interesado",
-        "description": "Contestas las respuestas desde la aplicación; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres así, generamos también tu página de captación."
+        "description": "Contestas las respuestas desde la aplicación; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres, tus correos llevan a una página personalizada que generamos para cada contacto."
       },
       {
         "title": "Trae tus propios contactos",
@@ -294,7 +294,7 @@
       "sections": {
         "setup": "Puesta en marcha",
         "diaADia": "El día a día",
-        "clientes": "Tus clientes",
+        "clientes": "Tus interesados",
         "motor": "El motor",
         "entregabilidad": "Entregabilidad",
         "faq": "Preguntas"
@@ -380,8 +380,8 @@
           "body": "Leemos lo que ofreces en tu web y preparamos el formulario con las preguntas que encajan con tu servicio. Lo revisas y cambias campos y textos cuando quieras. Si alguien lo rellena, te avisamos y su secuencia se pausa."
         },
         {
-          "title": "Tu página de captación, si la quieres",
-          "body": "Para quien prefiera gestionarlo así, generamos la página a la que llevan tus correos, con tu logo, tus colores, lo que ofreces y el formulario. Es opcional: si ya tienes tu propia página, tus correos enlazan a ella."
+          "title": "Una página personalizada, si la quieres",
+          "body": "Si prefieres que tus correos lleven a una página, la generamos con los colores y el logo de tu web, y cada contacto la ve con sus propios datos y el formulario. Te enseñamos una propuesta y la editas a tu gusto. Es una opción: tus correos también pueden pedir una respuesta o una reunión."
         }
       ],
       "oneLiners": []
@@ -738,7 +738,7 @@
   },
   "trust": {
     "eyebrow": "Cumplimiento y privacidad",
-    "heading": "Las cuatro preguntas que hará tu equipo legal, con su respuesta.",
+    "heading": "Lo que tu equipo legal querrá saber, en cuatro respuestas.",
     "intro": "Cada respuesta se puede comprobar; el detalle por categorías de destinatarios está en la política de privacidad.",
     "items": [
       {
@@ -754,8 +754,8 @@
         "body": "Todos los correos que salen de RevCognition incluyen la forma de darse de baja."
       },
       {
-        "title": "La IA redacta; tú apruebas cada correo",
-        "body": "Una IA escribe los borradores a partir de tu web y de señales públicas de cada empresa. Ningún correo sale sin que tú lo hayas revisado y aprobado."
+        "title": "La IA redacta; tú apruebas antes del envío",
+        "body": "Una IA escribe los borradores a partir de tu web y de señales públicas de cada empresa. Tú los revisas y los apruebas antes de que salgan; si un día prefieres delegar, puedes desactivar la aprobación."
       }
     ],
     "footnote": "Plazos de conservación, encargados del tratamiento y cómo ejercer tus derechos: en la <privacyLink>política de privacidad</privacyLink>."

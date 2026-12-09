@@ -103,7 +103,7 @@ function MockupClientes() {
           {t("body")}
         </div>
         <MockupRow label={t("calendarLabel")} value={t("calendarValue")} />
-        <span className="h-8 rounded-lg bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
+        <span aria-hidden="true" className="h-8 rounded-lg bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
           {t("reply")}
         </span>
       </div>

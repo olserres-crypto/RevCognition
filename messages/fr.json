@@ -199,7 +199,7 @@
       },
       {
         "title": "Vous choisissez comment traiter chaque prospect intéressé",
-        "description": "Vous répondez depuis l'application ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez fonctionner ainsi, nous générons aussi votre page de capture."
+        "description": "Vous répondez depuis l'application ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez, vos e-mails mènent à une page personnalisée que nous générons pour chaque contact."
       },
       {
         "title": "Apportez vos propres contacts",
@@ -380,8 +380,8 @@
           "body": "Nous lisons ce que propose votre site et préparons le formulaire avec les questions adaptées à votre service. Vous le relisez et modifiez champs et textes quand vous voulez. Si quelqu'un le remplit, nous vous prévenons et sa séquence se met en pause."
         },
         {
-          "title": "Votre page de capture, si vous la voulez",
-          "body": "Pour qui préfère fonctionner ainsi, nous générons la page vers laquelle mènent vos e-mails, avec votre logo, vos couleurs, ce que vous proposez et le formulaire. C'est facultatif : si vous avez déjà votre propre page, vos e-mails y renvoient."
+          "title": "Une page personnalisée, si vous la voulez",
+          "body": "Si vous préférez que vos e-mails mènent à une page, nous la générons avec les couleurs et le logo de votre site, et chaque contact la voit avec ses propres données et le formulaire. Nous vous montrons une proposition que vous modifiez à votre goût. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
         }
       ],
       "oneLiners": []
@@ -738,7 +738,7 @@
   },
   "trust": {
     "eyebrow": "Conformité et confidentialité",
-    "heading": "Les quatre questions que posera votre service juridique, avec leur réponse.",
+    "heading": "Ce que votre service juridique voudra savoir, en quatre réponses.",
     "intro": "Chaque réponse est vérifiable ; le détail par catégories de destinataires figure dans la politique de confidentialité.",
     "items": [
       {
@@ -754,8 +754,8 @@
         "body": "Chaque e-mail envoyé depuis RevCognition comprend un moyen de se désinscrire."
       },
       {
-        "title": "L'IA rédige, vous approuvez chaque e-mail",
-        "body": "Une IA écrit les brouillons à partir de votre site et des signaux publics de chaque entreprise. Aucun e-mail ne part sans que vous l'ayez relu et approuvé."
+        "title": "L'IA rédige, vous approuvez avant l'envoi",
+        "body": "Une IA écrit les brouillons à partir de votre site et des signaux publics de chaque entreprise. Vous les relisez et les approuvez avant leur envoi ; si un jour vous préférez déléguer, vous pouvez désactiver l'approbation."
       }
     ],
     "footnote": "Durées de conservation, sous-traitants et exercice de vos droits : voir la <privacyLink>politique de confidentialité</privacyLink>."
