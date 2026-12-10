@@ -738,7 +738,7 @@
       },
       {
         "heading": "Purpose",
-        "body": "This website presents RevCognition, a business prospecting service for companies. The service is purchased and used at <appLink>app.revcognition.com</appLink>."
+        "body": "This website presents RevCognition, a business prospecting service for companies. The service is purchased and used at <appLink>app.revcognition.com</appLink>, under its <termsLink>terms and conditions</termsLink>."
       },
       {
         "heading": "Intellectual and industrial property",
@@ -746,7 +746,7 @@
       },
       {
         "heading": "Liability",
-        "body": "We try to keep the information on this website accurate and up to date, but it may contain errors or become outdated. What is binding is the terms of purchase in force at the time of purchase. Links to third-party sites are provided for reference; we do not control their content."
+        "body": "We try to keep the information on this website accurate and up to date, but it may contain errors or become outdated. What is binding is the <termsLink>terms and conditions</termsLink> in force at the time of purchase. Links to third-party sites are provided for reference; we do not control their content."
       },
       {
         "heading": "Privacy and cookies",
