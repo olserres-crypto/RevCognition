@@ -224,6 +224,7 @@
     "eyebrow": "Pricing",
     "heading": "€0.77 to €1 per credit. The bigger the pack, the cheaper each one gets.",
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply first, the system stops. If not, it closes gracefully.",
+    "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and approve before it goes out. It's sent from your own sending domain and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
     "noCommitment": "No commitment, no subscription. Credits never expire. The only recurring cost is your sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
     "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). What you approved in the trial stays queued and comes out of those credits. A lead-gen agency bills you every month and hiring someone to prospect costs a salary; here you pay once and only carry on if it works for you.",

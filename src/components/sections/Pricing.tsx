@@ -73,6 +73,9 @@ export function Pricing() {
         <p className="text-[var(--color-slate)] text-lg mb-4 max-w-2xl">
           {t("intro")}
         </p>
+        <p className="text-[var(--color-slate)] text-base mb-4 max-w-2xl">
+          {t("whyPerCredit")}
+        </p>
         <p className="text-[var(--color-slate)] text-sm mb-4 max-w-2xl">
           {t("perProspectIncludes")}
         </p>
