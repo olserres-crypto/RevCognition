@@ -1,5 +1,5 @@
 import {getTranslations, setRequestLocale} from "next-intl/server";
-import {buildAlternates} from "@/i18n/metadata";
+import {buildAlternates, buildSocial} from "@/i18n/metadata";
 import {Nav} from "@/components/sections/Nav";
 import {Footer} from "@/components/sections/Footer";
 import {OptOutForm} from "@/components/sections/OptOutForm";
@@ -11,10 +11,13 @@ export const runtime = "edge";
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}) {
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: "optOut"});
+  const title = t("metaTitle");
+  const description = t("metaDescription");
   return {
-    title: t("metaTitle"),
-    description: t("metaDescription"),
+    title,
+    description,
     alternates: buildAlternates(locale, "/opt-out"),
+    ...buildSocial(locale, "/opt-out", title, description),
   };
 }
 

@@ -1,5 +1,5 @@
 import {getTranslations, setRequestLocale} from "next-intl/server";
-import {buildAlternates} from "@/i18n/metadata";
+import {buildAlternates, buildSocial} from "@/i18n/metadata";
 import {LegalDoc} from "@/components/sections/LegalDoc";
 
 // This route has a page-level generateMetadata (getTranslations) so Next renders
@@ -10,10 +10,13 @@ export const runtime = "edge";
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}) {
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: "privacy"});
+  const title = t("metaTitle");
+  const description = t("metaDescription");
   return {
-    title: t("metaTitle"),
-    description: t("metaDescription"),
+    title,
+    description,
     alternates: buildAlternates(locale, "/privacy"),
+    ...buildSocial(locale, "/privacy", title, description),
   };
 }
 
