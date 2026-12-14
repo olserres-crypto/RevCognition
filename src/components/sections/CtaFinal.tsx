@@ -2,8 +2,9 @@
 
 import {useTranslations} from "next-intl";
 import { Button } from "@/components/ui/Button";
+import { appUrl } from "@/lib/app-url";
 
-const APP_URL = "https://app.revcognition.com";
+const APP_URL = appUrl("/", "final");
 const CAL_URL = "https://cal.com/olivier-serres-js5hdw/15min";
 
 export function CtaFinal() {

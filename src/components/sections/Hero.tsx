@@ -1,6 +1,7 @@
 import {useTranslations} from "next-intl";
 import {Button} from "@/components/ui/Button";
 import {HeroSequence} from "@/components/ui/HeroSequence";
+import {appUrl} from "@/lib/app-url";
 
 /**
  * B-2447: la columna de texto (H1, lead, CTA, firma) sale del servidor visible
@@ -33,7 +34,7 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <Button href="https://app.revcognition.com/sign-up" target="_blank" rel="noopener noreferrer" className="text-base px-7 py-3.5">
+            <Button href={appUrl("/sign-up", "hero")} target="_blank" rel="noopener noreferrer" className="text-base px-7 py-3.5">
               {t("ctaPrimary")}
             </Button>
             <Button variant="secondary" href="#como-funciona" className="text-base px-7 py-3.5">

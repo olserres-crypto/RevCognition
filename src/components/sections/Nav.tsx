@@ -7,8 +7,9 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import { appUrl } from "@/lib/app-url";
 
-const APP_URL = "https://app.revcognition.com";
+const APP_URL = appUrl("/", "nav");
 
 const navLinks = [
   { href: "/#como-funciona", key: "comoFunciona" },

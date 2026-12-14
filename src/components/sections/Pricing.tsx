@@ -2,8 +2,8 @@
 
 import { useTranslations, useLocale } from "next-intl";
 import { Button } from "@/components/ui/Button";
+import { appUrl } from "@/lib/app-url";
 
-const APP_URL = "https://app.revcognition.com";
 const CAL_15MIN_URL = "https://cal.com/olivier-serres-js5hdw/15min";
 
 const BCP47_BY_LOCALE: Record<string, string> = {
@@ -128,7 +128,7 @@ export function Pricing() {
                 <div className="flex flex-col gap-2 pt-2">
                   <Button
                     variant="ink-solid"
-                    href={`${APP_URL}/?plan=${pack.plan}`}
+                    href={appUrl("/", "pricing", {plan: pack.plan})}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full text-sm py-3"
