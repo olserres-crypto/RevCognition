@@ -33,7 +33,7 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <Button href="https://app.revcognition.com/" target="_blank" rel="noopener noreferrer" className="text-base px-7 py-3.5">
+            <Button href="https://app.revcognition.com/sign-up" target="_blank" rel="noopener noreferrer" className="text-base px-7 py-3.5">
               {t("ctaPrimary")}
             </Button>
             <Button variant="secondary" href="#como-funciona" className="text-base px-7 py-3.5">
