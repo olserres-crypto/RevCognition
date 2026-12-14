@@ -28,10 +28,18 @@
     "line1": "Your clients come",
     "line1Accent": "from referrals.",
     "line2": "And there's no time left to go find more.",
-    "subtitle": "RevCognition reads your website, finds your ideal clients and writes each one a message. You correct the first 5; the next 5 already arrive in your style.",
-    "ctaPrimary": "Try the app free",
+    "subtitle": "RevCognition reads your website, finds companies that match your ideal client and writes a different email for each one. You correct and approve it: nothing goes out without your OK.",
+    "ctaPrimary": "See my 20 free messages",
     "ctaSecondary": "See how it works",
-    "note": "Free, no card, with your company email. Nothing is sent until you buy credits.",
+    "trial": {
+      "label": "What you try for free",
+      "items": [
+        "20 messages written for real companies in your market, in 4 batches of 5.",
+        "You correct each batch; the next one picks up your corrections.",
+        "Nothing is sent. No card, just your company email."
+      ],
+      "after": "To send: from €150 ex. VAT (sending domain €50 + 100 credits)."
+    },
     "signalCard": {
       "detected": "Signal detected · 3 hours ago",
       "example": "Laboratorios Roca · OEPM filing rejected · class 5 · 04287391",

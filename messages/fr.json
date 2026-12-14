@@ -28,10 +28,18 @@
     "line1": "Vous vivez",
     "line1Accent": "du bouche-à-oreille.",
     "line2": "Et il ne vous reste pas de temps pour prospecter.",
-    "subtitle": "RevCognition lit votre site, trouve vos clients idéaux et écrit un message pour chacun. Vous corrigez les 5 premiers ; les 5 suivants arrivent déjà avec votre style.",
-    "ctaPrimary": "Essayer l'app gratuitement",
+    "subtitle": "RevCognition lit votre site, trouve les entreprises qui correspondent à votre client idéal et écrit un e-mail différent pour chacune. Vous le corrigez et le validez : rien ne part sans votre accord.",
+    "ctaPrimary": "Voir mes 20 messages offerts",
     "ctaSecondary": "Voir comment ça marche",
-    "note": "Gratuit, sans carte bancaire, avec votre e-mail professionnel. Rien ne part avant que vous achetiez des crédits.",
+    "trial": {
+      "label": "Ce que vous testez gratuitement",
+      "items": [
+        "20 messages écrits pour de vraies entreprises de votre marché, en 4 lots de 5.",
+        "Vous corrigez chaque lot ; le suivant reprend vos corrections.",
+        "Rien n'est envoyé. Sans carte bancaire, avec votre e-mail professionnel."
+      ],
+      "after": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits)."
+    },
     "signalCard": {
       "detected": "Signal détecté · il y a 3 heures",
       "example": "Laboratorios Roca · Dépôt OEPM rejeté · classe 5 · 04287391",

@@ -41,9 +41,17 @@ export function Hero() {
             </Button>
           </div>
 
-          <p className="mt-4 text-sm text-[var(--color-slate)] leading-relaxed max-w-sm">
-            {t("note")}
-          </p>
+          {/* 1343B: qué incluye la prueba, separado de qué hace la app (subtítulo).
+              Misma caja que la de setup de Pricing; sin animación (B-2447). */}
+          <div className="mt-5 max-w-md rounded-xl border border-[var(--color-border)] bg-[var(--color-paper-deep)] p-4 sm:p-5">
+            <p className="text-sm font-semibold text-[var(--color-ink)] mb-2">{t("trial.label")}</p>
+            <ul className="text-sm text-[var(--color-slate)] leading-relaxed space-y-1 list-disc pl-5 marker:text-[var(--color-warm)]">
+              {(t.raw("trial.items") as string[]).map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="mt-3 text-xs text-[var(--color-slate)]">{t("trial.after")}</p>
+          </div>
 
           {/* Firma del fundador, sin foto (P465 10a): iniciales como monograma.
               Prueba social honesta en la primera pantalla: persona + hechos
