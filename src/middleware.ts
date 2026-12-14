@@ -1,10 +1,18 @@
 import createMiddleware from 'next-intl/middleware';
+import type {NextRequest} from 'next/server';
 import {routing} from './i18n/routing';
+import {SECURITY_HEADERS} from './lib/security-headers';
 
 // localeDetection por defecto = true → detecta Accept-Language en la primera
 // visita (D4) y persiste con cookie NEXT_LOCALE. La elección manual del switcher
 // fija la misma cookie y prevalece.
-export default createMiddleware(routing);
+const intl = createMiddleware(routing);
+
+export default function middleware(request: NextRequest) {
+  const response = intl(request);
+  for (const {key, value} of SECURITY_HEADERS) response.headers.set(key, value);
+  return response;
+}
 
 export const config = {
   // Excluye api, _next, /analisis y /soluciones/servicios-b2b (redirects en

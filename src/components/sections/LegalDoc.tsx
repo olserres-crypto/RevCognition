@@ -2,7 +2,7 @@ import type {ReactNode} from "react";
 import {Link} from "@/i18n/navigation";
 import {Nav} from "@/components/sections/Nav";
 import {Footer} from "@/components/sections/Footer";
-import {getTranslations} from "next-intl/server";
+import {getLocale, getTranslations} from "next-intl/server";
 
 // Shared renderer for the legal documents (/privacy, /legal, /cookies).
 // Every string goes through t.rich with the same tag map, so any section of
@@ -11,6 +11,21 @@ import {getTranslations} from "next-intl/server";
 export const CONTACT_EMAIL = "privacy@revcognition.com";
 const APP_URL = "https://app.revcognition.com";
 const AEPD_URL = "https://www.aepd.es";
+// Condiciones de contratacion: viven en la app (carril 137-1, /terms), no en esta web.
+const TERMS_URL = `${APP_URL}/terms`;
+
+// Carril 137-2 (1221A): sin numero de version visible, como la app. El mensaje `version`
+// sigue siendo «Versión N.N · <fecha>» (la app copia la privacidad y su test compara ese
+// numero con esta web): aqui se pinta solo «Última actualización: <fecha>».
+const UPDATED_LABEL: Record<string, string> = {
+  es: "Última actualización: ",
+  en: "Last updated: ",
+  fr: "Dernière mise à jour : ",
+};
+export function visibleVersionLine(raw: string, locale: string): string {
+  const m = raw.match(/^Versi[oó]n\s+\d+(?:\.\d+)*\s*·\s*(.+)$/);
+  return m ? `${UPDATED_LABEL[locale] ?? UPDATED_LABEL.es}${m[1]}` : raw;
+}
 
 const linkClass =
   "underline underline-offset-4 decoration-[var(--color-slate-light)] hover:text-[var(--color-ink)] transition-colors";
@@ -28,6 +43,7 @@ export type LegalNamespace = "privacy" | "legal" | "cookies";
 
 export async function LegalDoc({namespace}: {namespace: LegalNamespace}) {
   const t = await getTranslations(namespace);
+  const locale = await getLocale();
 
   const tags = {
     email: (chunks: ReactNode) => (
@@ -68,6 +84,11 @@ export async function LegalDoc({namespace}: {namespace: LegalNamespace}) {
         {chunks}
       </Link>
     ),
+    termsLink: (chunks: ReactNode) => (
+      <a href={TERMS_URL} className={linkClass}>
+        {chunks}
+      </a>
+    ),
     cookiesLink: (chunks: ReactNode) => (
       <Link href="/cookies" className={linkClass}>
         {chunks}
@@ -99,7 +120,7 @@ export async function LegalDoc({namespace}: {namespace: LegalNamespace}) {
           <p className="text-[var(--color-slate)] text-lg leading-relaxed mb-4">
             {t.rich("intro", tags)}
           </p>
-          <p className="text-sm text-[var(--color-slate)] mb-12">{t("version")}</p>
+          <p className="text-sm text-[var(--color-slate)] mb-12">{visibleVersionLine(t("version"), locale)}</p>
 
           <div className="space-y-10 text-[var(--color-slate)] leading-relaxed">
             {sections.map((section, i) => (
