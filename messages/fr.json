@@ -38,7 +38,7 @@
         "Vous corrigez chaque lot ; le suivant reprend vos corrections.",
         "Rien n'est envoyé. Sans carte bancaire, avec votre e-mail professionnel."
       ],
-      "after": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits)."
+      "after": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits)."
     },
     "signalCard": {
       "detected": "Signal détecté · il y a 3 heures",
@@ -105,7 +105,7 @@
       "label": "RevCognition",
       "what": "Trouve les prospects qui correspondent, écrit un message pour chacun et n'envoie rien que vous n'ayez vu.",
       "cost": "Essai : 0 €",
-      "costNote": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits).",
+      "costNote": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits).",
       "link": "Voir les tarifs →"
     }
   },

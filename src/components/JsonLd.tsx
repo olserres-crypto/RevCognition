@@ -80,7 +80,7 @@ export async function SiteJsonLd({locale}: {locale: string}) {
               name: packName(nf.format(credits)),
               price,
               priceCurrency: "EUR",
-              url: `${localeUrl(locale)}#precios`,
+              url: `${localeUrl(locale, locale === routing.defaultLocale ? "/" : "")}#precios`,
               priceSpecification: {
                 "@type": "PriceSpecification",
                 price,
