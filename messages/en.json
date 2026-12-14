@@ -104,8 +104,8 @@
     "answer": {
       "label": "RevCognition",
       "what": "Finds prospects that fit, writes a message for each one, and sends nothing you haven't seen.",
-      "cost": "20 free messages",
-      "costNote": "To send: packs of 100, 600 or 1,300 credits. The bigger the pack, the less you pay per credit.",
+      "cost": "Trial: €0",
+      "costNote": "To send: from €150 ex. VAT (sending domain €50 + 100 credits).",
       "link": "See pricing →"
     }
   },
@@ -125,7 +125,7 @@
       },
       {
         "title": "You correct, the system learns: 20 messages in four batches of 5",
-        "description": "Each message goes to a real person in your market. You approve it, reject it or correct it. The system notes every correction (the tone, the length, what you would never say) and the next batch applies it. Compare the first batch with the fourth and you'll see what it has learned.",
+        "description": "Each message is written for a real person in your market, but during the trial it isn't sent to them. You approve it, reject it or correct it. The system notes every correction (the tone, the length, what you would never say) and the next batch applies it. Compare the first batch with the fourth and you'll see what it has learned.",
         "time": "Free: nothing is sent until you buy"
       }
     ],
@@ -183,7 +183,7 @@
     "features": [
       {
         "title": "You approve what goes out",
-        "description": "A few minutes a day to review the prepared emails. Nothing goes out without your sign-off, and you can turn off approval once you trust the system."
+        "description": "A few minutes a day to review the prepared emails. Nothing goes out without your sign-off. Once you have approved the first ones by hand, you can remove approval if you want."
       },
       {
         "title": "Your own domain, warmed up patiently",
@@ -222,7 +222,7 @@
   },
   "pricing": {
     "eyebrow": "Pricing",
-    "heading": "From €1 per credit. The bigger the pack, the cheaper each one gets.",
+    "heading": "€0.77 to €1 per credit. The bigger the pack, the cheaper each one gets.",
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply first, the system stops. If not, it closes gracefully.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
     "noCommitment": "No commitment, no subscription. Credits never expire. The only recurring cost is your sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
@@ -231,7 +231,7 @@
     "qualifiedProspects": "{count} credits",
     "perSend": "{value} / credit",
     "requestAccess": "Start with 20 free messages",
-    "talkToFounder": "Talk to the founder →",
+    "talkToFounder": "Talk to the founder for 15 minutes →",
     "plans": [
       {
         "name": "To get started",
@@ -285,7 +285,7 @@
     "ctaButton": "Try the app free",
     "legalPre": "Prefer to see it with the founder first?",
     "legalMailtoLink": "Email me directly.",
-    "legalCalLink": "Book a meeting"
+    "legalCalLink": "Book 15 minutes"
   },
   "producto": {
     "metaTitle": "Product — RevCognition | Cold outreach, start to finish",
@@ -344,7 +344,7 @@
       "depth": [
         {
           "title": "You approve what goes out, and only that",
-          "body": "In the Approval Center you see every message already drafted — subject and body, with the contact's name, role and LinkedIn — before it's sent. Edit the text if you want, expand the full follow-up sequence, mark the ones you approve, and discard the rest. Once you trust the system, you can turn off approval and let sends go out on their own."
+          "body": "In the Approval Center you see every message already drafted — subject and body, with the contact's name, role and LinkedIn — before it's sent. Edit the text if you want, expand the full follow-up sequence, mark the ones you approve, and discard the rest. Once you have approved the first ones by hand, you can remove approval, if you want, and let sends go out on their own."
         }
       ],
       "oneLiners": [
@@ -476,7 +476,7 @@
         },
         {
           "q": "How much control do I have?",
-          "a": "As much as you want. Every email is prepared but doesn't go out until you approve it — a review of a few minutes a day — and you can edit the text before sending. If you'd rather delegate, you turn off approval and sends go out on their own. The commercial profile that guides every message is yours to adjust whenever you want."
+          "a": "As much as you want. Every email is prepared but doesn't go out until you approve it — a review of a few minutes a day — and you can edit the text before sending. If you'd rather delegate, once you have approved the first ones by hand you can remove approval and sends go out on their own; it's optional. The commercial profile that guides every message is yours to adjust whenever you want."
         },
         {
           "q": "What language does it write in?",
@@ -776,7 +776,7 @@
       },
       {
         "title": "AI drafts; you approve before sending",
-        "body": "An AI writes the drafts from your website and from each company's public signals. You review and approve them before they go out; if one day you would rather delegate, you can switch approval off."
+        "body": "An AI writes the drafts from your website and from each company's public signals. You review and approve them before they go out. Once you have approved the first ones by hand, you can remove approval if you want."
       }
     ],
     "footnote": "Retention periods, data processors and how to exercise your rights: see the <privacyLink>privacy policy</privacyLink>."

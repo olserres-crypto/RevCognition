@@ -104,8 +104,8 @@
     "answer": {
       "label": "RevCognition",
       "what": "Trouve les prospects qui correspondent, écrit un message pour chacun et n'envoie rien que vous n'ayez vu.",
-      "cost": "20 messages offerts",
-      "costNote": "Pour envoyer : packs de 100, 600 ou 1 300 crédits. Plus le pack est grand, moins le crédit vous coûte.",
+      "cost": "Essai : 0 €",
+      "costNote": "Pour envoyer : à partir de 150 € HT (domaine d'envoi 50 € + 100 crédits).",
       "link": "Voir les tarifs →"
     }
   },
@@ -125,7 +125,7 @@
       },
       {
         "title": "Vous corrigez, le système apprend : 20 messages en quatre lots de 5",
-        "description": "Chaque message s'adresse à une vraie personne de votre marché. Vous le validez, le rejetez ou le corrigez. Le système note chaque correction (le ton, la longueur, ce que vous ne diriez jamais) et le lot suivant l'applique. Comparez le premier lot au quatrième : vous verrez ce qu'il a appris.",
+        "description": "Chaque message est écrit pour une vraie personne de votre marché, mais pendant l'essai il ne lui est pas envoyé. Vous le validez, le rejetez ou le corrigez. Le système note chaque correction (le ton, la longueur, ce que vous ne diriez jamais) et le lot suivant l'applique. Comparez le premier lot au quatrième : vous verrez ce qu'il a appris.",
         "time": "Gratuit : rien ne part avant votre achat"
       }
     ],
@@ -182,8 +182,8 @@
     "intro": "Vous gardez le jugement ; le système met les heures. Voici ce dont il s'occupe, jour après jour.",
     "features": [
       {
-        "title": "Vous approuvez ce qui part",
-        "description": "Quelques minutes par jour pour relire les e-mails préparés. Rien ne part sans votre feu vert, et vous pouvez désactiver l'approbation quand vous ferez confiance au système."
+        "title": "Vous validez ce qui part",
+        "description": "Quelques minutes par jour pour relire les e-mails préparés. Rien ne part sans votre accord. Une fois les premiers validés à la main, vous pouvez supprimer la validation si vous le souhaitez."
       },
       {
         "title": "Domaine propre, chauffé avec patience",
@@ -222,7 +222,7 @@
   },
   "pricing": {
     "eyebrow": "Tarifs",
-    "heading": "À partir de 1 € par crédit. Plus le pack est grand, moins chacun revient cher.",
+    "heading": "De 0,77 € à 1 € par crédit. Plus le pack est grand, moins chacun revient cher.",
     "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond avant, le système s'arrête. Sinon, il se termine avec élégance.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas. Le seul coût récurrent est votre domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
@@ -231,7 +231,7 @@
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",
     "requestAccess": "Commencer par 20 messages offerts",
-    "talkToFounder": "Parler au fondateur →",
+    "talkToFounder": "Parler 15 minutes avec le fondateur →",
     "plans": [
       {
         "name": "Pour démarrer",
@@ -285,7 +285,7 @@
     "ctaButton": "Essayer l'app gratuitement",
     "legalPre": "Vous préférez d'abord en discuter avec le fondateur ?",
     "legalMailtoLink": "Écrivez-moi directement.",
-    "legalCalLink": "Réserver un rendez-vous"
+    "legalCalLink": "Réserver 15 minutes"
   },
   "producto": {
     "metaTitle": "Produit — RevCognition | Prospection à froid, de bout en bout",
@@ -343,8 +343,8 @@
       "intro": "Le jugement humain reste au centre : rien ne part sans votre validation, mais la revue est une courte session quotidienne, pas une configuration permanente.",
       "depth": [
         {
-          "title": "Vous approuvez ce qui part, et rien d'autre",
-          "body": "Dans le Centre de validation, vous voyez chaque message déjà rédigé — objet et corps, avec le nom, le poste et le LinkedIn du contact — avant son départ. Modifiez le texte si vous le souhaitez, déployez la séquence complète de relances, cochez ceux que vous approuvez et écartez le reste. Une fois que vous faites confiance au système, vous pouvez désactiver la validation et laisser les envois partir seuls."
+          "title": "Vous validez ce qui part, et rien d'autre",
+          "body": "Dans le Centre de validation, vous voyez chaque message déjà rédigé — objet et corps, avec le nom, le poste et le LinkedIn du contact — avant son départ. Modifiez le texte si vous le souhaitez, déployez la séquence complète de relances, cochez ceux que vous validez et écartez le reste. Une fois les premiers validés à la main, vous pouvez supprimer la validation, si vous le souhaitez, et laisser les envois partir seuls."
         }
       ],
       "oneLiners": [
@@ -476,7 +476,7 @@
         },
         {
           "q": "Quel contrôle ai-je ?",
-          "a": "Tout celui que vous voulez. Chaque email est préparé mais ne part pas tant que vous ne l'avez pas validé — une revue de quelques minutes par jour — et vous pouvez modifier le texte avant l'envoi. Si vous préférez déléguer, vous désactivez la validation et les envois partent seuls. Le profil commercial qui guide chaque message, c'est vous qui l'ajustez quand vous voulez."
+          "a": "Tout celui que vous voulez. Chaque email est préparé mais ne part pas tant que vous ne l'avez pas validé — une revue de quelques minutes par jour — et vous pouvez modifier le texte avant l'envoi. Si vous préférez déléguer, une fois les premiers validés à la main, vous pouvez supprimer la validation et les envois partent seuls ; c'est facultatif. Le profil commercial qui guide chaque message, c'est vous qui l'ajustez quand vous voulez."
         },
         {
           "q": "Dans quelle langue écrit-il ?",
@@ -559,7 +559,7 @@
         "subjectLabel": "Objet :",
         "subjectValue": "Votre appel à projets ENISA",
         "body": "Bonjour Ana. J'ai vu que Bufete Serrano participe à l'appel à projets ENISA. Je vous écris parce que...",
-        "approve": "Approuver",
+        "approve": "Valider",
         "discard": "Écarter"
       },
       "secuencia": {
@@ -775,8 +775,8 @@
         "body": "Chaque e-mail envoyé depuis RevCognition comprend un moyen de se désinscrire."
       },
       {
-        "title": "L'IA rédige, vous approuvez avant l'envoi",
-        "body": "Une IA écrit les brouillons à partir de votre site et des signaux publics de chaque entreprise. Vous les relisez et les approuvez avant leur envoi ; si un jour vous préférez déléguer, vous pouvez désactiver l'approbation."
+        "title": "L'IA rédige, vous validez avant l'envoi",
+        "body": "Une IA écrit les brouillons à partir de votre site et des signaux publics de chaque entreprise. Vous les relisez et les validez avant leur envoi. Une fois les premiers validés à la main, vous pouvez supprimer la validation si vous le souhaitez."
       }
     ],
     "footnote": "Durées de conservation, sous-traitants et exercice de vos droits : voir la <privacyLink>politique de confidentialité</privacyLink>."

@@ -4,7 +4,7 @@ import {useTranslations} from "next-intl";
 import { Button } from "@/components/ui/Button";
 
 const APP_URL = "https://app.revcognition.com";
-const CAL_URL = "https://cal.com/olivier-serres-js5hdw/30min";
+const CAL_URL = "https://cal.com/olivier-serres-js5hdw/15min";
 
 export function CtaFinal() {
   const t = useTranslations("ctaFinal");

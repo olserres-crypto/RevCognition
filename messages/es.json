@@ -67,7 +67,7 @@
       "text": "Nuestras propias campañas corren sobre este mismo producto."
     },
     "facts": {
-      "eu": "Tus envíos salen de un dominio alternativo: el principal nunca se toca",
+      "eu": "Tus envíos salen de un dominio dedicado: el principal nunca se toca",
       "b2b": "Plataforma en la UE. RGPD, explicado en corto →",
       "unsubscribe": "Baja en cada correo"
     }
@@ -104,8 +104,8 @@
     "answer": {
       "label": "RevCognition",
       "what": "Encuentra prospectos que encajan, escribe un mensaje para cada uno y no envía nada sin que lo veas.",
-      "cost": "20 mensajes gratis",
-      "costNote": "Para enviar: packs de 100, 600 o 1.300 créditos. Cuanto más grande el pack, menos pagas por crédito.",
+      "cost": "Probar: 0 €",
+      "costNote": "Para enviar: desde 150 € sin IVA (dominio de envío 50 € + 100 créditos).",
       "link": "Ver precios →"
     }
   },
@@ -125,7 +125,7 @@
       },
       {
         "title": "Corriges, y el sistema aprende: 20 mensajes en cuatro tandas de 5",
-        "description": "Cada mensaje va a una persona real de tu mercado. Lo apruebas, lo rechazas o lo corriges. El sistema toma nota de cada corrección (el tono, la longitud, lo que tú nunca dirías) y la tanda siguiente ya la aplica. Compara la primera con la cuarta y verás qué ha aprendido.",
+        "description": "Cada mensaje se escribe para una persona real de tu mercado, pero en la prueba no se le envía. Lo apruebas, lo rechazas o lo corriges. El sistema toma nota de cada corrección (el tono, la longitud, lo que tú nunca dirías) y la tanda siguiente ya la aplica. Compara la primera con la cuarta y verás qué ha aprendido.",
         "time": "Gratis: nada se envía hasta que compres"
       }
     ],
@@ -183,7 +183,7 @@
     "features": [
       {
         "title": "Tú apruebas lo que sale",
-        "description": "Unos minutos al día para revisar los correos preparados. Nada se envía sin tu visto bueno, y puedes desactivar la aprobación cuando confíes en el sistema."
+        "description": "Unos minutos al día para revisar los correos preparados. Nada se envía sin tu visto bueno. Cuando hayas aprobado a mano los primeros, puedes quitar la aprobación si quieres."
       },
       {
         "title": "Dominio propio, calentado con paciencia",
@@ -222,7 +222,7 @@
   },
   "pricing": {
     "eyebrow": "Precios",
-    "heading": "Desde 1€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
+    "heading": "De 0,77€ a 1€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
     "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta antes, el sistema se para. Si no, cierra con elegancia.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan. Lo único recurrente es tu dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
@@ -231,7 +231,7 @@
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
     "requestAccess": "Empieza con 20 mensajes gratis",
-    "talkToFounder": "Hablar con el fundador →",
+    "talkToFounder": "Hablar 15 minutos con el fundador →",
     "plans": [
       {
         "name": "Para empezar",
@@ -285,7 +285,7 @@
     "ctaButton": "Probar la app gratis",
     "legalPre": "¿Prefieres verlo antes con el fundador?",
     "legalMailtoLink": "Escríbeme directamente.",
-    "legalCalLink": "Reservar reunión"
+    "legalCalLink": "Reservar 15 minutos"
   },
   "producto": {
     "metaTitle": "Producto — RevCognition | Prospección en frío, de principio a fin",
@@ -344,7 +344,7 @@
       "depth": [
         {
           "title": "Apruebas lo que sale, y solo eso",
-          "body": "En el Centro de Aprobación ves cada mensaje ya redactado —asunto y cuerpo, con el nombre, el cargo y el LinkedIn del contacto— antes de que salga. Editas el texto si quieres, despliegas la secuencia completa de seguimientos, marcas los que apruebas y descartas el resto. Cuando confíes en el sistema, puedes desactivar la aprobación y dejar que salgan solos."
+          "body": "En el Centro de Aprobación ves cada mensaje ya redactado —asunto y cuerpo, con el nombre, el cargo y el LinkedIn del contacto— antes de que salga. Editas el texto si quieres, despliegas la secuencia completa de seguimientos, marcas los que apruebas y descartas el resto. Cuando hayas aprobado a mano los primeros, puedes quitar la aprobación, si quieres, y dejar que salgan solos."
         }
       ],
       "oneLiners": [
@@ -476,7 +476,7 @@
         },
         {
           "q": "¿Cuánto control tengo?",
-          "a": "Todo el que quieras. Cada correo se prepara pero no sale hasta que lo apruebas —una revisión de unos minutos al día— y puedes editar el texto antes de enviarlo. Si prefieres delegar, desactivas la aprobación y los envíos salen solos. El perfil comercial que guía cada mensaje lo ajustas tú cuando quieras."
+          "a": "Todo el que quieras. Cada correo se prepara pero no sale hasta que lo apruebas —una revisión de unos minutos al día— y puedes editar el texto antes de enviarlo. Si prefieres delegar, cuando hayas aprobado a mano los primeros puedes quitar la aprobación y los envíos salen solos; es opcional. El perfil comercial que guía cada mensaje lo ajustas tú cuando quieras."
         },
         {
           "q": "¿En qué idioma escribe?",
@@ -776,7 +776,7 @@
       },
       {
         "title": "La IA redacta; tú apruebas antes del envío",
-        "body": "Una IA escribe los borradores a partir de tu web y de señales públicas de cada empresa. Tú los revisas y los apruebas antes de que salgan; si un día prefieres delegar, puedes desactivar la aprobación."
+        "body": "Una IA escribe los borradores a partir de tu web y de señales públicas de cada empresa. Tú los revisas y los apruebas antes de que salgan. Cuando hayas aprobado a mano los primeros, puedes quitar la aprobación si quieres."
       }
     ],
     "footnote": "Plazos de conservación, encargados del tratamiento y cómo ejercer tus derechos: en la <privacyLink>política de privacidad</privacyLink>."
