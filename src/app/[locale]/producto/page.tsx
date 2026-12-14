@@ -4,6 +4,7 @@ import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
 import {getTranslations, setRequestLocale} from "next-intl/server";
 import {buildAlternates} from "@/i18n/metadata";
+import {FaqJsonLd} from "@/components/JsonLd";
 
 // This route has a page-level generateMetadata (getTranslations) so Next renders
 // it dynamically; @cloudflare/next-on-pages requires non-static routes to run on
@@ -51,6 +52,7 @@ export default async function ProductoPage({params}: {params: Promise<{locale: s
   setRequestLocale(locale);
   return (
     <>
+      <FaqJsonLd locale={locale} />
       <Nav />
       <main id="main">
         <Producto />

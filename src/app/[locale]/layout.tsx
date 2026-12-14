@@ -6,6 +6,7 @@ import {setRequestLocale, getTranslations} from "next-intl/server";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
+import {SiteJsonLd} from "@/components/JsonLd";
 import "../globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -94,6 +95,7 @@ export default async function LocaleLayout({
         >
           {t("skipToContent")}
         </a>
+        <SiteJsonLd locale={locale} />
         <NextIntlClientProvider>
           <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
