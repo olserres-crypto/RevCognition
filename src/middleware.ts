@@ -15,8 +15,8 @@ export default function middleware(request: NextRequest) {
 }
 
 export const config = {
-  // Excluye api, _next, /analisis y /soluciones/servicios-b2b (redirects en
+  // Excluye api, _next, /analisis, /terms y /soluciones/servicios-b2b (redirects en
   // next.config; se excluyen para que next-intl no intercepte antes en el
   // worker de next-on-pages) y cualquier ruta con extensión (og.png, favicon...).
-  matcher: ['/((?!api|_next|_vercel|analisis|soluciones/servicios-b2b|.*\\..*).*)']
+  matcher: ['/((?!api|_next|_vercel|analisis|terms|soluciones/servicios-b2b|.*\\..*).*)']
 };

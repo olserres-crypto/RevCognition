@@ -23,6 +23,10 @@ const nextConfig: NextConfig = {
       {source: "/soluciones/servicios-b2b", destination: "/", statusCode: 301},
       {source: "/es/soluciones/servicios-b2b", destination: "/", statusCode: 301},
       {source: "/:locale(en|fr)/soluciones/servicios-b2b", destination: "/:locale", statusCode: 301},
+      // Las condiciones de uso viven en la app (/terms, sin prefijo de idioma); la pagina de la web se borro
+      // el 2026-10-03 y Search Console la tiene indexada. 301 directo a la app, tambien desde /es/terms.
+      {source: "/terms", destination: `${APP_URL}/terms`, statusCode: 301},
+      {source: "/:locale(es|en|fr)/terms", destination: `${APP_URL}/terms`, statusCode: 301},
     ];
   },
 };
