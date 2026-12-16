@@ -41,7 +41,7 @@
         "Une page pour votre campagne, rédigée à partir de votre site, que vous modifiez à votre goût (si vous choisissez cette option).",
         "Tout le processus ne vous prend que quelques minutes par jour."
       ],
-      "after": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € + 100 crédits)."
+      "after": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € par an + 100 crédits)."
     },
     "signalCard": {
       "detected": "Signal détecté · il y a 3 heures",
@@ -108,7 +108,7 @@
       "label": "RevCognition",
       "what": "Trouve les prospects qui correspondent, écrit un message pour chacun et n'envoie rien que vous n'ayez vu.",
       "cost": "Essai : 0 €",
-      "costNote": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € + 100 crédits).",
+      "costNote": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € par an + 100 crédits).",
       "link": "Voir les tarifs →"
     }
   },

@@ -41,7 +41,7 @@
         "A page for your campaign, written from your website, that you edit as you like (if you choose that option).",
         "The whole process takes only a few minutes a day."
       ],
-      "after": "To send: from €100 ex. VAT (sending domain €20 + 100 credits)."
+      "after": "To send: from €100 ex. VAT (sending domain €20 a year + 100 credits)."
     },
     "signalCard": {
       "detected": "Signal detected · 3 hours ago",
@@ -108,7 +108,7 @@
       "label": "RevCognition",
       "what": "Finds prospects that fit, writes a message for each one, and sends nothing you haven't seen.",
       "cost": "Trial: €0",
-      "costNote": "To send: from €100 ex. VAT (sending domain €20 + 100 credits).",
+      "costNote": "To send: from €100 ex. VAT (sending domain €20 a year + 100 credits).",
       "link": "See pricing →"
     }
   },

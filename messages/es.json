@@ -41,7 +41,7 @@
         "Una página para tu campaña, escrita a partir de tu web, que editas a tu gusto (si eliges esa opción).",
         "Todo el proceso te lleva solo unos minutos al día."
       ],
-      "after": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € + 100 créditos)."
+      "after": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € al año + 100 créditos)."
     },
     "signalCard": {
       "detected": "Señal detectada · hace 3 horas",
@@ -108,7 +108,7 @@
       "label": "RevCognition",
       "what": "Encuentra prospectos que encajan, escribe un mensaje para cada uno y no envía nada sin que lo veas.",
       "cost": "Probar: 0 €",
-      "costNote": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € + 100 créditos).",
+      "costNote": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € al año + 100 créditos).",
       "link": "Ver precios →"
     }
   },
