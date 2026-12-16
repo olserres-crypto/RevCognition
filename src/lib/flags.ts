@@ -15,6 +15,11 @@ export const LISTA_APARTE = TABLA_COMPARATIVA && process.env.NEXT_PUBLIC_LISTA_A
 // ellas. Cuando LEGAL de sus versiones: anadir "fr" y "en" aqui (un commit, una linea).
 export const TABLA_LOCALES: readonly string[] = ["es"];
 
+// Una sola condicion para el layout (que borra los mensajes del cliente), la pagina y la
+// calculadora: si divergen, el componente pediria mensajes ya borrados.
+export const tablaVisible = (locale: string) => TABLA_COMPARATIVA && TABLA_LOCALES.includes(locale);
+export const listaVisible = (locale: string) => LISTA_APARTE && TABLA_LOCALES.includes(locale);
+
 // Calculadora (1427A) y frase del pack de 1.300 (1428A), P1352: presentacion, sin cambiar
 // ninguna cifra. ENCENDIDAS por defecto y separables: si el arquitecto no las aprueba al dar
 // su «si» al lote, se cambia a `false` aqui (un commit, una linea) y la pagina sale sin ellas

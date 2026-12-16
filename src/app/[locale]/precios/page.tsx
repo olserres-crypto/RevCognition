@@ -7,7 +7,7 @@ import { Footer } from "@/components/sections/Footer";
 import {UpdatedOn} from "@/components/UpdatedOn";
 import {getTranslations, setRequestLocale} from "next-intl/server";
 import {buildAlternates, buildSocial} from "@/i18n/metadata";
-import {PROPUESTA_PRECIOS, TABLA_COMPARATIVA, TABLA_LOCALES} from "@/lib/flags";
+import {PROPUESTA_PRECIOS, tablaVisible} from "@/lib/flags";
 
 // B-2969: pagina de precios propia (/precios, /en/pricing, /fr/tarifs por `pathnames`).
 // Mismo patron que /producto: generateMetadata con getTranslations => dinamica => Edge
@@ -45,7 +45,7 @@ export default async function PreciosPage({params}: {params: Promise<{locale: st
         </header>
         <Pricing detailed />
         {PROPUESTA_PRECIOS && <Calculadora />}
-        {TABLA_COMPARATIVA && TABLA_LOCALES.includes(locale) && <TablaComparativa />}
+        {tablaVisible(locale) && <TablaComparativa />}
         <section id="prueba" className="py-12 sm:py-16 border-t border-[var(--color-border)]">
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <h2 className="text-2xl sm:text-3xl text-[var(--color-ink)] mb-4">{t("trialHeading")}</h2>

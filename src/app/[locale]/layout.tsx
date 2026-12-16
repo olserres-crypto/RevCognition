@@ -3,7 +3,7 @@ import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
 import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
-import {LISTA_APARTE, PROPUESTA_PRECIOS, TABLA_COMPARATIVA, TABLA_LOCALES} from "@/lib/flags";
+import {PROPUESTA_PRECIOS, listaVisible, tablaVisible} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
@@ -18,9 +18,8 @@ async function clientMessages(locale: string) {
   const tarifas = {...(messages.tarifas as Record<string, unknown>)};
   const calc = {...(tarifas.calc as Record<string, unknown>)};
   const pricing = {...(messages.pricing as Record<string, unknown>)};
-  const tablaAqui = TABLA_LOCALES.includes(locale);
-  if (!TABLA_COMPARATIVA || !tablaAqui) delete tarifas.comparison;
-  if (!LISTA_APARTE || !tablaAqui) {
+  if (!tablaVisible(locale)) delete tarifas.comparison;
+  if (!listaVisible(locale)) {
     delete calc.elsewhere;
     delete calc.elsewhereHeading;
   }
