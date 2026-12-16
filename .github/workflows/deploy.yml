@@ -54,3 +54,9 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: 6aa937f9d72144316457a2dd4b252ffe
           command: pages deploy .vercel/output/static --project-name=revcognition --branch=main
+
+      - name: Comprobar la web publica tras publicar (B-2982)
+        # El 14-dic un despliegue salio en verde con la portada en 404 casi 14 h. Este paso
+        # pide la portada y 5 rutas y pone el despliegue en ROJO si alguna no da 200 con su
+        # contenido. Reintenta ~2 min: el dominio tarda unos segundos en apuntar al nuevo.
+        run: node scripts/check-live.mjs https://revcognition.com
