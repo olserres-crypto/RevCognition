@@ -40,7 +40,7 @@
         "Corriges cada tanda; la siguiente recoge tus correcciones.",
         "Todo el proceso te lleva solo unos minutos al día."
       ],
-      "after": "Para enviar: desde 150 € sin IVA (dominio de envío 50 € + 100 créditos)."
+      "after": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € + 100 créditos)."
     },
     "signalCard": {
       "detected": "Señal detectada · hace 3 horas",
@@ -107,7 +107,7 @@
       "label": "RevCognition",
       "what": "Encuentra prospectos que encajan, escribe un mensaje para cada uno y no envía nada sin que lo veas.",
       "cost": "Probar: 0 €",
-      "costNote": "Para enviar: desde 150 € sin IVA (dominio de envío 50 € + 100 créditos).",
+      "costNote": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € + 100 créditos).",
       "link": "Ver precios →"
     }
   },
@@ -201,7 +201,7 @@
       },
       {
         "title": "Seis remitentes con firma propia",
-        "description": "Tus correos salen repartidos entre seis buzones, incluidos en el setup: no compras ninguno. Cada uno lleva nombre y cargo reales, para cuidar la reputación del dominio."
+        "description": "Tus correos salen repartidos entre seis buzones, incluidos con el dominio de envío: no compras ninguno. Cada uno lleva nombre y cargo reales, para cuidar la reputación del dominio."
       },
       {
         "title": "Cada interesado llega a ti",
@@ -224,12 +224,13 @@
   },
   "pricing": {
     "eyebrow": "Precios",
-    "heading": "De 0,77€ a 1€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
+    "heading": "De 0,62€ a 0,80€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
     "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta, la secuencia se para. Si no contesta, termina con un último correo de cierre.",
-    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
+    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
-    "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
+    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes a hasta 50 personas nuevas al día como máximo; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras. Mientras tanto tus buzones siguen calentándose; tras una pausa de 7 días o más, los envíos nuevos se reanudan poco a poco, empezando por unos pocos al día.",
+    "startPrice": "Probar es gratis. Para enviar: 100€ (sin IVA) en pago único, el dominio de envío (20€) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
@@ -253,10 +254,10 @@
       }
     ],
     "setup": {
-      "title": "Setup: 50€ (sin IVA), pago único.",
-      "description": "Todo lo necesario para enviar desde un dominio dedicado a tu empresa, sin comprar buzones aparte.",
+      "title": "Dominio de envío: 20€ (sin IVA), pago único.",
+      "description": "El dominio de envío lo registramos y gestionamos nosotros, solo para tu empresa. Incluye todo lo necesario para enviar desde él, sin comprar buzones aparte.",
       "includes": [
-        "Compra y configuración del dominio de envío",
+        "Registro y configuración del dominio de envío",
         "Auto-configuración de SPF, DKIM y DMARC",
         "Clasificación automática de respuestas (interesado, no interesado, hostil, fuera de oficina)",
         "Calentamiento automático del dominio: el volumen sube poco a poco hasta alcanzar el volumen pleno en la cuarta semana",
@@ -493,7 +494,7 @@
         },
         {
           "q": "¿Qué cuesta?",
-          "a": "Probar es gratis. Para enviar, un setup inicial de 50€, pago único, para dejar la cuenta lista, y luego packs de créditos desde 100€ (100 créditos), con descuento por volumen: 600 créditos por 500€ y 1.300 créditos por 1.000€. Precios sin impuestos: el IVA aplicable se añade en factura según el país de tu empresa. 1 crédito = 1 persona nueva a la que llega tu primer email, y un email rebotado no consume ninguno; los seguimientos de esa misma secuencia no gastan crédito extra. Sin permanencia y los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo."
+          "a": "Probar es gratis. Para enviar, el dominio de envío, 20€ en pago único, que registramos y dejamos listo para tu empresa, y luego packs de créditos desde 80€ (100 créditos), con descuento por volumen: 600 créditos por 400€ y 1.300 créditos por 800€. Precios sin impuestos: el IVA aplicable se añade en factura según el país de tu empresa. 1 crédito = 1 persona nueva a la que llega tu primer email, y un email rebotado no consume ninguno; los seguimientos de esa misma secuencia no gastan crédito extra. Sin permanencia y los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo."
         },
         {
           "q": "¿Funciona en mi sector o en mi país?",
@@ -517,7 +518,7 @@
         },
         {
           "q": "¿Tengo que comprar buzones?",
-          "a": "No. La mayoría de plataformas te los pide antes de empezar. Aquí no hacen falta para probar, y al comprar los seis remitentes vienen incluidos en el setup."
+          "a": "No. La mayoría de plataformas te los pide antes de empezar. Aquí no hacen falta para probar, y al comprar los seis remitentes vienen incluidos con el dominio de envío."
         },
         {
           "q": "¿Cuándo salen mis primeros correos?",
@@ -907,7 +908,7 @@
   },
   "tarifas": {
     "metaTitle": "Precios: un pago por persona contactada, sin suscripción",
-    "metaDescription": "Packs de 100, 600 y 1.300 créditos, de 1 € a 0,77 € por persona contactada. Setup de 50 €, prueba gratis de 20 mensajes y sin permanencia.",
+    "metaDescription": "Packs de 100, 600 y 1.300 créditos, de 0,80 € a 0,62 € por persona contactada. Dominio de envío de 20 €, prueba gratis de 20 mensajes y sin permanencia.",
     "ogAlt": "RevCognition — Precios",
     "h1": "Precios de RevCognition",
     "intro": "Pagas por persona contactada, no por asientos ni por suscripción. Esta página reúne lo que cuesta, lo que incluye y cómo funciona la prueba gratis.",
@@ -918,7 +919,7 @@
       "row": "Pack de {credits} créditos: {perCredit} por persona, unos {monthly} al mes",
       "lasts": "te dura unos {monthsText} {months, plural, one {mes} other {meses}}",
       "lastsUnderMonth": "no te llega al mes",
-      "note": "Más el setup de 50 € una sola vez y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros.",
+      "note": "Más el dominio de envío, 20 € una sola vez, y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros.",
       "elsewhereHeading": "En otras herramientas, a menudo se paga por separado:",
       "elsewhere": [
         "Una cuota mensual por el plan",
@@ -950,7 +951,7 @@
         },
         {
           "label": "Dominio de envío y 6 buzones",
-          "us": "Incluidos: un dominio dedicado a tu empresa (puesta en marcha de 50 €)",
+          "us": "Incluidos: un dominio dedicado a tu empresa (20 €, pago único)",
           "others": "Se contratan aparte, o se envía desde dominios del proveedor"
         },
         {
@@ -968,7 +969,7 @@
       "source": "Comparación orientativa, elaborada con los precios publicados por cinco herramientas de prospección por correo, consultados el 16/12/2026. Cada proveedor tiene sus propias condiciones."
     },
     "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
-    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
+    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más."
   }
 }

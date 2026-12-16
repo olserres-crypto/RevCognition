@@ -42,7 +42,7 @@ export function Calculadora() {
             const months = n ? p.prospects / n : 0;
             return (
               <li key={p.plan} className="tabular-nums">
-                {t("row", {credits: num(p.prospects), perCredit: eur(p.perUnit, 2), monthly: eur(n * p.perUnit)})}
+                {t("row", {credits: num(p.prospects), perCredit: eur(p.perUnit, 2), monthly: eur((n * p.price) / p.prospects)})}
                 {n > 0 && (
                   <> · {months < 1 ? t("lastsUnderMonth") : t("lasts", {months: Math.round(months * 10) / 10, monthsText: num(months, 1)})}</>
                 )}

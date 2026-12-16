@@ -144,9 +144,9 @@ Librería: **framer-motion**.
 ## Voz y tono
 
 **Principios:**
-- **Concreta antes que aspiracional.** "1€ por prospecto" > "precio competitivo". "10-15 minutos" > "setup rápido".
+- **Concreta antes que aspiracional.** "0,80€ por prospecto" > "precio competitivo". "10-15 minutos" > "setup rápido".
 - **Negación honesta como gancho.** "Sin agencias. Sin perder el tiempo." Establece qué NO hace antes de qué sí.
-- **Precios son precios.** Sin asteriscos. Sin "a partir de". "Setup único: 50€. Se paga una sola vez."
+- **Precios son precios.** Sin asteriscos. Sin "a partir de". "Dominio de envío: 20€. Se paga una sola vez."
 - **Transparencia sobre el estado.** "Beta cerrada · 2 fundadores" — no esconder tamaño. La transparencia es la validación.
 - **Sin hype words.** No "AI-powered", "revolutionary", "game-changing", "next-gen". Si hay un LLM dentro, se dice "Un LLM combina…" (concreto).
 - **Español castellano**, no neutro. "a medida", "propuesta", "tono". No "customizado".

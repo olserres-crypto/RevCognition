@@ -62,6 +62,10 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
         <p className="text-[var(--color-slate)] text-sm mb-4 max-w-2xl">
           {detailed ? tt("noCommitment") : t("noCommitment")}
         </p>
+        {/* 1469A (P1378/P1379): el precio segun el ritmo; «hasta 50», sin prometer 50 sostenidas (B-2964). */}
+        <p className="text-[var(--color-slate)] text-sm mb-4 max-w-2xl">
+          {t("pace")}
+        </p>
         <p className="text-[var(--color-ink)] text-base font-semibold mb-12 max-w-2xl">
           {t("startPrice")}
         </p>

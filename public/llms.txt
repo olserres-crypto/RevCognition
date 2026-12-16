@@ -9,16 +9,17 @@ RevCognition is cold-email prospecting for small service firms that live on refe
 ## Produit
 - [Accueil (français)](https://revcognition.com/fr): ce que fait RevCognition, comment ça marche, tarifs.
 - [Produit en détail et questions fréquentes](https://revcognition.com/fr/producto): mise en route, quotidien, délivrabilité, questions fréquentes.
-- [Tarifs](https://revcognition.com/fr/tarifs): packs, mise en place, calculateur par prospect contacté et essai gratuit expliqué. Aussi en [español](https://revcognition.com/precios) et en [English](https://revcognition.com/en/pricing).
+- [Tarifs](https://revcognition.com/fr/tarifs): packs, domaine d'envoi, calculateur par prospect contacté et essai gratuit expliqué. Aussi en [español](https://revcognition.com/precios) et en [English](https://revcognition.com/en/pricing).
 - [Tarifs en Markdown](https://revcognition.com/pricing.md): prix et conditions.
 
 ## Tarifs (hors taxes)
 - Essai gratuit : 20 messages en 4 lots de 5, sans carte, avec votre e-mail professionnel ; un essai par entreprise ; 20 essais ouverts par mois. Rien n'est envoyé pendant l'essai.
-- Mise en place (paiement unique) : 50 €. Domaine d'envoi dédié, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs.
-- Packs de crédits : 100 crédits pour 100 € ; 600 crédits pour 500 € ; 1 300 crédits pour 1 000 €. Pas d'abonnement ; les crédits n'expirent pas tant que vous utilisez le compte.
+- Domaine d'envoi (paiement unique) : 20 €. Domaine d'envoi dédié, enregistré et géré par nous pour votre seule entreprise, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs.
+- Packs de crédits : 100 crédits pour 80 € ; 600 crédits pour 400 € ; 1 300 crédits pour 800 €. Pas d'abonnement ; les crédits n'expirent pas tant que vous utilisez le compte.
 - 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail ; si l'e-mail rebondit, le crédit revient ; les relances de la même séquence ne consomment pas de crédit.
 - Renouvellement du domaine d'envoi : 20 € par an à partir de la deuxième année.
-- Pour commencer à envoyer : 150 € (mise en place + 100 crédits).
+- Pour commencer à envoyer : 100 € (domaine d'envoi + 100 crédits).
+- Rythme : jusqu'à 50 nouvelles personnes par jour au maximum en vitesse de croisière, atteint progressivement en environ 5 semaines d'envoi ; on peut ralentir ou mettre en pause.
 - Aucune promesse de rendez-vous.
 
 ## Confiance et conformité

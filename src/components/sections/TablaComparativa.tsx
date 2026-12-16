@@ -4,7 +4,7 @@ import {getTranslations} from "next-intl/server";
 // incluido frente a creditos», SIN nombrar marcas. Es
 // publicidad comparativa: solo se pinta con TABLA_COMPARATIVA (src/lib/flags.ts), encendida
 // con el «si» del arquitecto al texto de LEGAL (1462A). La pagina de precios no depende de ella.
-// PENDIENTE DEL CAMBIO DE PRECIOS (P1377): fila 3 (`rows.3.us`, «puesta en marcha de 50 €»).
+// Fila 3 (`rows.3.us`): dominio de envio de 20 €, pago unico (P1378).
 export async function TablaComparativa() {
   const t = await getTranslations("tarifas.comparison");
   const rows = t.raw("rows") as {label: string; us: string; others: string}[];

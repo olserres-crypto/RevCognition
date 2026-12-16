@@ -1,8 +1,7 @@
 // B-2969: la tabla «todo incluido frente a creditos» es publicidad comparativa. LEGAL dio su
 // texto (BZ-088 §3) y el arquitecto lo aprobo (1462A, P1377): ENCENDIDA por defecto en la rama
 // carril-139-M2, sin publicar. Vista previa sin ella: NEXT_PUBLIC_TABLA_COMPARATIVA=0.
-// PENDIENTE DEL CAMBIO DE PRECIOS (P1377): la fila 3 (`tarifas.comparison.rows.3.us`, «puesta en
-// marcha de 50 €») no se toca aqui; la cambia el censo unico de precios de la directa.
+// Fila 3 (`tarifas.comparison.rows.3.us`): ya con el dominio de envio de 20 € (P1378, carril 139-P-WEB).
 export const TABLA_COMPARATIVA = process.env.NEXT_PUBLIC_TABLA_COMPARATIVA !== "0";
 
 // Lista «en otras herramientas, a menudo se paga por separado» de la calculadora: NO es texto
