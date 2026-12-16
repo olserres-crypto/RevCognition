@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "Ce qu'il fait pour vous",
     "heading": "Tout le travail mécanique de la prospection, fait.",
-    "intro": "RevCognition est une application de prospection à froid par e-mail pour les cabinets et les petites entreprises de services qui vivent du bouche-à-oreille. Elle lit votre site, trouve les entreprises qui correspondent à votre client idéal, vérifie les contacts et écrit un e-mail différent pour chacun ; par défaut, vous le validez avant l'envoi. L'essai est gratuit ; pour envoyer, à partir de 150 € HT, sans abonnement.",
+    "intro": "RevCognition est une application de prospection à froid par e-mail pour les cabinets et les petites entreprises de services qui vivent du bouche-à-oreille. Elle lit votre site, trouve les entreprises qui correspondent à votre client idéal, vérifie les contacts et écrit un e-mail différent pour chacun ; par défaut, vous le validez avant l'envoi. L'essai est gratuit ; pour envoyer, vous payez par personne contactée, sans abonnement.",
     "features": [
       {
         "title": "Vous validez ce qui part",
@@ -229,7 +229,7 @@
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que la mise en place prépare. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
-    "startPrice": "L'essai est gratuit. Pour envoyer : 150 € (HT) en paiement unique, la mise en place (50 €) plus le premier pack de 100 crédits (100 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture chaque mois : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, écrire à 200 nouvelles personnes en un mois coûte au plus 200 € de crédits, sans abonnement mensuel.",
+    "startPrice": "L'essai est gratuit. Pour envoyer : 150 € (HT) en paiement unique, la mise en place (50 €) plus le premier pack de 100 crédits (100 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture chaque mois : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, vous payez par personne contactée, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",

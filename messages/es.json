@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "Qué hace por ti",
     "heading": "Todo el trabajo mecánico de la prospección, hecho.",
-    "intro": "RevCognition es una aplicación de prospección por correo en frío para despachos y pequeñas empresas de servicios que viven de la recomendación. Lee tu web, encuentra empresas que encajan con tu cliente ideal, verifica los contactos y escribe un correo distinto para cada uno; por defecto, tú lo apruebas antes de que salga. Probar es gratis; enviar, desde 150 € sin IVA y sin suscripción.",
+    "intro": "RevCognition es una aplicación de prospección por correo en frío para despachos y pequeñas empresas de servicios que viven de la recomendación. Lee tu web, encuentra empresas que encajan con tu cliente ideal, verifica los contactos y escribe un correo distinto para cada uno; por defecto, tú lo apruebas antes de que salga. Probar es gratis; para enviar, pagas por persona contactada, sin suscripción.",
     "features": [
       {
         "title": "Tú apruebas lo que sale",
@@ -229,7 +229,7 @@
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
-    "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí, escribir a 200 personas nuevas en un mes cuesta como mucho 200 € en créditos, sin cuota mensual.",
+    "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
