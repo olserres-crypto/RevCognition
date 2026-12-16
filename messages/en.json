@@ -30,7 +30,7 @@
     "line1": "Your clients come",
     "line1Accent": "from referrals.",
     "line2": "And there's no time left to go find more.",
-    "subtitle": "RevCognition reads your website, finds companies that match your ideal client and writes a different email for each one. You correct and approve it: nothing goes out without your OK.",
+    "subtitle": "RevCognition reads your website, finds companies that match your ideal client and writes a different email for each one. You correct and approve it: by default, nothing goes out without your OK.",
     "ctaPrimary": "See my 20 free messages",
     "ctaSecondary": "See how it works",
     "trial": {
@@ -59,7 +59,7 @@
       "stateDraft": "Drafting",
       "statePending": "Awaiting your approval",
       "stateApproved": "Approved by you · queued",
-      "approveHint": "Nothing goes out without your OK.",
+      "approveHint": "By default, nothing goes out without your OK.",
       "approvedAt": "Approved today, 08:42",
       "approve": "Approve"
     },
@@ -185,10 +185,10 @@
     "features": [
       {
         "title": "You approve what goes out",
-        "description": "A few minutes a day to review the prepared emails. Nothing goes out without your sign-off. Once you have approved the first ones by hand, you can remove approval if you want."
+        "description": "A few minutes a day to review the prepared emails. By default, nothing goes out without your OK. Once you have approved the first ones by hand, you can remove approval if you want."
       },
       {
-        "title": "Your own domain, warmed up patiently",
+        "title": "A domain dedicated to your company, warmed up patiently",
         "description": "A dedicated sending domain that ramps up its volume gradually over the first few weeks, to land in the inbox instead of spam."
       },
       {
@@ -205,7 +205,7 @@
       },
       {
         "title": "Every click lands on your page",
-        "description": "Your sending domain shows a page with your logo, your colours and a contact form, written from your profile. Visitors know who's writing to them; if they fill in the form or reply with interest, the sequence pauses and we tell you right away."
+        "description": "The sending domain dedicated to your company shows a page with your logo, your colours and a contact form, written from your profile. Visitors know who's writing to them; if they fill in the form or reply with interest, the sequence pauses and we tell you right away."
       },
       {
         "title": "You decide how each interested lead is handled",
@@ -226,9 +226,9 @@
     "eyebrow": "Pricing",
     "heading": "€0.77 to €1 per credit. The bigger the pack, the cheaper each one gets.",
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply first, the system stops. If not, it closes gracefully.",
-    "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and approve before it goes out. It's sent from your own sending domain and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
+    "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
-    "noCommitment": "No commitment, no subscription. Credits never expire. The only recurring cost is your sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
+    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
     "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). What you approved in the trial stays queued and comes out of those credits. A lead-gen agency bills you every month and hiring someone to prospect costs a salary; here you pay once and only carry on if it works for you.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
@@ -254,7 +254,7 @@
     ],
     "setup": {
       "title": "Setup: €50 (VAT excl.) — one-time.",
-      "description": "Everything you need to send from your dedicated domain, with no mailboxes to buy separately.",
+      "description": "Everything you need to send from a domain dedicated to your company, with no mailboxes to buy separately.",
       "includes": [
         "Purchase and setup of the sending domain",
         "Automatic SPF, DKIM, and DMARC configuration",
@@ -294,7 +294,7 @@
   },
   "producto": {
     "metaTitle": "Product — RevCognition | Cold outreach, start to finish",
-    "metaDescription": "Your first messages in a few minutes, with no mailboxes to buy; a short daily review; your own domain warmed up gradually, and replies sorted for you.",
+    "metaDescription": "Your first messages in a few minutes, with no mailboxes to buy; a short daily review; a domain dedicated to your company, warmed up gradually, and replies sorted for you.",
     "ogAlt": "RevCognition — the product in detail.",
     "hero": {
       "eyebrow": "Product",
@@ -328,7 +328,7 @@
         },
         {
           "title": "Every click lands on a page of yours, with nothing to design",
-          "body": "When your campaign goes live, your sending domain shows a page with your logo, your colours and what you offer, written from your profile. Anyone who clicks an email, or looks up who is writing to them, finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you'd rather use your own page, your emails link there instead."
+          "body": "When your campaign goes live, the sending domain dedicated to your company shows a page with your logo, your colours and what you offer, written from your profile. Anyone who clicks an email, or looks up who is writing to them, finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you'd rather use your own page, your emails link there instead."
         }
       ],
       "oneLiners": [
@@ -345,7 +345,7 @@
     "diaADia": {
       "eyebrow": "Day to day",
       "title": "A few minutes a day. The rest happens on its own.",
-      "intro": "Human judgment stays at the center: nothing goes out without your approval, but the review is a short daily session, not constant configuration.",
+      "intro": "Human judgment stays at the center: by default, nothing goes out without your OK, but the review is a short daily session, not constant configuration.",
       "depth": [
         {
           "title": "You approve what goes out, and only that",
@@ -477,11 +477,11 @@
       "items": [
         {
           "q": "Will I end up in spam?",
-          "a": "It's the first thing we take care of. You send from your own, dedicated domain — not a shared one — and its reputation warms up gradually over the first four weeks, until it reaches full sending volume. On top of that, every email address is verified before writing, so bounces stay low and your messages land in the inbox."
+          "a": "It's the first thing we take care of. You send from a domain dedicated to your company — not a shared one — and its reputation warms up gradually over the first four weeks, until it reaches full sending volume. On top of that, every email address is verified before writing, so bounces stay low and your messages land in the inbox."
         },
         {
           "q": "How much control do I have?",
-          "a": "As much as you want. Every email is prepared but doesn't go out until you approve it — a review of a few minutes a day — and you can edit the text before sending. If you'd rather delegate, once you have approved the first ones by hand you can remove approval and sends go out on their own; it's optional. The commercial profile that guides every message is yours to adjust whenever you want."
+          "a": "As much as you want. By default, every email is prepared but doesn't go out until you approve it — a review of a few minutes a day — and you can edit the text before sending. If you'd rather delegate, once you have approved the first ones by hand you can remove approval and sends go out on their own; it's optional. The commercial profile that guides every message is yours to adjust whenever you want."
         },
         {
           "q": "What language does it write in?",
@@ -493,7 +493,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "Trying it is free. To send, a one-time setup fee of €50 to get the account ready, then credit packs starting at €100 (100 credits), with volume discounts: 600 credits for €500 and 1,300 credits for €1,000. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits never expire. The only recurring cost is your sending domain: €20 a year from year two."
+          "a": "Trying it is free. To send, a one-time setup fee of €50 to get the account ready, then credit packs starting at €100 (100 credits), with volume discounts: 600 credits for €500 and 1,300 credits for €1,000. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two."
         },
         {
           "q": "Does it work in my industry or country?",
@@ -525,11 +525,11 @@
         },
         {
           "q": "What if it doesn't work for me?",
-          "a": "We don't promise meetings. We promise this: you pay for each person who receives your first email. If it bounces, the credit comes back on its own. And credits never expire."
+          "a": "We don't promise meetings. We promise this: you pay for each person who receives your first email. If it bounces, the credit comes back on its own. And credits don't expire while you use the account."
         },
         {
           "q": "What do people see when they click a link in my emails?",
-          "a": "Your company: once your campaign is live, a page on your sending domain with your logo, your colours, what you offer and a form to contact you. It isn't a generic RevCognition page: visitors know who is writing to them and can reply without looking you up. If you already have a campaign page, you can use it instead."
+          "a": "Your company: once your campaign is live, a page on the sending domain dedicated to your company with your logo, your colours, what you offer and a form to contact you. It isn't a generic RevCognition page: visitors know who is writing to them and can reply without looking you up. If you already have a campaign page, you can use it instead."
         }
       ]
     },

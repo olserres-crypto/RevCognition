@@ -30,7 +30,7 @@
     "line1": "Vous vivez",
     "line1Accent": "du bouche-à-oreille.",
     "line2": "Et il ne vous reste pas de temps pour prospecter.",
-    "subtitle": "RevCognition lit votre site, trouve les entreprises qui correspondent à votre client idéal et écrit un e-mail différent pour chacune. Vous le corrigez et le validez : rien ne part sans votre accord.",
+    "subtitle": "RevCognition lit votre site, trouve les entreprises qui correspondent à votre client idéal et écrit un e-mail différent pour chacune. Vous le corrigez et le validez : par défaut, rien ne part sans votre accord.",
     "ctaPrimary": "Voir mes 20 messages offerts",
     "ctaSecondary": "Voir comment ça marche",
     "trial": {
@@ -59,7 +59,7 @@
       "stateDraft": "Rédaction en cours",
       "statePending": "En attente de votre validation",
       "stateApproved": "Validé par vous · en file d'attente",
-      "approveHint": "Rien ne part sans votre accord.",
+      "approveHint": "Par défaut, rien ne part sans votre accord.",
       "approvedAt": "Validé aujourd'hui, 08h42",
       "approve": "Valider"
     },
@@ -185,10 +185,10 @@
     "features": [
       {
         "title": "Vous validez ce qui part",
-        "description": "Quelques minutes par jour pour relire les e-mails préparés. Rien ne part sans votre accord. Une fois les premiers validés à la main, vous pouvez supprimer la validation si vous le souhaitez."
+        "description": "Quelques minutes par jour pour relire les e-mails préparés. Par défaut, rien ne part sans votre accord. Une fois les premiers validés à la main, vous pouvez supprimer la validation si vous le souhaitez."
       },
       {
-        "title": "Domaine propre, chauffé avec patience",
+        "title": "Un domaine dédié à votre entreprise, chauffé avec patience",
         "description": "Un domaine d'envoi dédié qui augmente son volume progressivement pendant les premières semaines, pour arriver dans la boîte de réception et non dans les spams."
       },
       {
@@ -205,7 +205,7 @@
       },
       {
         "title": "Chaque clic arrive sur votre page",
-        "description": "Votre domaine d'envoi affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
+        "description": "Le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
       },
       {
         "title": "Vous choisissez comment traiter chaque prospect intéressé",
@@ -226,9 +226,9 @@
     "eyebrow": "Tarifs",
     "heading": "De 0,77 € à 1 € par crédit. Plus le pack est grand, moins chacun revient cher.",
     "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond avant, le système s'arrête. Sinon, il se termine avec élégance.",
-    "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et validez avant son départ. Il part de votre propre domaine d'envoi et de ses six expéditeurs, que la mise en place prépare. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
+    "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que la mise en place prépare. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
-    "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas. Le seul coût récurrent est votre domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
+    "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
     "startPrice": "L'essai est gratuit. Pour envoyer : 150 € (HT) en paiement unique, la mise en place (50 €) plus le premier pack de 100 crédits (100 €). Ce que vous avez validé pendant l'essai reste en file d'attente et se déduit de ces crédits. Une agence de prospection se paie chaque mois et embaucher quelqu'un pour prospecter coûte un salaire ; ici, vous payez une fois et ne continuez que si cela fonctionne pour vous.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
@@ -254,7 +254,7 @@
     ],
     "setup": {
       "title": "Setup : 50 € (HT), paiement unique.",
-      "description": "Tout le nécessaire pour envoyer depuis votre domaine dédié, sans boîtes mail à acheter en plus.",
+      "description": "Tout le nécessaire pour envoyer depuis un domaine dédié à votre entreprise, sans boîtes mail à acheter en plus.",
       "includes": [
         "Achat et configuration du domaine d'envoi",
         "Configuration automatique de SPF, DKIM et DMARC",
@@ -294,7 +294,7 @@
   },
   "producto": {
     "metaTitle": "Prospection à froid, de bout en bout | RevCognition",
-    "metaDescription": "Vos premiers messages en quelques minutes, sans boîtes mail à acheter ; une courte revue par jour ; votre domaine chauffé peu à peu ; des réponses triées.",
+    "metaDescription": "Vos premiers messages en quelques minutes, sans boîtes mail à acheter ; une courte revue par jour ; un domaine dédié à votre entreprise, chauffé peu à peu ; des réponses triées.",
     "ogAlt": "RevCognition — le produit en détail.",
     "hero": {
       "eyebrow": "Produit",
@@ -328,7 +328,7 @@
         },
         {
           "title": "Chaque clic arrive sur une page à vous, sans rien concevoir",
-          "body": "À l'activation de votre campagne, votre domaine d'envoi affiche une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil. Quiconque clique dans un e-mail, ou cherche qui lui écrit, trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous préférez votre propre page, vos e-mails y renvoient."
+          "body": "À l'activation de votre campagne, le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil. Quiconque clique dans un e-mail, ou cherche qui lui écrit, trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous préférez votre propre page, vos e-mails y renvoient."
         }
       ],
       "oneLiners": [
@@ -345,7 +345,7 @@
     "diaADia": {
       "eyebrow": "Le quotidien",
       "title": "Quelques minutes par jour. Le reste se fait tout seul.",
-      "intro": "Le jugement humain reste au centre : rien ne part sans votre validation, mais la revue est une courte session quotidienne, pas une configuration permanente.",
+      "intro": "Le jugement humain reste au centre : par défaut, rien ne part sans votre accord, mais la revue est une courte session quotidienne, pas une configuration permanente.",
       "depth": [
         {
           "title": "Vous validez ce qui part, et rien d'autre",
@@ -477,11 +477,11 @@
       "items": [
         {
           "q": "Vais-je finir dans les spams ?",
-          "a": "C'est la première chose dont nous nous occupons. Vous envoyez depuis un domaine propre et dédié, non partagé, et sa réputation chauffe progressivement au cours des quatre premières semaines, jusqu'à atteindre le volume d'envoi plein. De plus, chaque adresse email est vérifiée avant la rédaction, pour que le taux de rebond reste bas et que vos messages arrivent dans la boîte de réception."
+          "a": "C'est la première chose dont nous nous occupons. Vous envoyez depuis un domaine dédié à votre entreprise, non partagé, et sa réputation chauffe progressivement au cours des quatre premières semaines, jusqu'à atteindre le volume d'envoi plein. De plus, chaque adresse email est vérifiée avant la rédaction, pour que le taux de rebond reste bas et que vos messages arrivent dans la boîte de réception."
         },
         {
           "q": "Quel contrôle ai-je ?",
-          "a": "Tout celui que vous voulez. Chaque email est préparé mais ne part pas tant que vous ne l'avez pas validé — une revue de quelques minutes par jour — et vous pouvez modifier le texte avant l'envoi. Si vous préférez déléguer, une fois les premiers validés à la main, vous pouvez supprimer la validation et les envois partent seuls ; c'est facultatif. Le profil commercial qui guide chaque message, c'est vous qui l'ajustez quand vous voulez."
+          "a": "Tout celui que vous voulez. Par défaut, chaque email est préparé mais ne part pas tant que vous ne l'avez pas validé — une revue de quelques minutes par jour — et vous pouvez modifier le texte avant l'envoi. Si vous préférez déléguer, une fois les premiers validés à la main, vous pouvez supprimer la validation et les envois partent seuls ; c'est facultatif. Le profil commercial qui guide chaque message, c'est vous qui l'ajustez quand vous voulez."
         },
         {
           "q": "Dans quelle langue écrit-il ?",
@@ -493,7 +493,7 @@
         },
         {
           "q": "Combien ça coûte ?",
-          "a": "L'essai est gratuit. Pour envoyer, des frais de mise en route initiaux de 50 €, paiement unique, pour préparer le compte, puis des packs de crédits à partir de 100 € (100 crédits), avec une remise sur volume : 600 crédits pour 500 € et 1 300 crédits pour 1 000 €. Prix hors taxes : la TVA applicable est ajoutée sur la facture selon le pays de votre entreprise. 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail, et un e-mail qui rebondit n'en consomme aucun ; les relances de cette même séquence ne consomment pas de crédit supplémentaire. Sans engagement, et les crédits n'expirent pas. Le seul coût récurrent est votre domaine d'envoi : 20 € par an à partir de la deuxième année."
+          "a": "L'essai est gratuit. Pour envoyer, des frais de mise en route initiaux de 50 €, paiement unique, pour préparer le compte, puis des packs de crédits à partir de 100 € (100 crédits), avec une remise sur volume : 600 crédits pour 500 € et 1 300 crédits pour 1 000 €. Prix hors taxes : la TVA applicable est ajoutée sur la facture selon le pays de votre entreprise. 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail, et un e-mail qui rebondit n'en consomme aucun ; les relances de cette même séquence ne consomment pas de crédit supplémentaire. Sans engagement, et les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année."
         },
         {
           "q": "Est-ce que ça marche dans mon secteur ou mon pays ?",
@@ -525,11 +525,11 @@
         },
         {
           "q": "Et si ça ne marche pas pour moi ?",
-          "a": "Nous ne promettons pas de rendez-vous. Nous promettons ceci : vous payez pour chaque personne qui reçoit votre premier email. S'il rebondit, le crédit revient tout seul. Et les crédits n'expirent pas."
+          "a": "Nous ne promettons pas de rendez-vous. Nous promettons ceci : vous payez pour chaque personne qui reçoit votre premier email. S'il rebondit, le crédit revient tout seul. Et les crédits n'expirent pas tant que vous utilisez le compte."
         },
         {
           "q": "Que voit la personne qui clique sur un lien de mes e-mails ?",
-          "a": "Votre entreprise : dès l'activation de votre campagne, une page sur votre domaine d'envoi avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter. Ce n'est pas une page générique de RevCognition : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
+          "a": "Votre entreprise : dès l'activation de votre campagne, une page sur le domaine d'envoi dédié à votre entreprise avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter. Ce n'est pas une page générique de RevCognition : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
         }
       ]
     },

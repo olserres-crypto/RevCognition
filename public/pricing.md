@@ -27,10 +27,10 @@ Pour commencer à envoyer : 150 € (mise en place + pack de 100 crédits).
 - 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail.
 - Les relances de la même séquence ne consomment pas de crédit.
 - Si l'e-mail rebondit, le crédit revient.
-- Les crédits n'expirent pas. Sans abonnement ni engagement.
+- Les crédits n'expirent pas tant que vous utilisez le compte. Sans abonnement ni engagement.
 - Ce que vous avez validé pendant l'essai reste en file d'attente et se déduit de vos crédits.
 - Aucune promesse de rendez-vous.
 
 ## In English
 
-Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: €50 one-off setup + credit packs (100 credits €100, 600 credits €500, 1,300 credits €1,000), so €150 to start. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits never expire. Sending domain renewal €20/year from year two. Prices exclude VAT.
+Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: €50 one-off setup + credit packs (100 credits €100, 600 credits €500, 1,300 credits €1,000), so €150 to start. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits don't expire while you use the account. Sending domain renewal €20/year from year two. Prices exclude VAT.

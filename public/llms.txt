@@ -1,8 +1,8 @@
 # RevCognition
 
-> RevCognition est un service de prospection à froid par e-mail pour les petites entreprises de services qui vivent du bouche-à-oreille. Il lit votre site, trouve les entreprises qui correspondent à votre client idéal, vérifie les contacts et rédige un message distinct pour chacun. Rien ne part sans votre validation. Essai gratuit : 20 messages, sans carte bancaire, et rien n'est envoyé pendant l'essai.
+> RevCognition est un service de prospection à froid par e-mail pour les petites entreprises de services qui vivent du bouche-à-oreille. Il lit votre site, trouve les entreprises qui correspondent à votre client idéal, vérifie les contacts et rédige un message distinct pour chacun. Par défaut, rien ne part sans votre accord. Essai gratuit : 20 messages, sans carte bancaire, et rien n'est envoyé pendant l'essai.
 
-RevCognition is cold-email prospecting for small service firms that live on referrals. It reads your website, finds companies that match your ideal client, verifies the contact and writes a distinct message for each one. Nothing goes out without your approval. Free trial: 20 messages, no credit card, and nothing is sent during the trial.
+RevCognition is cold-email prospecting for small service firms that live on referrals. It reads your website, finds companies that match your ideal client, verifies the contact and writes a distinct message for each one. By default, nothing goes out without your OK. Free trial: 20 messages, no credit card, and nothing is sent during the trial.
 
 Éditeur : REVCOGNITION LABS, S.L., Barcelone (Espagne). Fondateur : Olivier Serres. Contact : olivier.serres@revcognition.com. Plateforme hébergée dans l'Union européenne (Nuremberg, Allemagne).
 
@@ -15,7 +15,7 @@ RevCognition is cold-email prospecting for small service firms that live on refe
 ## Tarifs (hors taxes)
 - Essai gratuit : 20 messages en 4 lots de 5, sans carte, avec votre e-mail professionnel ; un essai par entreprise ; 20 essais ouverts par mois. Rien n'est envoyé pendant l'essai.
 - Mise en place (paiement unique) : 50 €. Domaine d'envoi dédié, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs.
-- Packs de crédits : 100 crédits pour 100 € ; 600 crédits pour 500 € ; 1 300 crédits pour 1 000 €. Pas d'abonnement ; les crédits n'expirent pas.
+- Packs de crédits : 100 crédits pour 100 € ; 600 crédits pour 500 € ; 1 300 crédits pour 1 000 €. Pas d'abonnement ; les crédits n'expirent pas tant que vous utilisez le compte.
 - 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail ; si l'e-mail rebondit, le crédit revient ; les relances de la même séquence ne consomment pas de crédit.
 - Renouvellement du domaine d'envoi : 20 € par an à partir de la deuxième année.
 - Pour commencer à envoyer : 150 € (mise en place + 100 crédits).

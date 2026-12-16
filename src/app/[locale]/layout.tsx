@@ -3,26 +3,34 @@ import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
 import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
-import {TABLA_COMPARATIVA} from "@/lib/flags";
+import {PROPUESTA_PRECIOS, TABLA_COMPARATIVA} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
 import {SiteJsonLd} from "@/components/JsonLd";
 import "../globals.css";
 
-// B-2969 (1449A): sin el «si» de LEGAL, los textos comparativos no viajan al navegador. El
-// proveedor del cliente lleva TODOS los mensajes en el HTML (carga de RSC): sin este filtro,
+// B-2969 (1449A, 1459B): sin su «si», los textos comparativos y los de la propuesta de precios
+// no viajan al navegador. El proveedor del cliente lleva TODOS los mensajes en el HTML (carga de RSC): sin este filtro,
 // la tabla apagada seguiria legible para buscadores e IA dentro del propio HTML.
 async function clientMessages() {
   const messages = await getMessages();
-  if (TABLA_COMPARATIVA) return messages;
   const tarifas = {...(messages.tarifas as Record<string, unknown>)};
-  delete tarifas.comparison;
   const calc = {...(tarifas.calc as Record<string, unknown>)};
-  delete calc.elsewhere;
-  delete calc.elsewhereHeading;
-  tarifas.calc = calc;
-  return {...messages, tarifas};
+  const pricing = {...(messages.pricing as Record<string, unknown>)};
+  if (!TABLA_COMPARATIVA) {
+    delete tarifas.comparison;
+    delete calc.elsewhere;
+    delete calc.elsewhereHeading;
+  }
+  // Calculadora y frase del pack: pendientes de la propuesta de precios (src/lib/flags.ts).
+  if (!PROPUESTA_PRECIOS) {
+    delete pricing.packDuration;
+    delete tarifas.calc;
+  } else {
+    tarifas.calc = calc;
+  }
+  return {...messages, tarifas, pricing};
 }
 
 const instrumentSans = Instrument_Sans({

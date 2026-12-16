@@ -30,7 +30,7 @@
     "line1": "Tus clientes llegan",
     "line1Accent": "por recomendación.",
     "line2": "Y no te queda tiempo para prospectar.",
-    "subtitle": "RevCognition lee tu web, encuentra empresas que encajan con tu cliente ideal y escribe un correo distinto para cada una. Tú lo corriges y lo apruebas: nada sale sin tu visto bueno.",
+    "subtitle": "RevCognition lee tu web, encuentra empresas que encajan con tu cliente ideal y escribe un correo distinto para cada una. Tú lo corriges y lo apruebas: por defecto, nada sale sin tu visto bueno.",
     "ctaPrimary": "Ver mis 20 mensajes gratis",
     "ctaSecondary": "Ver cómo funciona",
     "trial": {
@@ -59,7 +59,7 @@
       "stateDraft": "Redactando",
       "statePending": "Pendiente de tu aprobación",
       "stateApproved": "Aprobado por ti · queda en cola",
-      "approveHint": "Nada sale sin tu visto bueno.",
+      "approveHint": "Por defecto, nada sale sin tu visto bueno.",
       "approvedAt": "Aprobado hoy, 08:42",
       "approve": "Aprobar"
     },
@@ -185,10 +185,10 @@
     "features": [
       {
         "title": "Tú apruebas lo que sale",
-        "description": "Unos minutos al día para revisar los correos preparados. Nada se envía sin tu visto bueno. Cuando hayas aprobado a mano los primeros, puedes quitar la aprobación si quieres."
+        "description": "Unos minutos al día para revisar los correos preparados. Por defecto, nada sale sin tu visto bueno. Cuando hayas aprobado a mano los primeros, puedes quitar la aprobación si quieres."
       },
       {
-        "title": "Dominio propio, calentado con paciencia",
+        "title": "Un dominio dedicado a tu empresa, calentado con paciencia",
         "description": "Un dominio de envío dedicado que sube su volumen poco a poco durante las primeras semanas, para llegar a la bandeja de entrada y no al spam."
       },
       {
@@ -205,7 +205,7 @@
       },
       {
         "title": "Quien hace clic llega a tu página",
-        "description": "Tu dominio de envío muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
+        "description": "El dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
       },
       {
         "title": "Tú decides cómo atiendes a cada interesado",
@@ -226,9 +226,9 @@
     "eyebrow": "Precios",
     "heading": "De 0,77€ a 1€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
     "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta antes, el sistema se para. Si no, cierra con elegancia.",
-    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y apruebas antes de que salga. Sale desde tu propio dominio de envío y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
+    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
-    "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan. Lo único recurrente es tu dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
+    "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
     "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Lo que aprobaste en la prueba queda en cola y descuenta de esos créditos. Una agencia de captación se paga cada mes y contratar a alguien para prospectar cuesta un sueldo; aquí pagas una vez y sigues solo si te funciona.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
@@ -254,7 +254,7 @@
     ],
     "setup": {
       "title": "Setup: 50€ (sin IVA), pago único.",
-      "description": "Todo lo necesario para enviar desde tu dominio dedicado, sin comprar buzones aparte.",
+      "description": "Todo lo necesario para enviar desde un dominio dedicado a tu empresa, sin comprar buzones aparte.",
       "includes": [
         "Compra y configuración del dominio de envío",
         "Auto-configuración de SPF, DKIM y DMARC",
@@ -294,7 +294,7 @@
   },
   "producto": {
     "metaTitle": "Prospección en frío, de principio a fin | RevCognition",
-    "metaDescription": "Tus primeros mensajes en unos minutos, sin comprar buzones; una revisión corta al día; dominio propio calentado despacio y respuestas clasificadas solas.",
+    "metaDescription": "Tus primeros mensajes en unos minutos, sin comprar buzones; una revisión corta al día; un dominio dedicado a tu empresa, calentado despacio y respuestas clasificadas solas.",
     "ogAlt": "RevCognition — el producto en detalle.",
     "hero": {
       "eyebrow": "Producto",
@@ -328,7 +328,7 @@
         },
         {
           "title": "Cada clic llega a una página tuya, sin diseñar nada",
-          "body": "Al activar tu campaña, tu dominio de envío muestra una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo, o busca quién le escribe, encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si prefieres tu propia página, tus correos enlazan a ella."
+          "body": "Al activar tu campaña, el dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo, o busca quién le escribe, encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si prefieres tu propia página, tus correos enlazan a ella."
         }
       ],
       "oneLiners": [
@@ -345,7 +345,7 @@
     "diaADia": {
       "eyebrow": "El día a día",
       "title": "Unos minutos al día. El resto ocurre solo.",
-      "intro": "El criterio humano se queda en el centro: nada sale sin tu visto bueno, pero la revisión es una sesión corta al día, no una configuración constante.",
+      "intro": "El criterio humano se queda en el centro: por defecto, nada sale sin tu visto bueno, pero la revisión es una sesión corta al día, no una configuración constante.",
       "depth": [
         {
           "title": "Apruebas lo que sale, y solo eso",
@@ -477,11 +477,11 @@
       "items": [
         {
           "q": "¿Acabaré en spam?",
-          "a": "Es lo primero que cuidamos. Envías desde un dominio propio y dedicado, no compartido, y su reputación se calienta poco a poco a lo largo de las primeras cuatro semanas, hasta alcanzar el volumen de envío pleno. Además, cada dirección de correo se verifica antes de escribir, para que el rebote se mantenga bajo y tus mensajes lleguen a la bandeja de entrada."
+          "a": "Es lo primero que cuidamos. Envías desde un dominio dedicado a tu empresa, no compartido, y su reputación se calienta poco a poco a lo largo de las primeras cuatro semanas, hasta alcanzar el volumen de envío pleno. Además, cada dirección de correo se verifica antes de escribir, para que el rebote se mantenga bajo y tus mensajes lleguen a la bandeja de entrada."
         },
         {
           "q": "¿Cuánto control tengo?",
-          "a": "Todo el que quieras. Cada correo se prepara pero no sale hasta que lo apruebas —una revisión de unos minutos al día— y puedes editar el texto antes de enviarlo. Si prefieres delegar, cuando hayas aprobado a mano los primeros puedes quitar la aprobación y los envíos salen solos; es opcional. El perfil comercial que guía cada mensaje lo ajustas tú cuando quieras."
+          "a": "Todo el que quieras. Por defecto, cada correo se prepara pero no sale hasta que lo apruebas —una revisión de unos minutos al día— y puedes editar el texto antes de enviarlo. Si prefieres delegar, cuando hayas aprobado a mano los primeros puedes quitar la aprobación y los envíos salen solos; es opcional. El perfil comercial que guía cada mensaje lo ajustas tú cuando quieras."
         },
         {
           "q": "¿En qué idioma escribe?",
@@ -493,7 +493,7 @@
         },
         {
           "q": "¿Qué cuesta?",
-          "a": "Probar es gratis. Para enviar, un setup inicial de 50€, pago único, para dejar la cuenta lista, y luego packs de créditos desde 100€ (100 créditos), con descuento por volumen: 600 créditos por 500€ y 1.300 créditos por 1.000€. Precios sin impuestos: el IVA aplicable se añade en factura según el país de tu empresa. 1 crédito = 1 persona nueva a la que llega tu primer email, y un email rebotado no consume ninguno; los seguimientos de esa misma secuencia no gastan crédito extra. Sin permanencia y los créditos no caducan. Lo único recurrente es tu dominio de envío: 20€ al año a partir del segundo."
+          "a": "Probar es gratis. Para enviar, un setup inicial de 50€, pago único, para dejar la cuenta lista, y luego packs de créditos desde 100€ (100 créditos), con descuento por volumen: 600 créditos por 500€ y 1.300 créditos por 1.000€. Precios sin impuestos: el IVA aplicable se añade en factura según el país de tu empresa. 1 crédito = 1 persona nueva a la que llega tu primer email, y un email rebotado no consume ninguno; los seguimientos de esa misma secuencia no gastan crédito extra. Sin permanencia y los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo."
         },
         {
           "q": "¿Funciona en mi sector o en mi país?",
@@ -525,11 +525,11 @@
         },
         {
           "q": "¿Y si no me funciona?",
-          "a": "No prometemos reuniones. Prometemos esto: pagas por cada persona a la que llega tu primer email. Si rebota, el crédito vuelve solo. Y los créditos no caducan."
+          "a": "No prometemos reuniones. Prometemos esto: pagas por cada persona a la que llega tu primer email. Si rebota, el crédito vuelve solo. Y los créditos no caducan mientras uses la cuenta."
         },
         {
           "q": "¿Qué ve quien hace clic en un enlace de mis correos?",
-          "a": "Tu empresa: desde que activas tu campaña, una página en tu dominio de envío con tu logo, tus colores, lo que ofreces y un formulario para contactarte. No es una página genérica de RevCognition: quien llega sabe quién le escribe y puede responderte sin buscarte. Si ya tienes una página de campaña, puedes usarla en su lugar."
+          "a": "Tu empresa: desde que activas tu campaña, una página en el dominio de envío dedicado a tu empresa con tu logo, tus colores, lo que ofreces y un formulario para contactarte. No es una página genérica de RevCognition: quien llega sabe quién le escribe y puede responderte sin buscarte. Si ya tienes una página de campaña, puedes usarla en su lugar."
         }
       ]
     },
