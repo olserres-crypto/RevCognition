@@ -38,6 +38,7 @@
       "items": [
         "20 mensajes escritos para empresas reales de tu mercado, en 4 tandas de 5.",
         "Corriges cada tanda; la siguiente recoge tus correcciones.",
+        "Una página para tu campaña, escrita a partir de tu web, que editas a tu gusto (si eliges esa opción).",
         "Todo el proceso te lleva solo unos minutos al día."
       ],
       "after": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € + 100 créditos)."
@@ -204,8 +205,8 @@
         "description": "Tus correos salen repartidos entre seis buzones, incluidos con el dominio de envío: no compras ninguno. Cada uno lleva nombre y cargo reales, para cuidar la reputación del dominio."
       },
       {
-        "title": "Cada interesado llega a ti",
-        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que contestes tú. El interesado reserva en la agenda incluida (Cal.com) o te deja un formulario. Si eliges la página de campaña, el dominio de envío muestra una página con tu logo y tus colores, escrita a partir de tu web; si alguien rellena su formulario o contesta con interés, su secuencia se pausa."
+        "title": "Tu página de campaña, sin diseñar nada",
+        "description": "Si quieres que tus correos lleven a una página, la IA escribe una para tu campaña a partir de tu web, con tu logo, tus colores y un formulario que cada contacto ve ya relleno con sus datos. La editas a tu gusto antes de publicarla. La ves en la prueba gratis si eliges esa opción, o la generas después desde Ajustes. Si alguien rellena el formulario o contesta con interés, su secuencia se pausa y te avisamos."
       },
       {
         "title": "En el idioma de tu mercado",
@@ -262,7 +263,8 @@
         "Clasificación automática de respuestas (interesado, no interesado, hostil, fuera de oficina)",
         "Calentamiento automático del dominio: el volumen sube poco a poco hasta alcanzar el volumen pleno en unas 5 semanas de envío",
         "Seis remitentes con nombre y firma propios",
-        "Agenda directa con tu calendario (Cal.com)"
+        "Agenda directa con tu calendario (Cal.com)",
+        "Si la eliges, una página para tu campaña, escrita con IA a partir de tu web, que personalizas antes de publicarla"
       ]
     },
     "fiscalNote": "Precios sin impuestos: el IVA u otros impuestos aplicables se añaden en factura según el país de tu empresa.",
@@ -502,7 +504,7 @@
         },
         {
           "q": "¿Qué incluye la prueba gratis?",
-          "a": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
+          "a": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una página, también escribimos con IA la página de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
         },
         {
           "q": "¿Qué aprende el sistema de mis correcciones?",
@@ -968,7 +970,7 @@
       "note": "¿Comparas con otra herramienta? Suma el plan, los créditos de datos, los buzones, el dominio y las horas de quien escribe.",
       "source": "Comparación orientativa, elaborada con los precios publicados por cinco herramientas de prospección por correo, consultados el 16/12/2026. Cada proveedor tiene sus propias condiciones."
     },
-    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
+    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una página, también escribimos con IA la página de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más."
   }

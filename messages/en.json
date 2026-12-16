@@ -38,6 +38,7 @@
       "items": [
         "20 messages written for real companies in your market, in 4 batches of 5.",
         "You correct each batch; the next one picks up your corrections.",
+        "A page for your campaign, written from your website, that you edit as you like (if you choose that option).",
         "The whole process takes only a few minutes a day."
       ],
       "after": "To send: from €100 ex. VAT (sending domain €20 + 100 credits)."
@@ -204,8 +205,8 @@
         "description": "Your emails go out across six mailboxes, included with the sending domain: you don't buy any. Each has a real name and title, to protect the domain's reputation."
       },
       {
-        "title": "Every interested lead comes to you",
-        "description": "Every reply reaches the app already classified and we notify you by email and Telegram so you answer it yourself. The lead books a slot in the included calendar (Cal.com) or leaves you a form. If you choose the campaign page, the sending domain shows a page with your logo and colours, written from your website; if someone fills in its form or replies with interest, their sequence pauses."
+        "title": "Your campaign page, with nothing to design",
+        "description": "If you want your emails to lead to a page, the AI writes one for your campaign from your website, with your logo, your colours and a form each contact sees already filled in with their details. You edit it as you like before publishing it. You see it in the free trial if you choose that option, or generate it later from Settings. If someone fills in the form or replies with interest, their sequence pauses and we let you know."
       },
       {
         "title": "In your market's language",
@@ -262,7 +263,8 @@
         "Automatic reply classification (interested, not interested, hostile, out of office)",
         "Automatic domain warm-up: volume ramps up gradually to reach full volume over about 5 weeks of sending",
         "Six senders with their own name and signature",
-        "Direct booking on your calendar (Cal.com)"
+        "Direct booking on your calendar (Cal.com)",
+        "If you choose it, a page for your campaign, written by AI from your website, which you tailor before publishing it"
       ]
     },
     "fiscalNote": "Prices exclude tax: VAT or other applicable taxes are added to the invoice based on your company's country.",
@@ -502,7 +504,7 @@
         },
         {
           "q": "What's in the free trial?",
-          "a": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
+          "a": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a page, we also write your campaign page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
         },
         {
           "q": "What does the system learn from my corrections?",
@@ -968,7 +970,7 @@
       "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing.",
       "source": "Indicative comparison, based on the prices published by five email prospecting tools, checked on 16/12/2026. Each provider has its own terms."
     },
-    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
+    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a page, we also write your campaign page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged."
   }

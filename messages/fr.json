@@ -38,6 +38,7 @@
       "items": [
         "20 messages écrits pour de vraies entreprises de votre marché, en 4 lots de 5.",
         "Vous corrigez chaque lot ; le suivant reprend vos corrections.",
+        "Une page pour votre campagne, rédigée à partir de votre site, que vous modifiez à votre goût (si vous choisissez cette option).",
         "Tout le processus ne vous prend que quelques minutes par jour."
       ],
       "after": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € + 100 crédits)."
@@ -204,8 +205,8 @@
         "description": "Vos e-mails partent de six boîtes mail, incluses avec le domaine d'envoi : vous n'en achetez aucune. Chacune porte un nom et un poste réels, pour préserver la réputation du domaine."
       },
       {
-        "title": "Chaque prospect intéressé arrive jusqu'à vous",
-        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous répondiez vous-même. Le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou vous laisse un formulaire. Si vous choisissez la page de campagne, le domaine d'envoi affiche une page à votre logo et à vos couleurs, rédigée à partir de votre site ; si quelqu'un remplit son formulaire ou répond avec intérêt, sa séquence se met en pause."
+        "title": "Votre page de campagne, sans rien concevoir",
+        "description": "Si vous voulez que vos e-mails mènent à une page, l'IA en rédige une pour votre campagne à partir de votre site, à votre logo et à vos couleurs, avec un formulaire que chaque contact voit déjà rempli avec ses coordonnées. Vous la modifiez à votre goût avant de la publier. Vous la voyez pendant l'essai gratuit si vous choisissez cette option, ou vous la générez plus tard depuis les Paramètres. Si quelqu'un remplit le formulaire ou répond avec intérêt, sa séquence se met en pause et nous vous prévenons."
       },
       {
         "title": "En français, de bout en bout",
@@ -262,7 +263,8 @@
         "Classification automatique des réponses (intéressé, pas intéressé, hostile, absence du bureau)",
         "Montée en puissance automatique du domaine : le volume augmente progressivement jusqu'à son volume plein en environ 5 semaines d'envoi",
         "Six expéditeurs avec nom et signature propres",
-        "Réservation directe sur votre calendrier (Cal.com)"
+        "Réservation directe sur votre calendrier (Cal.com)",
+        "Si vous la choisissez, une page pour votre campagne, rédigée par IA à partir de votre site, que vous personnalisez avant de la publier"
       ]
     },
     "fiscalNote": "Prix hors taxes : la TVA ou toute autre taxe applicable est ajoutée sur la facture selon le pays de votre entreprise.",
@@ -502,7 +504,7 @@
         },
         {
           "q": "Que comprend l'essai gratuit ?",
-          "a": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
+          "a": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une page, nous rédigeons aussi par IA la page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
         },
         {
           "q": "Qu'apprend le système de mes corrections ?",
@@ -968,7 +970,7 @@
       "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger.",
       "source": "Comparaison indicative, établie à partir des tarifs publiés par cinq outils de prospection par e-mail, consultés le 16/12/2026. Chaque fournisseur a ses propres conditions."
     },
-    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
+    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une page, nous rédigeons aussi par IA la page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé."
   }
