@@ -3,7 +3,7 @@ import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
 import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
-import {LISTA_APARTE, PROPUESTA_PRECIOS, TABLA_COMPARATIVA} from "@/lib/flags";
+import {LISTA_APARTE, PROPUESTA_PRECIOS, TABLA_COMPARATIVA, TABLA_LOCALES} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
@@ -13,13 +13,14 @@ import "../globals.css";
 // B-2969 (1449A, 1459B): sin su «si», los textos comparativos y los de la propuesta de precios
 // no viajan al navegador. El proveedor del cliente lleva TODOS los mensajes en el HTML (carga de RSC): sin este filtro,
 // la tabla apagada seguiria legible para buscadores e IA dentro del propio HTML.
-async function clientMessages() {
+async function clientMessages(locale: string) {
   const messages = await getMessages();
   const tarifas = {...(messages.tarifas as Record<string, unknown>)};
   const calc = {...(tarifas.calc as Record<string, unknown>)};
   const pricing = {...(messages.pricing as Record<string, unknown>)};
-  if (!TABLA_COMPARATIVA) delete tarifas.comparison;
-  if (!LISTA_APARTE) {
+  const tablaAqui = TABLA_LOCALES.includes(locale);
+  if (!TABLA_COMPARATIVA || !tablaAqui) delete tarifas.comparison;
+  if (!LISTA_APARTE || !tablaAqui) {
     delete calc.elsewhere;
     delete calc.elsewhereHeading;
   }
@@ -120,7 +121,7 @@ export default async function LocaleLayout({
           {t("skipToContent")}
         </a>
         <SiteJsonLd locale={locale} />
-        <NextIntlClientProvider messages={await clientMessages()}>
+        <NextIntlClientProvider messages={await clientMessages(locale)}>
           <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
         {cfAnalyticsToken ? (

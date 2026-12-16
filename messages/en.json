@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "What it does for you",
     "heading": "All the mechanical work of prospecting, done.",
-    "intro": "RevCognition is a cold email prospecting app for professional firms and small service businesses that live on referrals. It reads your website, finds companies that match your ideal client, verifies the contacts and writes a different email for each one; by default, you approve it before it goes out. Trying it is free; to send, you pay per person contacted, with no subscription.",
+    "intro": "RevCognition is a cold email prospecting app for professional firms and small service businesses that live on referrals. It reads your website, finds companies that fit, verifies the contacts and writes a different email for each one; by default, you approve it before it goes out. Trying it is free; sending is paid per person contacted, with no subscription.",
     "features": [
       {
         "title": "You approve what goes out",
@@ -229,7 +229,7 @@
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
-    "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency bills you every month: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, with no monthly fee.",
+    "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency bills you every month: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
     "perSend": "{value} / credit",

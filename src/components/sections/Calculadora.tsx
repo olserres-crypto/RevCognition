@@ -3,7 +3,7 @@
 import {useId, useState} from "react";
 import {useLocale, useTranslations} from "next-intl";
 import {PACKS} from "@/lib/packs";
-import {LISTA_APARTE} from "@/lib/flags";
+import {LISTA_APARTE, TABLA_LOCALES} from "@/lib/flags";
 
 // B-2969 (1427A): precio por persona contactada segun cuantas personas nuevas al mes.
 // Solo cifras propias; la lista de lo que se paga aparte en otras herramientas va SIN
@@ -51,7 +51,7 @@ export function Calculadora() {
           })}
         </ul>
         <p className="mt-4 text-sm text-[var(--color-slate)] max-w-2xl">{t("note")}</p>
-        {LISTA_APARTE && (
+        {LISTA_APARTE && TABLA_LOCALES.includes(locale) && (
           <div className="mt-6 max-w-2xl">
             <p className="text-sm font-semibold text-[var(--color-ink)]">{t("elsewhereHeading")}</p>
             <ul className="mt-2 text-sm text-[var(--color-slate)] list-disc pl-5 space-y-1">

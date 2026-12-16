@@ -10,6 +10,11 @@ export const TABLA_COMPARATIVA = process.env.NEXT_PUBLIC_TABLA_COMPARATIVA !== "
 // enciende solo con la tabla. Si no se aprueba: `false` aqui, o NEXT_PUBLIC_LISTA_APARTE=0.
 export const LISTA_APARTE = TABLA_COMPARATIVA && process.env.NEXT_PUBLIC_LISTA_APARTE !== "0";
 
+// LEGAL aprobo el texto en espanol y dijo que prepara el frances y el ingles cuando Olivier de
+// por bueno el espanol (BZ-088 §3). Hasta entonces, tabla y lista solo en es; fr y en salen sin
+// ellas. Cuando LEGAL de sus versiones: anadir "fr" y "en" aqui (un commit, una linea).
+export const TABLA_LOCALES: readonly string[] = ["es"];
+
 // Calculadora (1427A) y frase del pack de 1.300 (1428A), P1352: presentacion, sin cambiar
 // ninguna cifra. ENCENDIDAS por defecto y separables: si el arquitecto no las aprueba al dar
 // su «si» al lote, se cambia a `false` aqui (un commit, una linea) y la pagina sale sin ellas
