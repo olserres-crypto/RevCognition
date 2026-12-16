@@ -24,6 +24,9 @@ export default function middleware(request: NextRequest) {
     url.pathname = pathname.slice(DEFAULT_PREFIX.length) || '/';
     response = NextResponse.redirect(url, 301);
     response.cookies.set('NEXT_LOCALE', routing.defaultLocale, {path: '/', sameSite: 'lax'});
+    // Sin cache en el navegador: si cacheara el 301, la proxima visita a /es no volveria a
+    // fijar la cookie (el selector de idioma la fija en cliente, pero un enlace externo no).
+    response.headers.set('Cache-Control', 'no-store');
   } else {
     response = intl(request);
   }
