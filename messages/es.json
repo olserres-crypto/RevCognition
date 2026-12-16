@@ -922,12 +922,12 @@
       "lasts": "te dura unos {monthsText} {months, plural, one {mes} other {meses}}",
       "lastsUnderMonth": "no te llega al mes",
       "note": "Más el setup de 50 € una sola vez y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros.",
-      "elsewhereHeading": "En una herramienta por créditos o suscripción pagarías aparte:",
+      "elsewhereHeading": "En otras herramientas, a menudo se paga por separado:",
       "elsewhere": [
-        "El plan mensual",
+        "Una cuota mensual por el plan",
         "Los créditos de datos para encontrar cada correo",
-        "Los buzones y el dominio de envío",
-        "Las horas de quien escribe cada mensaje"
+        "Los buzones y el dominio de envío, o se envía desde dominios del proveedor",
+        "Las horas de quien escribe cada mensaje, si el plan no incluye la IA"
       ]
     },
     "comparison": {

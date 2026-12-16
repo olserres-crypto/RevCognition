@@ -922,12 +922,12 @@
       "lasts": "it lasts you about {monthsText} {months, plural, one {month} other {months}}",
       "lastsUnderMonth": "it doesn't cover a month",
       "note": "Plus the one-off €50 setup and, from the second year, €20 a year for the domain. Prices exclude VAT. This is a rough estimate: you buy whole packs.",
-      "elsewhereHeading": "With a credit- or subscription-based tool you would also pay for:",
+      "elsewhereHeading": "With other tools, you often pay separately for:",
       "elsewhere": [
-        "The monthly plan",
+        "A monthly fee for the plan",
         "Data credits to find each email address",
-        "The mailboxes and the sending domain",
-        "The hours spent writing each message"
+        "The mailboxes and the sending domain, or sending happens from the provider's domains",
+        "The hours spent writing each message, if the plan doesn't include AI"
       ]
     },
     "comparison": {

@@ -922,12 +922,12 @@
       "lasts": "il vous dure environ {monthsText} mois",
       "lastsUnderMonth": "il ne couvre pas un mois",
       "note": "Plus la mise en place de 50 € une seule fois et, à partir de la deuxième année, 20 € par an pour le domaine. Prix hors taxes. C'est un calcul approximatif : vous achetez des packs entiers.",
-      "elsewhereHeading": "Avec un outil à crédits ou à abonnement, vous paieriez en plus :",
+      "elsewhereHeading": "Avec d'autres outils, on paie souvent séparément :",
       "elsewhere": [
-        "L'abonnement mensuel",
+        "Un abonnement mensuel pour la formule",
         "Les crédits de données pour trouver chaque e-mail",
-        "Les boîtes d'envoi et le domaine d'envoi",
-        "Le temps passé à rédiger chaque message"
+        "Les boîtes et le domaine d'envoi, ou l'envoi se fait depuis les domaines du fournisseur",
+        "Le temps passé à rédiger chaque message, si la formule n'inclut pas l'IA"
       ]
     },
     "comparison": {
