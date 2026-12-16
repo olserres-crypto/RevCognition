@@ -17,8 +17,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      {source: "/analisis", destination: APP_URL, permanent: false},
-      {source: "/:locale(en|fr)/analisis", destination: APP_URL, permanent: false},
+      // B-2966: 301 (antes permanent:false = 307). El analisis vive en la app para siempre.
+      {source: "/analisis", destination: APP_URL, statusCode: 301},
+      {source: "/:locale(en|fr)/analisis", destination: APP_URL, statusCode: 301},
       // B-2228: servicios-b2b se fusiono en la home. 301 clasico (permanent:true daria 308).
       {source: "/soluciones/servicios-b2b", destination: "/", statusCode: 301},
       {source: "/es/soluciones/servicios-b2b", destination: "/", statusCode: 301},

@@ -8,6 +8,7 @@ import { Trust } from "@/components/sections/Trust";
 import { Founder } from "@/components/sections/Founder";
 import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
+import {UpdatedOn} from "@/components/UpdatedOn";
 import {setRequestLocale} from "next-intl/server";
 import {routing} from "@/i18n/routing";
 
@@ -31,7 +32,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
         <Founder />
         <CtaFinal />
       </main>
-      <Footer />
+      <Footer updated={<UpdatedOn path="" />} />
     </>
   );
 }

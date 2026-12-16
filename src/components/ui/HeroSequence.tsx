@@ -127,11 +127,20 @@ export function HeroSequence() {
 
         <div className="space-y-2 text-sm text-[var(--color-slate)] leading-relaxed">
           <p>{t("emailPreview.greeting")}</p>
-          <p aria-hidden="true">
-            {typed === null ? body : body.slice(0, typed)}
-            {typing && <span className="type-caret" />}
-          </p>
-          <p className="sr-only">{body}</p>
+          {/* B-2966: el HTML del servidor (typed === null) lleva el cuerpo UNA vez. Antes
+              iba dos (visible aria-hidden + copia sr-only) y buscadores e IA leian el
+              correo de ejemplo repetido. La copia sr-only solo existe mientras se escribe. */}
+          {typed === null ? (
+            <p>{body}</p>
+          ) : (
+            <>
+              <p aria-hidden="true">
+                {body.slice(0, typed)}
+                {typing && <span className="type-caret" />}
+              </p>
+              <p className="sr-only">{body}</p>
+            </>
+          )}
         </div>
 
         <div

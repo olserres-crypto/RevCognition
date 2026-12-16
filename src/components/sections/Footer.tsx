@@ -1,11 +1,13 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 
-export function Footer() {
+// `updated`: la linea «Actualizado el …» de la pagina (B-2966), la pinta <UpdatedOn> en servidor.
+export function Footer({ updated }: { updated?: ReactNode } = {}) {
   const t = useTranslations("footer");
 
   return (
@@ -14,6 +16,7 @@ export function Footer() {
         <span className="flex items-baseline gap-1.5">
           <Logo size="nav" className="opacity-70" />
           <span>{t("copyright")}</span>
+          {updated && <span className="text-xs">· {updated}</span>}
         </span>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <Link

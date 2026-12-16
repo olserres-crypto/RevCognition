@@ -31,6 +31,11 @@ jobs:
             exit 1
           fi
 
+      - name: Guard - condicion de la aprobacion (1344A)
+        # B-2966: ninguna frase dice que se quita la aprobacion sin «cuando hayas aprobado
+        # a mano los primeros». El FAQPage de /producto la copia tal cual a Google y a las IA.
+        run: node scripts/check-faq-condicion.mjs
+
       - name: Guard - Turnstile site key
         # B-2307: sin la sitekey el formulario de /opt-out sale desactivado. La sitekey es
         # publica (va en el HTML); vive en la variable de repositorio TURNSTILE_SITE_KEY.

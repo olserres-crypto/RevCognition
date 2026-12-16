@@ -1,19 +1,12 @@
 import type {MetadataRoute} from "next";
+import {PAGE_DATES} from "@/lib/page-dates";
 
 const BASE = "https://revcognition.com";
-// Rutas sin prefijo de locale (la raíz canónica ES) con la fecha REAL del último
-// cambio de contenido. Antes era `new Date()` (hora de build en todas) y Google
-// acaba ignorando un lastmod que cambia sin que cambie la página.
-// Al cambiar el texto de una página, actualiza aquí su fecha.
-// Legales: la fecha de su línea «Última actualización» (messages/*.json `version`).
-const PAGES: {path: string; lastModified: string}[] = [
-  {path: "", lastModified: "2026-12-14"},
-  {path: "/producto", lastModified: "2026-12-14"},
-  {path: "/privacy", lastModified: "2026-12-04"},
-  {path: "/legal", lastModified: "2026-12-11"},
-  {path: "/cookies", lastModified: "2026-10-03"},
-  {path: "/opt-out", lastModified: "2026-10-13"},
-];
+// Rutas sin prefijo de locale (la raiz canonica ES) con la fecha REAL del ultimo
+// cambio de contenido (src/lib/page-dates.ts, la misma que la linea visible
+// «Actualizado el», B-2966). Antes era `new Date()` (hora de build en todas) y Google
+// acaba ignorando un lastmod que cambia sin que cambie la pagina.
+const PAGES = Object.entries(PAGE_DATES).map(([path, lastModified]) => ({path, lastModified}));
 // Cada idioma lleva su propio <url> (Google lo pide así para hreflang en sitemap);
 // ES es la raíz sin prefijo y hace de x-default, igual que el hreflang del HTML
 // (src/i18n/metadata.ts).

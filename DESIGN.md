@@ -43,7 +43,7 @@ Tokens en `src/app/globals.css` bajo `@theme`.
 | `paper` | `#f4f4f2` | Fondo default, card default |
 | `surface` | `#ebebea` | Bandas alternas, píldora |
 | `ink` | `#1a1a1a` | Texto primario, heading, borde CTA secundario |
-| `warm` | `#6366f1` | Acento — wordmark "Rev", eyebrow, link, CTA primario |
+| `warm` | `#5457e6` (antes `#6366f1`, B-2966: contraste AA) | Acento — wordmark "Rev", eyebrow, link, CTA primario |
 | `warm-hover` | `#4f52e0` | Hover de warm |
 | `slate` | `#4a5568` | Texto body secundario |
 | `slate-light` | `#718096` | Texto tertiary/meta (ver TODOS.md contraste) |

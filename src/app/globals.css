@@ -8,8 +8,10 @@
   --color-paper: #f4f4f2;
   --color-paper-deep: #fafaf9;
   --color-ink: #1a1a1a;
-  --color-warm: #6366f1;
-  --color-warm-hover: #4f52e0;
+  /* B-2966: #6366f1 daba 4,06:1 sobre --color-paper (Lighthouse: contraste). #5457e6
+     da 4,9:1 sobre paper, 5,4:1 con texto blanco y 4,5:1 sobre --color-surface. */
+  --color-warm: #5457e6;
+  --color-warm-hover: #4548d0;
   --color-slate: #4a5568;
   --color-slate-light: #718096;
   --color-border: #e2e2e0;
