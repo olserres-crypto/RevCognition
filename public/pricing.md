@@ -14,11 +14,10 @@ Source : https://revcognition.com/fr/tarifs (aussi https://revcognition.com/prec
 
 | Concept | Prix | Détail |
 |---|---|---|
-| Domaine d'envoi (paiement unique) | 20 € | Domaine d'envoi dédié, enregistré et géré par nous pour votre seule entreprise, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs, classification des réponses |
+| Domaine d'envoi | 20 € / an | Domaine d'envoi dédié, enregistré et géré par nous pour votre seule entreprise, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs, classification des réponses |
 | Pack 100 crédits | 80 € | 0,80 € par crédit |
 | Pack 600 crédits | 400 € | 0,67 € par crédit |
 | Pack 1 300 crédits | 800 € | 0,62 € par crédit |
-| Renouvellement du domaine d'envoi | 20 € / an | À partir de la deuxième année |
 
 Pour commencer à envoyer : 100 € (domaine d'envoi + pack de 100 crédits).
 
@@ -35,4 +34,4 @@ Le prix dépend du rythme de prospection : en vitesse de croisière, au maximum 
 
 ## In English
 
-Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: €20 one-off sending domain + credit packs (100 credits €80, 600 credits €400, 1,300 credits €800), so €100 to start. At most 50 new people a day at cruising speed, reached gradually over about 5 weeks of sending; you can slow down or pause whenever you like. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits don't expire while you use the account. Sending domain renewal €20/year from year two. Prices exclude VAT.
+Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: sending domain €20 a year + credit packs (100 credits €80, 600 credits €400, 1,300 credits €800), so €100 to start. At most 50 new people a day at cruising speed, reached gradually over about 5 weeks of sending; you can slow down or pause whenever you like. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits don't expire while you use the account. Prices exclude VAT.

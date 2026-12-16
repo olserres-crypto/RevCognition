@@ -14,10 +14,9 @@ RevCognition is cold-email prospecting for small service firms that live on refe
 
 ## Tarifs (hors taxes)
 - Essai gratuit : 20 messages en 4 lots de 5, sans carte, avec votre e-mail professionnel ; un essai par entreprise ; 20 essais ouverts par mois. Rien n'est envoyé pendant l'essai.
-- Domaine d'envoi (paiement unique) : 20 €. Domaine d'envoi dédié, enregistré et géré par nous pour votre seule entreprise, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs.
+- Domaine d'envoi : 20 € par an. Domaine d'envoi dédié, enregistré et géré par nous pour votre seule entreprise, SPF/DKIM/DMARC, montée en puissance du domaine, six expéditeurs.
 - Packs de crédits : 100 crédits pour 80 € ; 600 crédits pour 400 € ; 1 300 crédits pour 800 €. Pas d'abonnement ; les crédits n'expirent pas tant que vous utilisez le compte.
 - 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail ; si l'e-mail rebondit, le crédit revient ; les relances de la même séquence ne consomment pas de crédit.
-- Renouvellement du domaine d'envoi : 20 € par an à partir de la deuxième année.
 - Pour commencer à envoyer : 100 € (domaine d'envoi + 100 crédits).
 - Rythme : au maximum 50 nouvelles personnes par jour en vitesse de croisière, atteint progressivement en environ 5 semaines d'envoi ; on peut ralentir ou mettre en pause.
 - Aucune promesse de rendez-vous.
