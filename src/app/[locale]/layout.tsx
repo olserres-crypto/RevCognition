@@ -3,7 +3,7 @@ import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
 import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
-import {PROPUESTA_PRECIOS, TABLA_COMPARATIVA} from "@/lib/flags";
+import {LISTA_APARTE, PROPUESTA_PRECIOS, TABLA_COMPARATIVA} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
@@ -18,8 +18,8 @@ async function clientMessages() {
   const tarifas = {...(messages.tarifas as Record<string, unknown>)};
   const calc = {...(tarifas.calc as Record<string, unknown>)};
   const pricing = {...(messages.pricing as Record<string, unknown>)};
-  if (!TABLA_COMPARATIVA) {
-    delete tarifas.comparison;
+  if (!TABLA_COMPARATIVA) delete tarifas.comparison;
+  if (!LISTA_APARTE) {
     delete calc.elsewhere;
     delete calc.elsewhereHeading;
   }

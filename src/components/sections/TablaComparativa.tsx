@@ -2,8 +2,9 @@ import {getTranslations} from "next-intl/server";
 
 // B-2969 (1426A, P1352; texto retocado por LEGAL en BZ-088 §3, decision 1459): «todo
 // incluido frente a creditos», SIN nombrar marcas. Es
-// publicidad comparativa: solo se pinta con TABLA_COMPARATIVA (src/lib/flags.ts), que
-// espera el «si» de LEGAL. La pagina de precios no depende de ella.
+// publicidad comparativa: solo se pinta con TABLA_COMPARATIVA (src/lib/flags.ts), encendida
+// con el «si» del arquitecto al texto de LEGAL (1462A). La pagina de precios no depende de ella.
+// PENDIENTE DEL CAMBIO DE PRECIOS (P1377): fila 3 (`rows.3.us`, «puesta en marcha de 50 €»).
 export async function TablaComparativa() {
   const t = await getTranslations("tarifas.comparison");
   const rows = t.raw("rows") as {label: string; us: string; others: string}[];

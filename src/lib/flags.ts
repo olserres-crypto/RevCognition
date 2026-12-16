@@ -1,9 +1,14 @@
-// B-2969 (1449A; parada hasta la decision 1462): la tabla «todo incluido frente a creditos» y la lista «lo que pagarias
-// aparte» son publicidad comparativa: LEGAL las repasa antes de publicar (buzon BZ-087).
-// Apagadas por defecto: la pagina de precios sale entera sin ellas. Para verlas en una
-// vista previa: NEXT_PUBLIC_TABLA_COMPARATIVA=1 al construir. Con el «si» de LEGAL, se
-// cambia a `true` aqui (un commit, una linea).
-export const TABLA_COMPARATIVA = process.env.NEXT_PUBLIC_TABLA_COMPARATIVA === "1";
+// B-2969: la tabla «todo incluido frente a creditos» es publicidad comparativa. LEGAL dio su
+// texto (BZ-088 §3) y el arquitecto lo aprobo (1462A, P1377): ENCENDIDA por defecto en la rama
+// carril-139-M2, sin publicar. Vista previa sin ella: NEXT_PUBLIC_TABLA_COMPARATIVA=0.
+// PENDIENTE DEL CAMBIO DE PRECIOS (P1377): la fila 3 (`tarifas.comparison.rows.3.us`, «puesta en
+// marcha de 50 €») no se toca aqui; la cambia el censo unico de precios de la directa.
+export const TABLA_COMPARATIVA = process.env.NEXT_PUBLIC_TABLA_COMPARATIVA !== "0";
+
+// Lista «en otras herramientas, a menudo se paga por separado» de la calculadora: NO es texto
+// de LEGAL (es el ajuste de 139-M2 sobre la de M1); va aparte en el paquete de B-2967 y se
+// enciende solo con la tabla. Si no se aprueba: `false` aqui, o NEXT_PUBLIC_LISTA_APARTE=0.
+export const LISTA_APARTE = TABLA_COMPARATIVA && process.env.NEXT_PUBLIC_LISTA_APARTE !== "0";
 
 // Calculadora (1427A) y frase del pack de 1.300 (1428A), P1352: presentacion, sin cambiar
 // ninguna cifra. ENCENDIDAS por defecto y separables: si el arquitecto no las aprueba al dar
