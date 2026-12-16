@@ -51,7 +51,7 @@ export default async function PreciosPage({params}: {params: Promise<{locale: st
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <h2 className="text-2xl sm:text-3xl text-[var(--color-ink)] mb-4">{t("trialHeading")}</h2>
             <p className="text-[var(--color-slate)] text-base max-w-2xl mb-6">{t("trialBody")}</p>
-            <Button href={appUrl("/", "pricing")} target="_blank" rel="noopener noreferrer" className="text-base px-8 py-4">
+            <Button href={appUrl("/", "trial")} target="_blank" rel="noopener noreferrer" className="text-base px-8 py-4">
               {tc("ctaButton")}
             </Button>
           </div>
