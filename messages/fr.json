@@ -44,18 +44,18 @@
     },
     "signalCard": {
       "detected": "Signal détecté · il y a 3 heures",
-      "example": "Laboratorios Roca · Dépôt OEPM rejeté · classe 5 · 04287391",
+      "example": "Laboratoires Vasseur · Dépôt INPI rejeté · classe 5 · n° 5087391",
       "label": "Exemple"
     },
     "emailPreview": {
       "fromLabel": "De :",
-      "fromValue": "Alex <alex@martinez-asoc.com>",
+      "fromValue": "Alex <alex@moreau-pi.fr>",
       "toLabel": "À :",
-      "toValue": "Ana Martínez · Gab Marcas",
+      "toValue": "Claire Delmas · Delmas Marques",
       "subjectLabel": "Objet :",
-      "subjectValue": "Laboratorios Roca, dépôt rejeté le 11/04",
-      "greeting": "Bonjour Ana,",
-      "body": "Le dépôt de marque de Laboratorios Roca (classe 5, demande n° 04287391) a été rejeté le 11 avril dernier. Le délai de recours court déjà : si aucun avocat en PI n'est encore désigné, je peux vous expliquer comment nous procédons.",
+      "subjectValue": "Laboratoires Vasseur, dépôt rejeté le 11/04",
+      "greeting": "Bonjour Claire,",
+      "body": "Le dépôt de marque de Laboratoires Vasseur à l'INPI (classe 5, demande n° 5087391) a été rejeté le 11 avril dernier. Le délai de recours court déjà : si aucun conseil en propriété industrielle n'est encore désigné, je peux vous expliquer comment nous procédons.",
       "stateDraft": "Rédaction en cours",
       "statePending": "En attente de votre validation",
       "stateApproved": "Validé par vous · en file d'attente",
@@ -76,8 +76,8 @@
   },
   "problem": {
     "eyebrow": "Le problème",
-    "heading": "Que faites-vous en ce moment ?",
-    "intro": "Chaque option a un coût. Pour l'une d'entre elles, en plus, il apparaît sur la facture.",
+    "heading": "Comment trouvez-vous des clients en dehors du bouche-à-oreille ?",
+    "intro": "Toutes vous coûtent quelque chose : du temps, de l'argent ou votre réputation.",
     "columns": {
       "option": "Option",
       "what": "Ce qui se passe",
@@ -93,8 +93,8 @@
       {
         "label": "Une agence",
         "what": "Vous recevez des rapports, pas des rendez-vous, et vous ne voyez pas ce qui est envoyé en votre nom.",
-        "cost": "500–2 000€/mois",
-        "costNote": "Sans voir ce qui part"
+        "cost": "750–1 760 €/mois",
+        "costNote": "Prix d'entrée affiché par 5 agences françaises (consulté le 16/12/2026)"
       },
       {
         "label": "Un outil générique",
@@ -113,7 +113,7 @@
   },
   "howItWorks": {
     "eyebrow": "Comment ça marche",
-    "heading": "Trois étapes gratuites. Vous achetez quand vous voulez.",
+    "heading": "Trois étapes, toutes gratuites.",
     "steps": [
       {
         "title": "Collez l'URL de votre site",
@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "Ce qu'il fait pour vous",
     "heading": "Tout le travail mécanique de la prospection, fait.",
-    "intro": "Vous gardez le jugement ; le système met les heures. Voici ce dont il s'occupe, jour après jour.",
+    "intro": "RevCognition est une application de prospection à froid par e-mail pour les cabinets et les petites entreprises de services qui vivent du bouche-à-oreille. Elle lit votre site, trouve les entreprises qui correspondent à votre client idéal, vérifie les contacts et écrit un e-mail différent pour chacun ; par défaut, vous le validez avant l'envoi. L'essai est gratuit ; pour envoyer, à partir de 150 € HT, sans abonnement.",
     "features": [
       {
         "title": "Vous validez ce qui part",
@@ -204,12 +204,12 @@
         "description": "Vos e-mails partent de six boîtes mail, incluses dans la mise en place : vous n'en achetez aucune. Chacune porte un nom et un poste réels, pour préserver la réputation du domaine."
       },
       {
-        "title": "Chaque clic arrive sur votre page",
-        "description": "Si vous choisissez la page de campagne, le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
+        "title": "Chaque prospect intéressé arrive jusqu'à vous",
+        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous répondiez vous-même. Le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou vous laisse un formulaire. Si vous choisissez la page de campagne, le domaine d'envoi affiche une page à votre logo et à vos couleurs, rédigée à partir de votre site ; si quelqu'un remplit son formulaire ou répond avec intérêt, sa séquence se met en pause."
       },
       {
-        "title": "Vous choisissez comment traiter chaque prospect intéressé",
-        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier."
+        "title": "En français, de bout en bout",
+        "description": "L'application fonctionne en français, et chaque e-mail est rédigé dans la langue du pays de son destinataire : si vous prospectez en France, il part en français, sans rien traduire vous-même. Elle fonctionne aussi en espagnol et en anglais."
       },
       {
         "title": "Apportez vos propres contacts",
@@ -225,11 +225,11 @@
   "pricing": {
     "eyebrow": "Tarifs",
     "heading": "De 0,77 € à 1 € par crédit. Plus le pack est grand, moins chacun revient cher.",
-    "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond avant, le système s'arrête. Sinon, il se termine avec élégance.",
+    "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond, la séquence s'arrête. Sinon, elle se termine par un dernier e-mail de clôture.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que la mise en place prépare. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
-    "startPrice": "L'essai est gratuit. Pour envoyer : 150 € (HT) en paiement unique, la mise en place (50 €) plus le premier pack de 100 crédits (100 €). Ce que vous avez validé pendant l'essai reste en file d'attente et se déduit de ces crédits. Une agence de prospection se paie chaque mois et embaucher quelqu'un pour prospecter coûte un salaire ; ici, vous payez une fois et ne continuez que si cela fonctionne pour vous.",
+    "startPrice": "L'essai est gratuit. Pour envoyer : 150 € (HT) en paiement unique, la mise en place (50 €) plus le premier pack de 100 crédits (100 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture chaque mois : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, écrire à 200 nouvelles personnes en un mois coûte au plus 200 € de crédits, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",
@@ -276,9 +276,9 @@
   },
   "founder": {
     "eyebrow": "Pourquoi ça existe",
-    "heading": "Vingt ans dans le marketing automation. Aucun outil pour le fondateur solo.",
+    "heading": "Vingt ans dans le marketing automation. Aucun outil pensé pour un petit cabinet.",
     "paragraph1": "Cela fait vingt ans que je travaille dans le marketing automation, en observant de près comment les grandes entreprises gèrent leur prospection. Et aussi les outils qui existaient pour les autres.",
-    "paragraph2": "La plupart vous demandent d'être technique, d'écrire vous-même les messages, de gérer les séquences à la main, ou de faire aveuglément confiance à une agence qui ne comprend pas votre activité. Aucune des deux options n'était acceptable pour un fondateur avec peu de temps et beaucoup à prouver.",
+    "paragraph2": "Ceux que j'ai trouvés me demandaient d'être technique, d'écrire moi-même les messages et de gérer les séquences à la main, ou de déléguer à une agence sans voir ce qu'elle envoyait en mon nom. Rien de tout cela ne convient quand on a peu de temps et une réputation à préserver.",
     "paragraph3": "Aujourd'hui, nous cherchons nos propres clients avec RevCognition : nos campagnes tournent sur ce même produit, avec le même domaine dédié, le même moteur de messages et la même relecture quotidienne que vous feriez.",
     "closingPre": "RevCognition est ce que",
     "closingItalic": "moi",
@@ -405,7 +405,7 @@
       "intro": "Trouver de bonnes entreprises cibles est la tâche la plus lente de la prospection. Le système le fait en continu, et pour chaque contact, il rédige un message pensé pour lui.",
       "howEncuentra": {
         "eyebrow": "Comment il trouve vos clients",
-        "intro": "Et si votre secteur est peu courant, ou votre zone géographique restreinte ? La recherche ne repose pas sur une seule liste : nous travaillons avec plusieurs fournisseurs de données qui, à eux tous, couvrent plusieurs millions de profils d'entreprise, et le système les passe en revue sans arrêt pour ne garder que ceux qui correspondent.",
+        "intro": "Et si votre secteur est peu courant, ou votre zone géographique restreinte ? La recherche ne repose pas sur une seule liste : nous travaillons avec plusieurs fournisseurs de données, et le système les passe en revue sans arrêt pour ne garder que les entreprises qui correspondent.",
         "steps": [
           {
             "title": "Lit votre site web",
@@ -497,7 +497,7 @@
         },
         {
           "q": "Est-ce que ça marche dans mon secteur ou mon pays ?",
-          "a": "Le système effectue une recherche en continu dans des bases de données partenaires spécialisées : nous travaillons avec plusieurs fournisseurs qui, à eux tous, couvrent plusieurs millions de profils d'entreprise, et il filtre par secteur, localisation et taille selon votre profil de client idéal. Et chaque email arrive dans la langue correspondant au pays du destinataire, si bien que la couverture ne dépend pas de la langue que vous parlez."
+          "a": "Le système effectue une recherche en continu dans des bases de données partenaires spécialisées : nous travaillons avec plusieurs fournisseurs de données, et il filtre par secteur, localisation et taille selon votre profil de client idéal. Et chaque email arrive dans la langue correspondant au pays du destinataire, si bien que la couverture ne dépend pas de la langue que vous parlez."
         },
         {
           "q": "D'où viennent les données des contacts ?",

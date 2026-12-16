@@ -76,8 +76,8 @@
   },
   "problem": {
     "eyebrow": "El problema",
-    "heading": "¿Qué estás haciendo ahora?",
-    "intro": "Todas las opciones tienen un coste. En una de ellas, además, aparece en la factura.",
+    "heading": "¿Cómo consigues hoy clientes fuera de la recomendación?",
+    "intro": "Todas te cuestan algo: tiempo, dinero o tu reputación.",
     "columns": {
       "option": "Opción",
       "what": "Qué pasa",
@@ -93,8 +93,8 @@
       {
         "label": "Una agencia",
         "what": "Recibes informes, no reuniones, y no ves qué se envía en tu nombre.",
-        "cost": "500–2.000€/mes",
-        "costNote": "Sin ver lo que se envía"
+        "cost": "750–1.760 €/mes",
+        "costNote": "Precio de entrada que publican 5 agencias francesas (consultado el 16/12/2026)"
       },
       {
         "label": "Una herramienta genérica",
@@ -113,7 +113,7 @@
   },
   "howItWorks": {
     "eyebrow": "Cómo funciona",
-    "heading": "Tres pasos gratis. Compras cuando quieras.",
+    "heading": "Tres pasos, los tres gratis.",
     "steps": [
       {
         "title": "Pega tu web",
@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "Qué hace por ti",
     "heading": "Todo el trabajo mecánico de la prospección, hecho.",
-    "intro": "Tú mantienes el criterio; el sistema pone las horas. Esto es lo que se ocupa de hacer, un día tras otro.",
+    "intro": "RevCognition es una aplicación de prospección por correo en frío para despachos y pequeñas empresas de servicios que viven de la recomendación. Lee tu web, encuentra empresas que encajan con tu cliente ideal, verifica los contactos y escribe un correo distinto para cada uno; por defecto, tú lo apruebas antes de que salga. Probar es gratis; enviar, desde 150 € sin IVA y sin suscripción.",
     "features": [
       {
         "title": "Tú apruebas lo que sale",
@@ -204,12 +204,12 @@
         "description": "Tus correos salen repartidos entre seis buzones, incluidos en el setup: no compras ninguno. Cada uno lleva nombre y cargo reales, para cuidar la reputación del dominio."
       },
       {
-        "title": "Quien hace clic llega a tu página",
-        "description": "Si eliges la página de campaña, el dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
+        "title": "Cada interesado llega a ti",
+        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que contestes tú. El interesado reserva en la agenda incluida (Cal.com) o te deja un formulario. Si eliges la página de campaña, el dominio de envío muestra una página con tu logo y tus colores, escrita a partir de tu web; si alguien rellena su formulario o contesta con interés, su secuencia se pausa."
       },
       {
-        "title": "Tú decides cómo atiendes a cada interesado",
-        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que la contestes tú; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar."
+        "title": "En el idioma de tu mercado",
+        "description": "La aplicación funciona en español, francés e inglés, y cada correo se escribe en el idioma del país de quien lo recibe: si prospectas en Francia, sale en francés, sin que tengas que traducir nada."
       },
       {
         "title": "Trae tus propios contactos",
@@ -225,11 +225,11 @@
   "pricing": {
     "eyebrow": "Precios",
     "heading": "De 0,77€ a 1€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
-    "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta antes, el sistema se para. Si no, cierra con elegancia.",
+    "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta, la secuencia se para. Si no contesta, termina con un último correo de cierre.",
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
-    "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Lo que aprobaste en la prueba queda en cola y descuenta de esos créditos. Una agencia de captación se paga cada mes y contratar a alguien para prospectar cuesta un sueldo; aquí pagas una vez y sigues solo si te funciona.",
+    "startPrice": "Probar es gratis. Para enviar: 150€ (sin IVA) en pago único, el setup (50€) más el primer pack de 100 créditos (100€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí, escribir a 200 personas nuevas en un mes cuesta como mucho 200 € en créditos, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
@@ -276,9 +276,9 @@
   },
   "founder": {
     "eyebrow": "Por qué existe esto",
-    "heading": "Veinte años en marketing automation. Ninguna herramienta para el fundador solo.",
+    "heading": "Veinte años en marketing automation. Ninguna herramienta pensada para un despacho pequeño.",
     "paragraph1": "Llevo veinte años trabajando en marketing automation, viendo de cerca cómo las grandes empresas gestionan su captación. Y también las herramientas que existían para los demás.",
-    "paragraph2": "La mayoría te piden que seas técnico, que escribas los mensajes, que gestiones las secuencias a mano, o que confíes ciegamente en una agencia que no entiende tu negocio. Ninguna de las dos opciones era aceptable para un fundador con poco tiempo y mucho que demostrar.",
+    "paragraph2": "Las que encontré me pedían ser técnico, escribir yo los mensajes y llevar las secuencias a mano, o delegar en una agencia sin ver lo que enviaba en mi nombre. Nada de eso sirve a quien tiene poco tiempo y una reputación que cuidar.",
     "paragraph3": "Hoy buscamos nuestros propios clientes con RevCognition: nuestras campañas corren sobre este mismo producto, con el mismo dominio dedicado, el mismo motor de mensajes y la misma revisión diaria que harías tú.",
     "closingPre": "RevCognition es lo que",
     "closingItalic": "yo",
@@ -405,7 +405,7 @@
       "intro": "Encontrar buenas empresas objetivo es el trabajo más lento de la prospección. El sistema lo hace en continuo, y sobre cada contacto escribe un mensaje pensado para él.",
       "howEncuentra": {
         "eyebrow": "Cómo encuentra a tus clientes",
-        "intro": "¿Y si tu sector es poco común, o tu zona geográfica es pequeña? La búsqueda no se apoya en una sola lista: trabajamos con varios proveedores de datos que, entre todos, cubren varios millones de perfiles de empresa, y el sistema los revisa sin parar para quedarse solo con los que encajan.",
+        "intro": "¿Y si tu sector es poco común, o tu zona geográfica es pequeña? La búsqueda no se apoya en una sola lista: trabajamos con varios proveedores de datos, y el sistema los revisa sin parar para quedarse solo con las empresas que encajan.",
         "steps": [
           {
             "title": "Lee tu web",
@@ -497,7 +497,7 @@
         },
         {
           "q": "¿Funciona en mi sector o en mi país?",
-          "a": "El sistema busca en continuo sobre bases de datos partner especializadas: trabajamos con varios proveedores que, entre todos, cubren varios millones de perfiles de empresa, y filtra por sector, ubicación y tamaño según tu perfil de cliente ideal. Y cada correo llega en el idioma que corresponde al país de quien lo recibe, así que la cobertura no depende del idioma que hables tú."
+          "a": "El sistema busca en continuo sobre bases de datos partner especializadas: trabajamos con varios proveedores de datos, y filtra por sector, ubicación y tamaño según tu perfil de cliente ideal. Y cada correo llega en el idioma que corresponde al país de quien lo recibe, así que la cobertura no depende del idioma que hables tú."
         },
         {
           "q": "¿De dónde salen los datos de los contactos?",

@@ -76,8 +76,8 @@
   },
   "problem": {
     "eyebrow": "The problem",
-    "heading": "What are you doing right now?",
-    "intro": "Every option has a cost. With one of them, it also shows up on the invoice.",
+    "heading": "How do you win clients beyond referrals today?",
+    "intro": "Each one costs you something: time, money or your reputation.",
     "columns": {
       "option": "Option",
       "what": "What happens",
@@ -93,8 +93,8 @@
       {
         "label": "An agency",
         "what": "You get reports, not meetings, and you never see what's sent in your name.",
-        "cost": "€500–2,000/month",
-        "costNote": "Without seeing what goes out"
+        "cost": "€750–1,760/month",
+        "costNote": "Entry price listed by 5 French agencies (checked on 16/12/2026)"
       },
       {
         "label": "A generic tool",
@@ -113,7 +113,7 @@
   },
   "howItWorks": {
     "eyebrow": "How it works",
-    "heading": "Three free steps. Buy whenever you like.",
+    "heading": "Three steps, all of them free.",
     "steps": [
       {
         "title": "Paste your website",
@@ -181,7 +181,7 @@
   "featuresGrid": {
     "eyebrow": "What it does for you",
     "heading": "All the mechanical work of prospecting, done.",
-    "intro": "You keep the judgment calls; the system puts in the hours. Here's what it takes care of, day after day.",
+    "intro": "RevCognition is a cold email prospecting app for professional firms and small service businesses that live on referrals. It reads your website, finds companies that match your ideal client, verifies the contacts and writes a different email for each one; by default, you approve it before it goes out. Trying it is free; sending starts at €150 ex. VAT, with no subscription.",
     "features": [
       {
         "title": "You approve what goes out",
@@ -204,12 +204,12 @@
         "description": "Your emails go out across six mailboxes, included in the setup: you don't buy any. Each has a real name and title, to protect the domain's reputation."
       },
       {
-        "title": "Every click lands on your page",
-        "description": "If you choose the campaign page, the sending domain dedicated to your company shows a page with your logo, your colours and a contact form, written from your profile. Visitors know who's writing to them; if they fill in the form or reply with interest, the sequence pauses and we tell you right away."
+        "title": "Every interested lead comes to you",
+        "description": "Every reply reaches the app already classified and we notify you by email and Telegram so you answer it yourself. The lead books a slot in the included calendar (Cal.com) or leaves you a form. If you choose the campaign page, the sending domain shows a page with your logo and colours, written from your website; if someone fills in its form or replies with interest, their sequence pauses."
       },
       {
-        "title": "You decide how each interested lead is handled",
-        "description": "Every reply reaches the app already classified and we notify you by email and Telegram so you can answer it yourself; the lead books a slot in the included calendar (Cal.com) or fills in a form built from your website, which you can edit."
+        "title": "In your market's language",
+        "description": "The app works in English, French and Spanish, and each email is written in the language of the recipient's country: prospect in France and it goes out in French, with nothing for you to translate."
       },
       {
         "title": "Bring your own contacts",
@@ -225,11 +225,11 @@
   "pricing": {
     "eyebrow": "Pricing",
     "heading": "€0.77 to €1 per credit. The bigger the pack, the cheaper each one gets.",
-    "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply first, the system stops. If not, it closes gracefully.",
+    "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply, the sequence stops. If not, it ends with one last closing email.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
-    "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). What you approved in the trial stays queued and comes out of those credits. A lead-gen agency bills you every month and hiring someone to prospect costs a salary; here you pay once and only carry on if it works for you.",
+    "startPrice": "Trying it is free. To send: €150 (VAT excl.), paid once: the setup (€50) plus the first pack of 100 credits (€100). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency bills you every month: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, writing to 200 new people in a month costs at most €200 in credits, with no monthly fee.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
     "perSend": "{value} / credit",
@@ -276,9 +276,9 @@
   },
   "founder": {
     "eyebrow": "Why this exists",
-    "heading": "Twenty years in marketing automation. No tool built for the solo founder.",
+    "heading": "Twenty years in marketing automation. No tool built for a small firm.",
     "paragraph1": "I've spent twenty years working in marketing automation, watching up close how large companies handle their outbound. And also the tools that existed for everyone else.",
-    "paragraph2": "Most of them ask you to be technical, to write the messages yourself, to manage sequences by hand, or to blindly trust an agency that doesn't understand your business. Neither option was acceptable for a founder with little time and a lot to prove.",
+    "paragraph2": "The ones I found asked me to be technical, to write the messages myself and run the sequences by hand, or to hand it all to an agency without seeing what it sent in my name. None of that works when you have little time and a reputation to protect.",
     "paragraph3": "Today we look for our own clients with RevCognition: our campaigns run on this same product, with the same dedicated domain, the same message engine, and the same daily review you'd do.",
     "closingPre": "RevCognition is what",
     "closingItalic": "I",
@@ -405,7 +405,7 @@
       "intro": "Finding good target companies is the slowest part of prospecting. The system does it continuously, and for every contact it writes a message built for them.",
       "howEncuentra": {
         "eyebrow": "How it finds your customers",
-        "intro": "What if your industry is niche, or your target area is small? The search doesn't rely on a single list: we work with several data providers that, between them, cover several million company profiles, and the system keeps checking them non-stop to keep only the ones that fit.",
+        "intro": "What if your industry is niche, or your target area is small? The search doesn't rely on a single list: we work with several data providers, and the system keeps checking them non-stop to keep only the companies that fit.",
         "steps": [
           {
             "title": "Reads your website",
@@ -497,7 +497,7 @@
         },
         {
           "q": "Does it work in my industry or country?",
-          "a": "The system searches continuously across specialized partner databases: we work with several providers that, between them, cover several million company profiles, and it filters by sector, location, and size according to your ideal customer profile. And every email arrives in the language that matches the recipient's country, so coverage doesn't depend on the language you speak."
+          "a": "The system searches continuously across specialized partner databases: we work with several data providers, and it filters by sector, location, and size according to your ideal customer profile. And every email arrives in the language that matches the recipient's country, so coverage doesn't depend on the language you speak."
         },
         {
           "q": "Where do the contact details come from?",
