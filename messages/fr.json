@@ -205,11 +205,11 @@
       },
       {
         "title": "Chaque clic arrive sur votre page",
-        "description": "Le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
+        "description": "Si vous choisissez la page de campagne, le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec un formulaire de contact, rédigée à partir de votre profil. Le visiteur sait qui lui écrit ; s'il remplit le formulaire ou répond avec intérêt, la séquence se met en pause et nous vous prévenons aussitôt."
       },
       {
         "title": "Vous choisissez comment traiter chaque prospect intéressé",
-        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier. Si vous préférez, vos e-mails mènent à une page personnalisée que nous générons pour chaque contact."
+        "description": "Chaque réponse arrive dans l'application déjà classée et nous vous prévenons par e-mail et Telegram pour que vous y répondiez vous-même ; le prospect réserve un créneau dans l'agenda inclus (Cal.com) ou remplit un formulaire construit à partir de votre site, que vous pouvez modifier."
       },
       {
         "title": "Apportez vos propres contacts",
@@ -328,7 +328,7 @@
         },
         {
           "title": "Chaque clic arrive sur une page à vous, sans rien concevoir",
-          "body": "À l'activation de votre campagne, le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil. Quiconque clique dans un e-mail, ou cherche qui lui écrit, trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous préférez votre propre page, vos e-mails y renvoient."
+          "body": "Si vous choisissez la page de campagne, à l'activation de votre campagne le domaine d'envoi dédié à votre entreprise affiche une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil. Quiconque clique dans un e-mail, ou cherche qui lui écrit, trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
         }
       ],
       "oneLiners": [
@@ -529,7 +529,7 @@
         },
         {
           "q": "Que voit la personne qui clique sur un lien de mes e-mails ?",
-          "a": "Votre entreprise : dès l'activation de votre campagne, une page sur le domaine d'envoi dédié à votre entreprise avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter. Ce n'est pas une page générique de RevCognition : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
+          "a": "Votre entreprise. Si vous choisissez la page de campagne, dès l'activation de votre campagne une page s'affiche sur le domaine d'envoi dédié à votre entreprise, avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
         }
       ]
     },

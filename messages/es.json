@@ -205,11 +205,11 @@
       },
       {
         "title": "Quien hace clic llega a tu página",
-        "description": "El dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
+        "description": "Si eliges la página de campaña, el dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y un formulario de contacto, escrita a partir de tu perfil. Quien la visita sabe quién le escribe; si rellena el formulario o contesta con interés, la secuencia se pausa y te avisamos al instante."
       },
       {
         "title": "Tú decides cómo atiendes a cada interesado",
-        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que la contestes tú; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar. Si lo prefieres, tus correos llevan a una página personalizada que generamos para cada contacto."
+        "description": "Cada respuesta llega a la aplicación ya clasificada y te avisamos por correo y Telegram para que la contestes tú; el interesado reserva en la agenda incluida (Cal.com) o rellena un formulario hecho a partir de tu web, que puedes editar."
       },
       {
         "title": "Trae tus propios contactos",
@@ -328,7 +328,7 @@
         },
         {
           "title": "Cada clic llega a una página tuya, sin diseñar nada",
-          "body": "Al activar tu campaña, el dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo, o busca quién le escribe, encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si prefieres tu propia página, tus correos enlazan a ella."
+          "body": "Si eliges la página de campaña, al activar tu campaña el dominio de envío dedicado a tu empresa muestra una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo, o busca quién le escribe, encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
         }
       ],
       "oneLiners": [
@@ -529,7 +529,7 @@
         },
         {
           "q": "¿Qué ve quien hace clic en un enlace de mis correos?",
-          "a": "Tu empresa: desde que activas tu campaña, una página en el dominio de envío dedicado a tu empresa con tu logo, tus colores, lo que ofreces y un formulario para contactarte. No es una página genérica de RevCognition: quien llega sabe quién le escribe y puede responderte sin buscarte. Si ya tienes una página de campaña, puedes usarla en su lugar."
+          "a": "Tu empresa. Si eliges la página de campaña, desde que activas tu campaña hay una página en el dominio de envío dedicado a tu empresa con tu logo, tus colores, lo que ofreces y un formulario para contactarte: quien llega sabe quién le escribe y puede responderte sin buscarte. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web. Si ya tienes una página de campaña, puedes usarla en su lugar."
         }
       ]
     },
