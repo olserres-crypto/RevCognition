@@ -12,7 +12,7 @@
 
 ## Users
 
-> Puesto al día el 2026-12-16 (`B-2977`) con la ficha de marketing `Growth_Engine/.agents/product-marketing.md` v3 y la web publicada (`RevCognition` `origin/main` `1ad5ffa`). Si cambian, manda la ficha.
+> Puesto al día el 2026-12-16 (`B-2977`) con la ficha de marketing `Growth_Engine/.agents/product-marketing.md` v3 y la web publicada (`RevCognition` `origin/main` `1ad5ffa`). Si cambian, manda la ficha. Excepción: los precios (Modelo y ejemplos de voz) ya son los de P1378 (rama `carril-139-PWEB`), que se publican el día D; hasta entonces la web y la app cobran los anteriores.
 
 **Primary user**: el socio director, socio fundador o gerente de un despacho o firma pequeña de servicios profesionales cuyos clientes llegan sobre todo por recomendación: abogados, asesorías y expertos contables, consultoras (incluidas RR. HH. y selección), agencias de comunicación, arquitectura. De 1 a 200 empleados, núcleo 11-50; prioridad a las pequeñas empresas. Es a la vez quien vende, quien decide la compra y quien aprueba los correos. No es técnico y no tiene tiempo para prospectar.
 

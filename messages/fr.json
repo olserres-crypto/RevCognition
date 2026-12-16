@@ -260,7 +260,7 @@
         "Enregistrement et configuration du domaine d'envoi",
         "Configuration automatique de SPF, DKIM et DMARC",
         "Classification automatique des réponses (intéressé, pas intéressé, hostile, absence du bureau)",
-        "Montée en puissance automatique du domaine : le volume augmente progressivement jusqu'à son volume plein à la quatrième semaine",
+        "Montée en puissance automatique du domaine : le volume augmente progressivement jusqu'à son volume plein en environ 5 semaines d'envoi",
         "Six expéditeurs avec nom et signature propres",
         "Réservation directe sur votre calendrier (Cal.com)"
       ]

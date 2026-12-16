@@ -260,7 +260,7 @@
         "Registration and setup of the sending domain",
         "Automatic SPF, DKIM, and DMARC configuration",
         "Automatic reply classification (interested, not interested, hostile, out of office)",
-        "Automatic domain warm-up: volume ramps up gradually to reach full volume by the fourth week",
+        "Automatic domain warm-up: volume ramps up gradually to reach full volume over about 5 weeks of sending",
         "Six senders with their own name and signature",
         "Direct booking on your calendar (Cal.com)"
       ]
