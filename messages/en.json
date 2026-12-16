@@ -239,17 +239,20 @@
       {
         "name": "To get started",
         "tagline": "Launch your first market segment.",
-        "discount": null
+        "discount": null,
+        "badge": null
       },
       {
         "name": "To grow",
         "tagline": "Cover several segments or markets in parallel.",
-        "discount": "cheaper per credit"
+        "discount": "cheaper per credit",
+        "badge": "Recommended"
       },
       {
         "name": "To scale",
         "tagline": "Continuous prospecting without constantly topping up.",
-        "discount": "cheaper per credit"
+        "discount": "cheaper per credit",
+        "badge": null
       }
     ],
     "setup": {

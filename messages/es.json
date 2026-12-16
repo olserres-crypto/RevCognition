@@ -239,17 +239,20 @@
       {
         "name": "Para empezar",
         "tagline": "Lanza tu primer segmento de mercado.",
-        "discount": null
+        "discount": null,
+        "badge": null
       },
       {
         "name": "Para crecer",
         "tagline": "Cubre varios segmentos o mercados en paralelo.",
-        "discount": "más barato por crédito"
+        "discount": "más barato por crédito",
+        "badge": "Recomendado"
       },
       {
         "name": "Para escalar",
         "tagline": "Prospección continua sin tener que recargar constantemente.",
-        "discount": "más barato por crédito"
+        "discount": "más barato por crédito",
+        "badge": null
       }
     ],
     "setup": {

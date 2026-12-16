@@ -37,6 +37,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
     name: string;
     tagline: string;
     discount: string | null;
+    badge: string | null;
   }[];
   const setupIncludes = t.raw("setup.includes") as string[];
 
@@ -72,7 +73,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
             return (
               <div
                 key={pack.prospects}
-                className="rounded-xl border border-[var(--color-border)] bg-[var(--color-paper)] p-7 sm:p-8 flex flex-col gap-4"
+                className={`rounded-xl border ${plan.badge ? "border-[var(--color-warm)]" : "border-[var(--color-border)]"} bg-[var(--color-paper)] p-7 sm:p-8 flex flex-col gap-4`}
               >
                 <div>
                   <div className="flex items-baseline gap-2">
@@ -101,6 +102,12 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
                 </div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-[var(--color-slate)]">
                   {plan.name}
+                  {/* B-2967 (PR-07): pack recomendado. El texto vive en messages (plans[i].badge; null = sin marca). */}
+                  {plan.badge && (
+                    <span className="ml-2 normal-case tracking-normal text-[var(--color-warm-hover)] bg-[var(--color-warm)]/10 rounded px-1.5 py-0.5">
+                      {plan.badge}
+                    </span>
+                  )}
                 </p>
                 <p className="text-[var(--color-slate)] text-sm leading-relaxed flex-1">
                   {plan.tagline}
