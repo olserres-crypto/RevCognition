@@ -8,12 +8,14 @@
   --color-paper: #f4f4f2;
   --color-paper-deep: #fafaf9;
   --color-ink: #1a1a1a;
-  /* B-2966: #6366f1 daba 4,06:1 sobre --color-paper (Lighthouse: contraste). #5457e6
-     da 4,9:1 sobre paper, 5,4:1 con texto blanco y 4,5:1 sobre --color-surface. */
-  --color-warm: #5457e6;
-  --color-warm-hover: #4548d0;
+  /* B-2966 (Lighthouse, contraste AA 4,5:1): #6366f1 daba 4,06:1 sobre --color-paper.
+     #4f52e0 da 5,3:1 sobre paper, 5,8:1 con texto blanco y 4,6:1 sobre su propio tinte
+     (warm/10, las etiquetas de precios). */
+  --color-warm: #4f52e0;
+  --color-warm-hover: #4245c9;
   --color-slate: #4a5568;
-  --color-slate-light: #718096;
+  /* B-2966: #718096 daba 3,4-3,8:1 (texto de 10-12 px). #5c687a pasa 4,5:1 en paper y surface. */
+  --color-slate-light: #5c687a;
   --color-border: #e2e2e0;
   --color-surface: #ebebea;
 

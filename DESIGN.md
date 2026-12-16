@@ -43,10 +43,10 @@ Tokens en `src/app/globals.css` bajo `@theme`.
 | `paper` | `#f4f4f2` | Fondo default, card default |
 | `surface` | `#ebebea` | Bandas alternas, píldora |
 | `ink` | `#1a1a1a` | Texto primario, heading, borde CTA secundario |
-| `warm` | `#5457e6` (antes `#6366f1`, B-2966: contraste AA) | Acento — wordmark "Rev", eyebrow, link, CTA primario |
+| `warm` | `#4f52e0` (antes `#6366f1`, B-2966: contraste AA) | Acento — wordmark "Rev", eyebrow, link, CTA primario |
 | `warm-hover` | `#4f52e0` | Hover de warm |
 | `slate` | `#4a5568` | Texto body secundario |
-| `slate-light` | `#718096` | Texto tertiary/meta (ver TODOS.md contraste) |
+| `slate-light` | `#5c687a` (antes `#718096`, B-2966) | Texto tertiary/meta |
 | `border` | `#e2e2e0` | Dividers, bordes de card |
 
 **Reglas de uso**
@@ -189,7 +189,7 @@ La prueba social se hace con la **firma del fundador** bajo los CTA del hero (mo
 - `prefers-reduced-transparency` respetado en el Nav ✓
 - Skip-to-content link — TODO
 - Touch targets mínimo 44px (Button default `py-3` ≈ 46px con `text-base`) ✓
-- Contraste WCAG AA: `ink` sobre `paper` ✓, `slate` sobre `paper` ✓, `slate-light` sobre `paper` a verificar — TODO
+- Contraste WCAG AA: `ink` sobre `paper` ✓, `slate` sobre `paper` ✓, `slate-light` sobre `paper` ✓ (5,1:1, B-2966)
 - Semántica: `<nav>`, `<main>`, `<section>`, `<footer>` ✓
 - Emoji o elementos decorativos: `aria-hidden="true"` obligatorio.
 
