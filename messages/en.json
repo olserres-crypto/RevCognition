@@ -916,9 +916,9 @@
       "heading": "Work out your price per person contacted",
       "label": "How many new people do you want to write to each month?",
       "row": "{credits}-credit pack: {perCredit} per person, about {monthly} a month",
-      "lasts": "it lasts you about {months} months",
+      "lasts": "it lasts you about {monthsText} {months, plural, one {month} other {months}}",
       "lastsUnderMonth": "it doesn't cover a month",
-      "note": "Plus the one-off €50 setup and, from the second year, €20 a year for the domain. Prices exclude VAT. This is a rough estimate: you buy whole packs and credits don't expire.",
+      "note": "Plus the one-off €50 setup and, from the second year, €20 a year for the domain. Prices exclude VAT. This is a rough estimate: you buy whole packs.",
       "elsewhereHeading": "With a credit- or subscription-based tool you would also pay for:",
       "elsewhere": [
         "The monthly plan",
@@ -929,29 +929,29 @@
     },
     "comparison": {
       "heading": "One price per person contacted. Everything else is included.",
-      "subtitle": "Data, verification, writing, your domain, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
+      "subtitle": "Data, verification, writing, a domain dedicated to your company, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
       "colUs": "RevCognition",
-      "colOthers": "Credit- or subscription-based tools (typical)",
+      "colOthers": "Other email prospecting tools (most common)",
       "rows": [
         {
           "label": "What you pay for",
-          "us": "1 credit = 1 person contacted with 4 emails",
-          "others": "Monthly plan + data credits"
+          "us": "1 credit = 1 person contacted, with up to 4 emails",
+          "others": "A monthly fee and, often, separate data credits"
         },
         {
           "label": "Data and verification",
           "us": "Included",
-          "others": "Credits per email found"
+          "others": "Often, credits for each email found"
         },
         {
           "label": "Who writes",
           "us": "The AI, and you approve",
-          "others": "You, or a higher plan"
+          "others": "You, or the AI on some plans"
         },
         {
-          "label": "Your domain and 6 mailboxes",
-          "us": "Included (€50 setup)",
-          "others": "Extra, or from the provider's domains"
+          "label": "Sending domain and 6 mailboxes",
+          "us": "Included: a domain dedicated to your company (€50 setup)",
+          "others": "Bought separately, or sent from the provider's domains"
         },
         {
           "label": "Follow-ups",
@@ -960,12 +960,15 @@
         },
         {
           "label": "Commitment",
-          "us": "None; credits don't expire",
-          "others": "Monthly, quarterly or yearly"
+          "us": "None. Credits don't expire while the account is active",
+          "others": "Usually monthly, quarterly or yearly"
         }
       ],
-      "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing."
+      "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing.",
+      "source": "Indicative comparison, based on the prices published by five email prospecting tools, checked on 16/12/2026. Each provider has its own terms."
     },
-    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
+    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
+    "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which the setup gets ready. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
+    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged."
   }
 }

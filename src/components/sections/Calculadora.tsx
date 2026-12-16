@@ -44,7 +44,7 @@ export function Calculadora() {
               <li key={p.plan} className="tabular-nums">
                 {t("row", {credits: num(p.prospects), perCredit: eur(p.perUnit, 2), monthly: eur(n * p.perUnit)})}
                 {n > 0 && (
-                  <> · {months < 1 ? t("lastsUnderMonth") : t("lasts", {months: num(months, 1)})}</>
+                  <> · {months < 1 ? t("lastsUnderMonth") : t("lasts", {months: Math.round(months * 10) / 10, monthsText: num(months, 1)})}</>
                 )}
               </li>
             );

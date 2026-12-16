@@ -916,9 +916,9 @@
       "heading": "Calcula tu precio por persona contactada",
       "label": "¿A cuántas personas nuevas quieres escribir al mes?",
       "row": "Pack de {credits} créditos: {perCredit} por persona, unos {monthly} al mes",
-      "lasts": "te dura unos {months} meses",
+      "lasts": "te dura unos {monthsText} {months, plural, one {mes} other {meses}}",
       "lastsUnderMonth": "no te llega al mes",
-      "note": "Más el setup de 50 € una sola vez y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros y los créditos no caducan.",
+      "note": "Más el setup de 50 € una sola vez y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros.",
       "elsewhereHeading": "En una herramienta por créditos o suscripción pagarías aparte:",
       "elsewhere": [
         "El plan mensual",
@@ -929,29 +929,29 @@
     },
     "comparison": {
       "heading": "Un precio por persona contactada. Todo lo demás va incluido.",
-      "subtitle": "Datos, verificación, redacción, tu dominio, 6 buzones y 3 seguimientos. Sin suscripción y sin créditos que se gastan por buscar.",
+      "subtitle": "Datos, verificación, redacción, un dominio dedicado a tu empresa, 6 buzones y 3 seguimientos. Sin suscripción y sin créditos que se gastan por buscar.",
       "colUs": "RevCognition",
-      "colOthers": "Herramientas por créditos o suscripción (habitual)",
+      "colOthers": "Otras herramientas de prospección por correo (lo más habitual)",
       "rows": [
         {
           "label": "Qué pagas",
-          "us": "1 crédito = 1 persona contactada con 4 correos",
-          "others": "Plan mensual + créditos de datos"
+          "us": "1 crédito = 1 persona contactada, con hasta 4 correos",
+          "others": "Una cuota mensual y, a menudo, créditos de datos aparte"
         },
         {
           "label": "Datos y verificación",
           "us": "Incluidos",
-          "others": "Créditos por email encontrado"
+          "others": "A menudo, créditos por cada email encontrado"
         },
         {
           "label": "Quién escribe",
           "us": "La IA, y tú apruebas",
-          "others": "Tú, o un plan superior"
+          "others": "Tú, o la IA en algunos planes"
         },
         {
-          "label": "Tu dominio y 6 buzones",
-          "us": "Incluidos (setup de 50 €)",
-          "others": "Aparte, o desde dominios del proveedor"
+          "label": "Dominio de envío y 6 buzones",
+          "us": "Incluidos: un dominio dedicado a tu empresa (puesta en marcha de 50 €)",
+          "others": "Se contratan aparte, o se envía desde dominios del proveedor"
         },
         {
           "label": "Seguimientos",
@@ -960,12 +960,15 @@
         },
         {
           "label": "Compromiso",
-          "us": "Ninguno; los créditos no caducan",
-          "others": "Mensual, trimestral o anual"
+          "us": "Ninguno. Los créditos no caducan mientras la cuenta esté activa",
+          "others": "Suele ser mensual, trimestral o anual"
         }
       ],
-      "note": "¿Comparas con otra herramienta? Suma el plan, los créditos de datos, los buzones, el dominio y las horas de quien escribe."
+      "note": "¿Comparas con otra herramienta? Suma el plan, los créditos de datos, los buzones, el dominio y las horas de quien escribe.",
+      "source": "Comparación orientativa, elaborada con los precios publicados por cinco herramientas de prospección por correo, consultados el 16/12/2026. Cada proveedor tiene sus propias condiciones."
     },
-    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
+    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
+    "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que el setup deja listos. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
+    "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más."
   }
 }

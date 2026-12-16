@@ -19,6 +19,9 @@ const BCP47_BY_LOCALE: Record<string, string> = {
 // y quita el enlace a esa misma pagina.
 export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
   const t = useTranslations("pricing");
+  // BZ-088 §5 (pendiente de 1458): en la pagina NUEVA de precios, dos frases van con la forma
+  // que propone LEGAL; la portada sigue con la de siempre hasta que el arquitecto decida.
+  const tt = useTranslations("tarifas");
   const locale = useLocale();
   const bcp47 = BCP47_BY_LOCALE[locale] ?? "es-ES";
   const formatCurrency = (value: number, decimals: number) =>
@@ -50,13 +53,13 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
           {t("intro")}
         </p>
         <p className="text-[var(--color-slate)] text-base mb-4 max-w-2xl">
-          {t("whyPerCredit")}
+          {detailed ? tt("whyPerCredit") : t("whyPerCredit")}
         </p>
         <p className="text-[var(--color-slate)] text-sm mb-4 max-w-2xl">
           {t("perProspectIncludes")}
         </p>
         <p className="text-[var(--color-slate)] text-sm mb-4 max-w-2xl">
-          {t("noCommitment")}
+          {detailed ? tt("noCommitment") : t("noCommitment")}
         </p>
         <p className="text-[var(--color-ink)] text-base font-semibold mb-12 max-w-2xl">
           {t("startPrice")}

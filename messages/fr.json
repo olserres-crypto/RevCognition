@@ -916,9 +916,9 @@
       "heading": "Calculez votre prix par prospect contacté",
       "label": "À combien de nouveaux prospects voulez-vous écrire par mois ?",
       "row": "Pack de {credits} crédits : {perCredit} par prospect, environ {monthly} par mois",
-      "lasts": "il vous dure environ {months} mois",
+      "lasts": "il vous dure environ {monthsText} mois",
       "lastsUnderMonth": "il ne couvre pas un mois",
-      "note": "Plus la mise en place de 50 € une seule fois et, à partir de la deuxième année, 20 € par an pour le domaine. Prix hors taxes. C'est un calcul approximatif : vous achetez des packs entiers et les crédits n'expirent pas.",
+      "note": "Plus la mise en place de 50 € une seule fois et, à partir de la deuxième année, 20 € par an pour le domaine. Prix hors taxes. C'est un calcul approximatif : vous achetez des packs entiers.",
       "elsewhereHeading": "Avec un outil à crédits ou à abonnement, vous paieriez en plus :",
       "elsewhere": [
         "L'abonnement mensuel",
@@ -929,29 +929,29 @@
     },
     "comparison": {
       "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
-      "subtitle": "Données, vérification, rédaction, votre domaine, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
+      "subtitle": "Données, vérification, rédaction, un domaine dédié à votre entreprise, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
       "colUs": "RevCognition",
-      "colOthers": "Outils à crédits ou à abonnement (habituel)",
+      "colOthers": "Autres outils de prospection par e-mail (le plus courant)",
       "rows": [
         {
           "label": "Ce que vous payez",
-          "us": "1 crédit = 1 prospect contacté avec 4 e-mails",
-          "others": "Abonnement mensuel + crédits de données"
+          "us": "1 crédit = 1 prospect contacté, avec jusqu'à 4 e-mails",
+          "others": "Un abonnement mensuel et, souvent, des crédits de données en plus"
         },
         {
           "label": "Données et vérification",
           "us": "Incluses",
-          "others": "Crédits par e-mail trouvé"
+          "others": "Souvent, des crédits pour chaque e-mail trouvé"
         },
         {
           "label": "Qui rédige",
           "us": "L'IA, et vous validez",
-          "others": "Vous, ou une offre supérieure"
+          "others": "Vous, ou l'IA dans certaines offres"
         },
         {
-          "label": "Votre domaine et 6 boîtes d'envoi",
-          "us": "Inclus (mise en place 50 €)",
-          "others": "En plus, ou depuis les domaines du fournisseur"
+          "label": "Domaine d'envoi et 6 boîtes d'envoi",
+          "us": "Inclus : un domaine dédié à votre entreprise (mise en place 50 €)",
+          "others": "Souscrits à part, ou envoi depuis les domaines du fournisseur"
         },
         {
           "label": "Relances",
@@ -960,12 +960,15 @@
         },
         {
           "label": "Engagement",
-          "us": "Aucun ; les crédits n'expirent pas",
-          "others": "Mensuel, trimestriel ou annuel"
+          "us": "Aucun. Les crédits n'expirent pas tant que le compte est actif",
+          "others": "En général mensuel, trimestriel ou annuel"
         }
       ],
-      "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger."
+      "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger.",
+      "source": "Comparaison indicative, établie à partir des prix publiés par cinq outils de prospection par e-mail, consultés le 16/12/2026. Chaque fournisseur a ses propres conditions."
     },
-    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
+    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
+    "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que la mise en place prépare. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
+    "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé."
   }
 }

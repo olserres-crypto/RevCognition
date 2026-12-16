@@ -22,7 +22,8 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   return {
     title,
     description,
-    alternates: buildAlternates(locale, "/precios"),
+    // Version Markdown de los precios (public/pricing.md), para lectores automaticos.
+    alternates: {...buildAlternates(locale, "/precios"), types: {"text/markdown": "/pricing.md"}},
     ...buildSocial(locale, "/precios", title, description, t("ogAlt")),
   };
 }

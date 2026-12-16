@@ -1,6 +1,7 @@
 import {getTranslations} from "next-intl/server";
 
-// B-2969 (1426A, P1352): «todo incluido frente a creditos», SIN nombrar marcas. Es
+// B-2969 (1426A, P1352; texto retocado por LEGAL en BZ-088 §3, decision 1459): «todo
+// incluido frente a creditos», SIN nombrar marcas. Es
 // publicidad comparativa: solo se pinta con TABLA_COMPARATIVA (src/lib/flags.ts), que
 // espera el «si» de LEGAL. La pagina de precios no depende de ella.
 export async function TablaComparativa() {
@@ -32,6 +33,8 @@ export async function TablaComparativa() {
           </table>
         </div>
         <p className="mt-4 text-sm text-[var(--color-slate)] max-w-2xl">{t("note")}</p>
+        {/* BZ-088 §3: fuente y fecha al pie (LEGAL). Guardar captura fechada de cada fuente. */}
+        <p className="mt-2 text-xs text-[var(--color-slate)] max-w-2xl">{t("source")}</p>
       </div>
     </section>
   );
