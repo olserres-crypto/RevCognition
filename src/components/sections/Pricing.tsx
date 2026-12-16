@@ -64,7 +64,8 @@ export function Pricing() {
   return (
     <section id="precios" className="py-16 sm:py-24 bg-[var(--color-warm)]/25">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        <p className="text-sm font-semibold uppercase tracking-widest text-[var(--color-warm)] mb-4">
+        {/* B-2966: sobre el fondo warm/25 de esta seccion el acento da 3,7:1; el tono hover da 4,6:1. */}
+        <p className="text-sm font-semibold uppercase tracking-widest text-[var(--color-warm-hover)] mb-4">
           {t("eyebrow")}
         </p>
         <h2 className="text-3xl sm:text-4xl text-[var(--color-ink)] mb-4">
