@@ -12,9 +12,9 @@ import { appUrl } from "@/lib/app-url";
 const APP_URL = appUrl("/", "nav");
 
 const navLinks = [
-  { href: "/#como-funciona", key: "comoFunciona" },
+  { href: {pathname: "/", hash: "como-funciona"}, key: "comoFunciona" },
   { href: "/producto", key: "producto" },
-  { href: "/#precios", key: "precios" },
+  { href: {pathname: "/", hash: "precios"}, key: "precios" },
 ] as const;
 
 export function Nav() {
@@ -56,7 +56,7 @@ export function Nav() {
           <div className="hidden sm:flex items-center gap-2 text-sm text-[var(--color-slate)]">
             {navLinks.map((l) => (
               <Link
-                key={l.href}
+                key={l.key}
                 href={l.href}
                 className="px-3 py-2 rounded-md hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"
               >
@@ -173,7 +173,7 @@ export function Nav() {
               <nav className="flex-1 overflow-y-auto px-4 py-6">
                 <ul className="flex flex-col gap-1">
                   {navLinks.map((l) => (
-                    <li key={l.href}>
+                    <li key={l.key}>
                       <Link
                         href={l.href}
                         onClick={() => setOpen(false)}

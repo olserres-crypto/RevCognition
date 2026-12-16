@@ -23,7 +23,8 @@
     "copyright": "© 2026",
     "updatedOn": "Actualizado el {date}",
     "legal": "Aviso legal",
-    "cookies": "Cookies"
+    "cookies": "Cookies",
+    "pricing": "Precios"
   },
   "hero": {
     "line1": "Tus clientes llegan",
@@ -269,7 +270,9 @@
     },
     "fiscalNote": "Precios sin impuestos: el IVA u otros impuestos aplicables se añaden en factura según el país de tu empresa.",
     "ownList": "¿Tienes una base de prospectos propia? Puedes usarla directamente. El sistema la enriquece y genera los mensajes sobre ella.",
-    "betaNote": "Una prueba por empresa, con el email de tu empresa. Abrimos 20 pruebas al mes; si se llenan, quedas en lista de espera y te avisamos por email."
+    "betaNote": "Una prueba por empresa, con el email de tu empresa. Abrimos 20 pruebas al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
+    "packDuration": "A 50 personas nuevas al día, da para un poco más de un mes.",
+    "seeAll": "Ver la página de precios completa →"
   },
   "founder": {
     "eyebrow": "Por qué existe esto",
@@ -901,5 +904,68 @@
     "unavailable": "El formulario no está disponible ahora mismo. Escríbenos a privacy@revcognition.com.",
     "otherRequests": "Para cualquier otro trámite de privacidad, escríbenos a <email>privacy@revcognition.com</email>.",
     "privacyNote": "Usamos estos datos solo para atender tu solicitud y protegemos el formulario con Cloudflare Turnstile. Más detalle en la <privacyLink>política de privacidad</privacyLink>."
+  },
+  "tarifas": {
+    "metaTitle": "Precios: un pago por persona contactada, sin suscripción",
+    "metaDescription": "Packs de 100, 600 y 1.300 créditos, de 1 € a 0,77 € por persona contactada. Setup de 50 €, prueba gratis de 20 mensajes y sin permanencia.",
+    "ogAlt": "RevCognition — Precios",
+    "h1": "Precios de RevCognition",
+    "intro": "Pagas por persona contactada, no por asientos ni por suscripción. Esta página reúne lo que cuesta, lo que incluye y cómo funciona la prueba gratis.",
+    "trialHeading": "La prueba gratis, explicada",
+    "calc": {
+      "heading": "Calcula tu precio por persona contactada",
+      "label": "¿A cuántas personas nuevas quieres escribir al mes?",
+      "row": "Pack de {credits} créditos: {perCredit} por persona, unos {monthly} al mes",
+      "lasts": "te dura unos {months} meses",
+      "lastsUnderMonth": "no te llega al mes",
+      "note": "Más el setup de 50 € una sola vez y, desde el segundo año, 20 € al año por el dominio. Precios sin IVA. Es un cálculo aproximado: compras packs enteros y los créditos no caducan.",
+      "elsewhereHeading": "En una herramienta por créditos o suscripción pagarías aparte:",
+      "elsewhere": [
+        "El plan mensual",
+        "Los créditos de datos para encontrar cada correo",
+        "Los buzones y el dominio de envío",
+        "Las horas de quien escribe cada mensaje"
+      ]
+    },
+    "comparison": {
+      "heading": "Un precio por persona contactada. Todo lo demás va incluido.",
+      "subtitle": "Datos, verificación, redacción, tu dominio, 6 buzones y 3 seguimientos. Sin suscripción y sin créditos que se gastan por buscar.",
+      "colUs": "RevCognition",
+      "colOthers": "Herramientas por créditos o suscripción (habitual)",
+      "rows": [
+        {
+          "label": "Qué pagas",
+          "us": "1 crédito = 1 persona contactada con 4 correos",
+          "others": "Plan mensual + créditos de datos"
+        },
+        {
+          "label": "Datos y verificación",
+          "us": "Incluidos",
+          "others": "Créditos por email encontrado"
+        },
+        {
+          "label": "Quién escribe",
+          "us": "La IA, y tú apruebas",
+          "others": "Tú, o un plan superior"
+        },
+        {
+          "label": "Tu dominio y 6 buzones",
+          "us": "Incluidos (setup de 50 €)",
+          "others": "Aparte, o desde dominios del proveedor"
+        },
+        {
+          "label": "Seguimientos",
+          "us": "Incluidos, no gastan crédito",
+          "others": "Según el plan"
+        },
+        {
+          "label": "Compromiso",
+          "us": "Ninguno; los créditos no caducan",
+          "others": "Mensual, trimestral o anual"
+        }
+      ],
+      "note": "¿Comparas con otra herramienta? Suma el plan, los créditos de datos, los buzones, el dominio y las horas de quien escribe."
+    },
+    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
   }
 }

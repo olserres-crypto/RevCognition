@@ -1,18 +1,20 @@
-import {routing} from "./routing";
+import {localizedPath, routing} from "./routing";
 
 const BASE = "https://revcognition.com";
 
-// path = locale-agnostic pathname, e.g. "" (home) or "/producto". Returns a self-referencing
-// canonical for the given locale + full hreflang language set.
+// path = ruta interna sin idioma, p. ej. "" (portada), "/producto" o "/precios". Devuelve el
+// canonical del idioma + el juego de hreflang. B-2969: cada idioma con SU nombre de ruta
+// (`pathnames` de routing.ts: /precios, /en/pricing, /fr/tarifs).
 export function buildAlternates(locale: string, path: string) {
-  const prefix = locale === routing.defaultLocale ? "" : `/${locale}`;
+  const url = (l: string) =>
+    `${BASE}${l === routing.defaultLocale ? "" : `/${l}`}${localizedPath(l, path)}`;
   return {
-    canonical: `${BASE}${prefix}${path}`,
+    canonical: url(locale),
     languages: {
-      es: `${BASE}${path}`,
-      en: `${BASE}/en${path}`,
-      fr: `${BASE}/fr${path}`,
-      "x-default": `${BASE}${path}`,
+      es: url("es"),
+      en: url("en"),
+      fr: url("fr"),
+      "x-default": url(routing.defaultLocale),
     },
   };
 }

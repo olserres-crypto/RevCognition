@@ -23,7 +23,8 @@
     "copyright": "© 2026",
     "updatedOn": "Mis à jour le {date}",
     "legal": "Mentions légales",
-    "cookies": "Cookies"
+    "cookies": "Cookies",
+    "pricing": "Tarifs"
   },
   "hero": {
     "line1": "Vous vivez",
@@ -269,7 +270,9 @@
     },
     "fiscalNote": "Prix hors taxes : la TVA ou toute autre taxe applicable est ajoutée sur la facture selon le pays de votre entreprise.",
     "ownList": "Vous avez déjà votre propre base de prospects ? Vous pouvez l'utiliser directement. Le système l'enrichit et génère les messages à partir de celle-ci.",
-    "betaNote": "Un essai par entreprise, avec votre e-mail professionnel. Nous ouvrons 20 essais par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
+    "betaNote": "Un essai par entreprise, avec votre e-mail professionnel. Nous ouvrons 20 essais par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
+    "packDuration": "À 50 nouveaux prospects par jour, il dure un peu plus d'un mois.",
+    "seeAll": "Voir la page des tarifs →"
   },
   "founder": {
     "eyebrow": "Pourquoi ça existe",
@@ -901,5 +904,68 @@
     "unavailable": "Le formulaire n'est pas disponible pour le moment. Écrivez-nous à privacy@revcognition.com.",
     "otherRequests": "Pour toute autre démarche relative à la vie privée, écrivez-nous à <email>privacy@revcognition.com</email>.",
     "privacyNote": "Nous utilisons ces données uniquement pour traiter votre demande, et le formulaire est protégé par Cloudflare Turnstile. Plus de détails dans notre <privacyLink>politique de confidentialité</privacyLink>."
+  },
+  "tarifas": {
+    "metaTitle": "Tarifs : un prix par prospect contacté, sans abonnement",
+    "metaDescription": "Packs de 100, 600 et 1 300 crédits, de 1 € à 0,77 € par prospect contacté. Mise en place 50 €, essai gratuit de 20 messages, sans engagement.",
+    "ogAlt": "RevCognition — Tarifs",
+    "h1": "Tarifs de RevCognition",
+    "intro": "Vous payez par prospect contacté, pas par utilisateur ni par abonnement. Cette page réunit ce que cela coûte, ce qui est inclus et le fonctionnement de l'essai gratuit.",
+    "trialHeading": "L'essai gratuit, expliqué",
+    "calc": {
+      "heading": "Calculez votre prix par prospect contacté",
+      "label": "À combien de nouveaux prospects voulez-vous écrire par mois ?",
+      "row": "Pack de {credits} crédits : {perCredit} par prospect, environ {monthly} par mois",
+      "lasts": "il vous dure environ {months} mois",
+      "lastsUnderMonth": "il ne couvre pas un mois",
+      "note": "Plus la mise en place de 50 € une seule fois et, à partir de la deuxième année, 20 € par an pour le domaine. Prix hors taxes. C'est un calcul approximatif : vous achetez des packs entiers et les crédits n'expirent pas.",
+      "elsewhereHeading": "Avec un outil à crédits ou à abonnement, vous paieriez en plus :",
+      "elsewhere": [
+        "L'abonnement mensuel",
+        "Les crédits de données pour trouver chaque e-mail",
+        "Les boîtes d'envoi et le domaine d'envoi",
+        "Le temps passé à rédiger chaque message"
+      ]
+    },
+    "comparison": {
+      "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
+      "subtitle": "Données, vérification, rédaction, votre domaine, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
+      "colUs": "RevCognition",
+      "colOthers": "Outils à crédits ou à abonnement (habituel)",
+      "rows": [
+        {
+          "label": "Ce que vous payez",
+          "us": "1 crédit = 1 prospect contacté avec 4 e-mails",
+          "others": "Abonnement mensuel + crédits de données"
+        },
+        {
+          "label": "Données et vérification",
+          "us": "Incluses",
+          "others": "Crédits par e-mail trouvé"
+        },
+        {
+          "label": "Qui rédige",
+          "us": "L'IA, et vous validez",
+          "others": "Vous, ou une offre supérieure"
+        },
+        {
+          "label": "Votre domaine et 6 boîtes d'envoi",
+          "us": "Inclus (mise en place 50 €)",
+          "others": "En plus, ou depuis les domaines du fournisseur"
+        },
+        {
+          "label": "Relances",
+          "us": "Incluses, sans crédit en plus",
+          "others": "Selon l'offre"
+        },
+        {
+          "label": "Engagement",
+          "us": "Aucun ; les crédits n'expirent pas",
+          "others": "Mensuel, trimestriel ou annuel"
+        }
+      ],
+      "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger."
+    },
+    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
   }
 }

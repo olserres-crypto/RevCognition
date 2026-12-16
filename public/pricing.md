@@ -1,7 +1,7 @@
 # RevCognition : tarifs
 
 Prix hors taxes, en euros. La TVA applicable est ajoutée sur la facture selon le pays de votre entreprise.
-Source : https://revcognition.com/fr#precios
+Source : https://revcognition.com/fr/tarifs (aussi https://revcognition.com/precios et https://revcognition.com/en/pricing)
 
 ## Essai gratuit
 

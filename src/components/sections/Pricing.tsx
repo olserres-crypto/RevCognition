@@ -3,6 +3,8 @@
 import { useTranslations, useLocale } from "next-intl";
 import { Button } from "@/components/ui/Button";
 import { appUrl } from "@/lib/app-url";
+import { Link } from "@/i18n/navigation";
+import { PACKS } from "@/lib/packs";
 
 const CAL_15MIN_URL = "https://cal.com/olivier-serres-js5hdw/15min";
 
@@ -12,37 +14,10 @@ const BCP47_BY_LOCALE: Record<string, string> = {
   fr: "fr-FR",
 };
 
-const packs = [
-  {
-    prospects: 100,
-    price: 100,
-    priceDecimals: 0,
-    perUnit: 1,
-    perUnitDecimals: 2,
-    discountPercent: null,
-    plan: "pack_100",
-  },
-  {
-    prospects: 600,
-    price: 500,
-    priceDecimals: 0,
-    perUnit: 0.83,
-    perUnitDecimals: 2,
-    discountPercent: 17,
-    plan: "pack_600",
-  },
-  {
-    prospects: 1300,
-    price: 1000,
-    priceDecimals: 0,
-    perUnit: 0.77,
-    perUnitDecimals: 2,
-    discountPercent: 23,
-    plan: "pack_1300",
-  },
-];
 
-export function Pricing() {
+// `detailed` (B-2969): en la pagina de precios anade la duracion del pack de 1.300 (1428A)
+// y quita el enlace a esa misma pagina.
+export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
   const t = useTranslations("pricing");
   const locale = useLocale();
   const bcp47 = BCP47_BY_LOCALE[locale] ?? "es-ES";
@@ -88,7 +63,7 @@ export function Pricing() {
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          {packs.map((pack, i) => {
+          {PACKS.map((pack, i) => {
             const plan = plans[i];
             return (
               <div
@@ -98,7 +73,7 @@ export function Pricing() {
                 <div>
                   <div className="flex items-baseline gap-2">
                     <p className="text-4xl font-semibold text-[var(--color-ink)] tabular-nums">
-                      {formatCurrency(pack.price, pack.priceDecimals)}
+                      {formatCurrency(pack.price, 0)}
                     </p>
                     <span className="text-sm text-[var(--color-slate)]">
                       {t("noVat")}
@@ -111,7 +86,7 @@ export function Pricing() {
                   </p>
                   <div className="flex items-center gap-2 mt-2">
                     <span className="text-xs text-[var(--color-slate)] tabular-nums">
-                      {t("perSend", { value: formatCurrency(pack.perUnit, pack.perUnitDecimals) })}
+                      {t("perSend", { value: formatCurrency(pack.perUnit, 2) })}
                     </span>
                     {pack.discountPercent !== null && plan.discount && (
                       <span className="text-xs font-semibold text-[var(--color-warm)] bg-[var(--color-warm)]/10 rounded px-1.5 py-0.5">
@@ -125,6 +100,7 @@ export function Pricing() {
                 </p>
                 <p className="text-[var(--color-slate)] text-sm leading-relaxed flex-1">
                   {plan.tagline}
+                  {detailed && pack.prospects === 1300 && <> {t("packDuration")}</>}
                 </p>
                 <div className="flex flex-col gap-2 pt-2">
                   <Button
@@ -178,6 +154,14 @@ export function Pricing() {
         <p className="mt-3 text-sm text-[var(--color-slate)] max-w-2xl">
           {t("betaNote")}
         </p>
+
+        {!detailed && (
+          <p className="mt-6 text-sm">
+            <Link href="/precios" className="font-semibold text-[var(--color-warm-hover)] underline underline-offset-4 hover:text-[var(--color-ink)]">
+              {t("seeAll")}
+            </Link>
+          </p>
+        )}
       </div>
     </section>
   );

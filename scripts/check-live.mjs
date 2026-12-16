@@ -21,6 +21,7 @@ const RUTAS = [
   ["/fr", canonical("/fr")],
   ["/producto", canonical("/producto")],
   ["/pricing.md", "# RevCognition"],
+  ["/fr/tarifs", canonical("/fr/tarifs")], // B-2969
   ["/legal", canonical("/legal")],
   ["/llms.txt", "# RevCognition"],
 ];

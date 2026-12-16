@@ -23,7 +23,8 @@
     "copyright": "© 2026",
     "updatedOn": "Updated on {date}",
     "legal": "Legal notice",
-    "cookies": "Cookies"
+    "cookies": "Cookies",
+    "pricing": "Pricing"
   },
   "hero": {
     "line1": "Your clients come",
@@ -269,7 +270,9 @@
     },
     "fiscalNote": "Prices exclude tax: VAT or other applicable taxes are added to the invoice based on your company's country.",
     "ownList": "Already have your own prospect list? You can use it directly. The system enriches it and writes the messages on top of it.",
-    "betaNote": "One trial per company, with your company email. We open 20 trials a month; if they fill up, you join the waiting list and we email you."
+    "betaNote": "One trial per company, with your company email. We open 20 trials a month; if they fill up, you join the waiting list and we email you.",
+    "packDuration": "At 50 new people a day, it lasts a little over a month.",
+    "seeAll": "See the full pricing page →"
   },
   "founder": {
     "eyebrow": "Why this exists",
@@ -901,5 +904,68 @@
     "unavailable": "The form is not available right now. Write to us at privacy@revcognition.com.",
     "otherRequests": "For any other privacy request, write to us at <email>privacy@revcognition.com</email>.",
     "privacyNote": "We use this data only to handle your request, and the form is protected by Cloudflare Turnstile. More in our <privacyLink>privacy policy</privacyLink>."
+  },
+  "tarifas": {
+    "metaTitle": "Pricing: one price per person contacted, no subscription",
+    "metaDescription": "Packs of 100, 600 and 1,300 credits, from €1 to €0.77 per person contacted. €50 setup, free 20-message trial and no commitment.",
+    "ogAlt": "RevCognition — Pricing",
+    "h1": "RevCognition pricing",
+    "intro": "You pay per person contacted, not per seat or by subscription. This page brings together what it costs, what is included and how the free trial works.",
+    "trialHeading": "The free trial, explained",
+    "calc": {
+      "heading": "Work out your price per person contacted",
+      "label": "How many new people do you want to write to each month?",
+      "row": "{credits}-credit pack: {perCredit} per person, about {monthly} a month",
+      "lasts": "it lasts you about {months} months",
+      "lastsUnderMonth": "it doesn't cover a month",
+      "note": "Plus the one-off €50 setup and, from the second year, €20 a year for the domain. Prices exclude VAT. This is a rough estimate: you buy whole packs and credits don't expire.",
+      "elsewhereHeading": "With a credit- or subscription-based tool you would also pay for:",
+      "elsewhere": [
+        "The monthly plan",
+        "Data credits to find each email address",
+        "The mailboxes and the sending domain",
+        "The hours spent writing each message"
+      ]
+    },
+    "comparison": {
+      "heading": "One price per person contacted. Everything else is included.",
+      "subtitle": "Data, verification, writing, your domain, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
+      "colUs": "RevCognition",
+      "colOthers": "Credit- or subscription-based tools (typical)",
+      "rows": [
+        {
+          "label": "What you pay for",
+          "us": "1 credit = 1 person contacted with 4 emails",
+          "others": "Monthly plan + data credits"
+        },
+        {
+          "label": "Data and verification",
+          "us": "Included",
+          "others": "Credits per email found"
+        },
+        {
+          "label": "Who writes",
+          "us": "The AI, and you approve",
+          "others": "You, or a higher plan"
+        },
+        {
+          "label": "Your domain and 6 mailboxes",
+          "us": "Included (€50 setup)",
+          "others": "Extra, or from the provider's domains"
+        },
+        {
+          "label": "Follow-ups",
+          "us": "Included, no extra credit",
+          "others": "Depends on the plan"
+        },
+        {
+          "label": "Commitment",
+          "us": "None; credits don't expire",
+          "others": "Monthly, quarterly or yearly"
+        }
+      ],
+      "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing."
+    },
+    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
   }
 }

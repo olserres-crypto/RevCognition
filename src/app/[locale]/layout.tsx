@@ -2,12 +2,28 @@ import type {Metadata} from "next";
 import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
-import {setRequestLocale, getTranslations} from "next-intl/server";
+import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
+import {TABLA_COMPARATIVA} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
 import {SiteJsonLd} from "@/components/JsonLd";
 import "../globals.css";
+
+// B-2969 (1449A): sin el «si» de LEGAL, los textos comparativos no viajan al navegador. El
+// proveedor del cliente lleva TODOS los mensajes en el HTML (carga de RSC): sin este filtro,
+// la tabla apagada seguiria legible para buscadores e IA dentro del propio HTML.
+async function clientMessages() {
+  const messages = await getMessages();
+  if (TABLA_COMPARATIVA) return messages;
+  const tarifas = {...(messages.tarifas as Record<string, unknown>)};
+  delete tarifas.comparison;
+  const calc = {...(tarifas.calc as Record<string, unknown>)};
+  delete calc.elsewhere;
+  delete calc.elsewhereHeading;
+  tarifas.calc = calc;
+  return {...messages, tarifas};
+}
 
 const instrumentSans = Instrument_Sans({
   weight: ["400", "500", "600"],
@@ -96,7 +112,7 @@ export default async function LocaleLayout({
           {t("skipToContent")}
         </a>
         <SiteJsonLd locale={locale} />
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={await clientMessages()}>
           <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
         {cfAnalyticsToken ? (

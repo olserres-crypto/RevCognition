@@ -9,6 +9,7 @@ RevCognition is cold-email prospecting for small service firms that live on refe
 ## Produit
 - [Accueil (français)](https://revcognition.com/fr): ce que fait RevCognition, comment ça marche, tarifs.
 - [Produit en détail et questions fréquentes](https://revcognition.com/fr/producto): mise en route, quotidien, délivrabilité, questions fréquentes.
+- [Tarifs](https://revcognition.com/fr/tarifs): packs, mise en place, calculateur par prospect contacté et essai gratuit expliqué. Aussi en [español](https://revcognition.com/precios) et en [English](https://revcognition.com/en/pricing).
 - [Tarifs en Markdown](https://revcognition.com/pricing.md): prix et conditions.
 
 ## Tarifs (hors taxes)

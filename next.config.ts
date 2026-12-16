@@ -24,6 +24,10 @@ const nextConfig: NextConfig = {
       {source: "/soluciones/servicios-b2b", destination: "/", statusCode: 301},
       {source: "/es/soluciones/servicios-b2b", destination: "/", statusCode: 301},
       {source: "/:locale(en|fr)/soluciones/servicios-b2b", destination: "/:locale", statusCode: 301},
+      // B-2969: la pagina de precios tiene nombre por idioma (/precios, /en/pricing, /fr/tarifs).
+      // Quien teclea /pricing o /tarifs sin idioma llega a la suya y no a un 404.
+      {source: "/pricing", destination: "/en/pricing", statusCode: 301},
+      {source: "/tarifs", destination: "/fr/tarifs", statusCode: 301},
       // Las condiciones de uso viven en la app (/terms, sin prefijo de idioma); la pagina de la web se borro
       // el 2026-10-03 y Search Console la tiene indexada. 301 directo a la app, tambien desde /es/terms.
       {source: "/terms", destination: `${APP_URL}/terms`, statusCode: 301},

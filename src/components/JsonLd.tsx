@@ -1,5 +1,7 @@
 import {getTranslations} from "next-intl/server";
 import {routing} from "@/i18n/routing";
+import {PACKS} from "@/lib/packs";
+import {buildAlternates} from "@/i18n/metadata";
 
 // Datos estructurados (schema.org). Solo campos que constan en la web: razón social,
 // NIF y domicilio salen de /legal; precios, de la sección de precios. Sin valoraciones,
@@ -7,12 +9,6 @@ import {routing} from "@/i18n/routing";
 const BASE = "https://revcognition.com";
 const ORG_ID = `${BASE}/#organization`;
 
-// Mismas cifras que Pricing.tsx (packs): si cambian allí, cambian aquí.
-const PACKS = [
-  {credits: 100, price: "100"},
-  {credits: 600, price: "500"},
-  {credits: 1300, price: "1000"},
-];
 
 const PACK_NAME: Record<string, (n: string) => string> = {
   es: (n) => `Pack de ${n} créditos`,
@@ -75,15 +71,16 @@ export async function SiteJsonLd({locale}: {locale: string}) {
             operatingSystem: "Web",
             url: localeUrl(locale),
             publisher: {"@id": ORG_ID},
-            offers: PACKS.map(({credits, price}) => ({
+            offers: PACKS.map(({prospects: credits, price: amount}) => ({
               "@type": "Offer",
               name: packName(nf.format(credits)),
-              price,
+              price: String(amount),
               priceCurrency: "EUR",
-              url: `${localeUrl(locale, locale === routing.defaultLocale ? "/" : "")}#precios`,
+              // B-2969: cada oferta apunta a la pagina de precios de su idioma.
+              url: buildAlternates(locale, "/precios").canonical,
               priceSpecification: {
                 "@type": "PriceSpecification",
-                price,
+                price: String(amount),
                 priceCurrency: "EUR",
                 valueAddedTaxIncluded: false,
               },
