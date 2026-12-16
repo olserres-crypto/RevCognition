@@ -229,8 +229,8 @@
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
-    "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to up to 50 new people a day at most; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like. Your mailboxes keep warming up in the meantime; after a pause of 7 days or more, new sends resume gradually, starting with a few a day.",
-    "startPrice": "Trying it is free. To send: €100 (VAT excl.), paid once: the sending domain (€20) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency bills you every month: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
+    "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like. Your mailboxes keep warming up in the meantime; after a pause of 7 days or more, new sends resume gradually, starting with a few a day.",
+    "startPrice": "Trying it is free. To send: €100 (VAT excl.), paid once: the sending domain (€20) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
     "perSend": "{value} / credit",
@@ -454,7 +454,7 @@
       "depth": [
         {
           "title": "Real warm-up, not a switch",
-          "body": "The domain starts with a few emails a day and ramps up the volume gradually — from a range of 4 to 16 a day in the first week to a full volume of 50 by the fourth. The dashboard always shows the warm-up day and the current volume."
+          "body": "The domain starts with a few emails a day and ramps up the volume gradually — from a range of 4 to 12 a day in the first week to a full volume of 50 over about 5 weeks of sending. The dashboard always shows the warm-up day and the current volume."
         },
         {
           "title": "Every reply, read and classified",
@@ -478,7 +478,7 @@
       "items": [
         {
           "q": "Will I end up in spam?",
-          "a": "It's the first thing we take care of. You send from a domain dedicated to your company — not a shared one — and its reputation warms up gradually over the first four weeks, until it reaches full sending volume. On top of that, every email address is verified before writing, so bounces stay low and your messages land in the inbox."
+          "a": "It's the first thing we take care of. You send from a domain dedicated to your company — not a shared one — and its reputation warms up gradually, over about 5 weeks of sending, until it reaches full sending volume. On top of that, every email address is verified before writing, so bounces stay low and your messages land in the inbox."
         },
         {
           "q": "How much control do I have?",
@@ -522,7 +522,7 @@
         },
         {
           "q": "When do my first emails go out?",
-          "a": "When you buy, not before. You can do that at any time, without finishing the batches. The system is ready to start, but a new domain warms up gradually: from a range of 4 to 16 emails a day in the first week up to 50 in the fourth. What you approved stays queued and goes out at that pace."
+          "a": "When you buy, not before. You can do that at any time, without finishing the batches. The system is ready to start, but a new domain warms up gradually: from a range of 4 to 12 emails a day in the first week up to 50 over about 5 weeks of sending. What you approved stays queued and goes out at that pace."
         },
         {
           "q": "What if it doesn't work for me?",
@@ -599,19 +599,23 @@
         "weeks": [
           {
             "label": "Week 1",
-            "value": "4 – 16 / day"
+            "value": "4 – 12 / day"
           },
           {
             "label": "Week 2",
-            "value": "18 – 30 / day"
+            "value": "14 – 22 / day"
           },
           {
             "label": "Week 3",
-            "value": "32 – 44 / day"
+            "value": "24 – 32 / day"
           },
           {
             "label": "Week 4",
-            "value": "50 / day · full"
+            "value": "34 – 42 / day"
+          },
+          {
+            "label": "Week 5",
+            "value": "44 – 50 / day · full"
           }
         ],
         "statusLabel": "Reply classified · Interested"
@@ -910,7 +914,7 @@
     "metaTitle": "Pricing: one price per person contacted, no subscription",
     "metaDescription": "Packs of 100, 600 and 1,300 credits, from €0.80 to €0.62 per person contacted. €20 sending domain, free 20-message trial and no commitment.",
     "ogAlt": "RevCognition — Pricing",
-    "h1": "RevCognition pricing",
+    "h1": "From €100 to start sending. Trying it is free.",
     "intro": "You pay per person contacted, not per seat or by subscription. This page brings together what it costs, what is included and how the free trial works.",
     "trialHeading": "The free trial, explained",
     "calc": {
@@ -935,7 +939,7 @@
       "colOthers": "Other email prospecting tools (most common)",
       "rows": [
         {
-          "label": "What you pay for",
+          "label": "What you pay",
           "us": "1 credit = 1 person contacted, with up to 4 emails",
           "others": "A monthly fee and, often, separate data credits"
         },
@@ -951,18 +955,18 @@
         },
         {
           "label": "Sending domain and 6 mailboxes",
-          "us": "Included: a domain dedicated to your company (€20, one-time)",
+          "us": "A domain dedicated to your company (€20 per year) and 6 mailboxes included",
           "others": "Bought separately, or sent from the provider's domains"
         },
         {
           "label": "Follow-ups",
-          "us": "Included, no extra credit",
+          "us": "Included, they use no credit",
           "others": "Depends on the plan"
         },
         {
           "label": "Commitment",
-          "us": "None. Credits don't expire while the account is active",
-          "others": "Usually monthly, quarterly or yearly"
+          "us": "None. Credits do not expire while your account is active",
+          "others": "Usually monthly, quarterly or annual"
         }
       ],
       "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing.",

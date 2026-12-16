@@ -229,8 +229,8 @@
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre).",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20€ al año a partir del segundo. Si lo dejas, caduca y no se cobra nada más.",
-    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes a hasta 50 personas nuevas al día como máximo; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras. Mientras tanto tus buzones siguen calentándose; tras una pausa de 7 días o más, los envíos nuevos se reanudan poco a poco, empezando por unos pocos al día.",
-    "startPrice": "Probar es gratis. Para enviar: 100€ (sin IVA) en pago único, el dominio de envío (20€) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección cobra cada mes: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
+    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras. Mientras tanto tus buzones siguen calentándose; tras una pausa de 7 días o más, los envíos nuevos se reanudan poco a poco, empezando por unos pocos al día.",
+    "startPrice": "Probar es gratis. Para enviar: 100€ (sin IVA) en pago único, el dominio de envío (20€) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
@@ -454,7 +454,7 @@
       "depth": [
         {
           "title": "Calentamiento real, no un interruptor",
-          "body": "El dominio empieza con pocos correos al día y sube el volumen poco a poco —de una franja de 4 a 16 diarios en la primera semana hasta el volumen pleno de 50 en la cuarta—. En el panel ves el día de calentamiento y el volumen actual en todo momento."
+          "body": "El dominio empieza con pocos correos al día y sube el volumen poco a poco —de una franja de 4 a 12 diarios en la primera semana hasta el volumen pleno de 50 en unas 5 semanas de envío—. En el panel ves el día de calentamiento y el volumen actual en todo momento."
         },
         {
           "title": "Cada respuesta, leída y clasificada",
@@ -478,7 +478,7 @@
       "items": [
         {
           "q": "¿Acabaré en spam?",
-          "a": "Es lo primero que cuidamos. Envías desde un dominio dedicado a tu empresa, no compartido, y su reputación se calienta poco a poco a lo largo de las primeras cuatro semanas, hasta alcanzar el volumen de envío pleno. Además, cada dirección de correo se verifica antes de escribir, para que el rebote se mantenga bajo y tus mensajes lleguen a la bandeja de entrada."
+          "a": "Es lo primero que cuidamos. Envías desde un dominio dedicado a tu empresa, no compartido, y su reputación se calienta poco a poco, en unas 5 semanas de envío, hasta alcanzar el volumen de envío pleno. Además, cada dirección de correo se verifica antes de escribir, para que el rebote se mantenga bajo y tus mensajes lleguen a la bandeja de entrada."
         },
         {
           "q": "¿Cuánto control tengo?",
@@ -522,7 +522,7 @@
         },
         {
           "q": "¿Cuándo salen mis primeros correos?",
-          "a": "Cuando compres, no antes. Puedes hacerlo en cualquier momento, sin terminar las tandas. El sistema queda listo para empezar, pero un dominio nuevo se calienta poco a poco: de una franja de 4 a 16 correos al día en la primera semana hasta 50 en la cuarta. Lo que aprobaste queda en cola y sale a ese ritmo."
+          "a": "Cuando compres, no antes. Puedes hacerlo en cualquier momento, sin terminar las tandas. El sistema queda listo para empezar, pero un dominio nuevo se calienta poco a poco: de una franja de 4 a 12 correos al día en la primera semana hasta 50 en unas 5 semanas de envío. Lo que aprobaste queda en cola y sale a ese ritmo."
         },
         {
           "q": "¿Y si no me funciona?",
@@ -599,19 +599,23 @@
         "weeks": [
           {
             "label": "Semana 1",
-            "value": "4 – 16 / día"
+            "value": "4 – 12 / día"
           },
           {
             "label": "Semana 2",
-            "value": "18 – 30 / día"
+            "value": "14 – 22 / día"
           },
           {
             "label": "Semana 3",
-            "value": "32 – 44 / día"
+            "value": "24 – 32 / día"
           },
           {
             "label": "Semana 4",
-            "value": "50 / día · pleno"
+            "value": "34 – 42 / día"
+          },
+          {
+            "label": "Semana 5",
+            "value": "44 – 50 / día · pleno"
           }
         ],
         "statusLabel": "Respuesta clasificada · Interesado"
@@ -910,7 +914,7 @@
     "metaTitle": "Precios: un pago por persona contactada, sin suscripción",
     "metaDescription": "Packs de 100, 600 y 1.300 créditos, de 0,80 € a 0,62 € por persona contactada. Dominio de envío de 20 €, prueba gratis de 20 mensajes y sin permanencia.",
     "ogAlt": "RevCognition — Precios",
-    "h1": "Precios de RevCognition",
+    "h1": "Desde 100 € para empezar a enviar. Probar es gratis.",
     "intro": "Pagas por persona contactada, no por asientos ni por suscripción. Esta página reúne lo que cuesta, lo que incluye y cómo funciona la prueba gratis.",
     "trialHeading": "La prueba gratis, explicada",
     "calc": {
@@ -951,7 +955,7 @@
         },
         {
           "label": "Dominio de envío y 6 buzones",
-          "us": "Incluidos: un dominio dedicado a tu empresa (20 €, pago único)",
+          "us": "Un dominio dedicado a tu empresa (20 € al año) y 6 buzones incluidos",
           "others": "Se contratan aparte, o se envía desde dominios del proveedor"
         },
         {

@@ -22,7 +22,7 @@ Source : https://revcognition.com/fr/tarifs (aussi https://revcognition.com/prec
 
 Pour commencer à envoyer : 100 € (domaine d'envoi + pack de 100 crédits).
 
-Le prix dépend du rythme de prospection : en vitesse de croisière, jusqu'à 50 nouvelles personnes par jour au maximum, atteint progressivement en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.
+Le prix dépend du rythme de prospection : en vitesse de croisière, au maximum 50 nouvelles personnes par jour, atteint progressivement en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.
 
 ## Comment se consomment les crédits
 
@@ -35,4 +35,4 @@ Le prix dépend du rythme de prospection : en vitesse de croisière, jusqu'à 50
 
 ## In English
 
-Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: €20 one-off sending domain + credit packs (100 credits €80, 600 credits €400, 1,300 credits €800), so €100 to start. Up to 50 new people a day at cruising speed, reached gradually over about 5 weeks of sending; you can slow down or pause whenever you like. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits don't expire while you use the account. Sending domain renewal €20/year from year two. Prices exclude VAT.
+Free trial: 20 messages in 4 batches of 5, no card, nothing sent. To send: €20 one-off sending domain + credit packs (100 credits €80, 600 credits €400, 1,300 credits €800), so €100 to start. At most 50 new people a day at cruising speed, reached gradually over about 5 weeks of sending; you can slow down or pause whenever you like. 1 credit = 1 new person who receives your first email; follow-ups are free and bounces refund the credit; credits don't expire while you use the account. Sending domain renewal €20/year from year two. Prices exclude VAT.

@@ -3,8 +3,8 @@
 // fuente para que no digan cosas distintas. Al cambiar el texto de una pagina, cambia
 // aqui su fecha. Legales: la fecha de su linea «Ultima actualizacion» (messages `version`).
 export const PAGE_DATES: Record<string, string> = {
-  "": "2026-12-14",
-  "/producto": "2026-12-14",
+  "": "2026-12-16",
+  "/producto": "2026-12-16",
   "/precios": "2026-12-16",
   "/privacy": "2026-12-04",
   "/legal": "2026-12-11",

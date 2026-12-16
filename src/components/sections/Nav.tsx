@@ -14,7 +14,8 @@ const APP_URL = appUrl("/", "nav");
 const navLinks = [
   { href: {pathname: "/", hash: "como-funciona"}, key: "comoFunciona" },
   { href: "/producto", key: "producto" },
-  { href: {pathname: "/", hash: "precios"}, key: "precios" },
+  // 1480A (B1): «Precios» lleva a la pagina de precios, no a la seccion de la portada.
+  { href: "/precios", key: "precios" },
 ] as const;
 
 export function Nav() {

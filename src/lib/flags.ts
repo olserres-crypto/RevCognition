@@ -9,15 +9,15 @@ export const TABLA_COMPARATIVA = process.env.NEXT_PUBLIC_TABLA_COMPARATIVA !== "
 // enciende solo con la tabla. Si no se aprueba: `false` aqui, o NEXT_PUBLIC_LISTA_APARTE=0.
 export const LISTA_APARTE = TABLA_COMPARATIVA && process.env.NEXT_PUBLIC_LISTA_APARTE !== "0";
 
-// LEGAL aprobo el texto en espanol y dijo que prepara el frances y el ingles cuando Olivier de
-// por bueno el espanol (BZ-088 §3). Hasta entonces, tabla y lista solo en es; fr y en salen sin
-// ellas. Cuando LEGAL de sus versiones: anadir "fr" y "en" aqui (un commit, una linea).
-export const TABLA_LOCALES: readonly string[] = ["es"];
+// Tabla: LEGAL dio el frances y el ingles (BZ-092 §2, aprobados en BZ-093): ENCENDIDA en los tres.
+export const TABLA_LOCALES: readonly string[] = ["es", "fr", "en"];
+// Lista «se paga por separado»: no es texto de LEGAL y no tiene «si» en fr/en; sigue solo en es.
+export const LISTA_LOCALES: readonly string[] = ["es"];
 
 // Una sola condicion para el layout (que borra los mensajes del cliente), la pagina y la
 // calculadora: si divergen, el componente pediria mensajes ya borrados.
 export const tablaVisible = (locale: string) => TABLA_COMPARATIVA && TABLA_LOCALES.includes(locale);
-export const listaVisible = (locale: string) => LISTA_APARTE && TABLA_LOCALES.includes(locale);
+export const listaVisible = (locale: string) => tablaVisible(locale) && LISTA_APARTE && LISTA_LOCALES.includes(locale);
 
 // Calculadora (1427A) y frase del pack de 1.300 (1428A), P1352: presentacion, sin cambiar
 // ninguna cifra. ENCENDIDAS por defecto y separables: si el arquitecto no las aprueba al dar

@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/ui/Reveal";
 import { MockupShell, MockupRow } from "@/components/ui/MockupShell";
 
@@ -256,6 +257,7 @@ function ThemeBlock({
 
 function Faq() {
   const t = useTranslations("producto.faq");
+  const tp = useTranslations("pricing");
   const faqs = t.raw("items") as { q: string; a: string }[];
   return (
     <section id="faq" className="scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 bg-[var(--color-surface)] border-t border-[var(--color-border)]">
@@ -279,6 +281,12 @@ function Faq() {
             </Reveal>
           ))}
         </div>
+        {/* 1480A (B4): enlace a la pagina de precios, con el texto que ya existe. */}
+        <p className="mt-10 text-sm">
+          <Link href="/precios" className="font-semibold text-[var(--color-warm-hover)] underline underline-offset-4 hover:text-[var(--color-ink)]">
+            {tp("seeAll")}
+          </Link>
+        </p>
       </div>
     </section>
   );

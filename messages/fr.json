@@ -229,8 +229,8 @@
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an à partir de la deuxième année. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
-    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez à jusqu'à 50 nouvelles personnes par jour au maximum ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez. Pendant ce temps, vos boîtes d'envoi continuent de chauffer ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.",
-    "startPrice": "L'essai est gratuit. Pour envoyer : 100 € (HT) en paiement unique, le domaine d'envoi (20 €) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture chaque mois : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
+    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez. Pendant ce temps, vos boîtes d'envoi continuent de chauffer ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.",
+    "startPrice": "L'essai est gratuit. Pour envoyer : 100 € (HT) en paiement unique, le domaine d'envoi (20 €) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",
@@ -454,7 +454,7 @@
       "depth": [
         {
           "title": "Une vraie chauffe, pas un interrupteur",
-          "body": "Le domaine démarre avec peu d'emails par jour et augmente le volume progressivement — d'une fourchette de 4 à 16 par jour la première semaine jusqu'au volume plein de 50 la quatrième. Le tableau de bord affiche à tout moment le jour de chauffe et le volume en cours."
+          "body": "Le domaine démarre avec peu d'emails par jour et augmente le volume progressivement — d'une fourchette de 4 à 12 par jour la première semaine jusqu'au volume plein de 50 en environ 5 semaines d'envoi. Le tableau de bord affiche à tout moment le jour de chauffe et le volume en cours."
         },
         {
           "title": "Chaque réponse, lue et classée",
@@ -478,7 +478,7 @@
       "items": [
         {
           "q": "Vais-je finir dans les spams ?",
-          "a": "C'est la première chose dont nous nous occupons. Vous envoyez depuis un domaine dédié à votre entreprise, non partagé, et sa réputation chauffe progressivement au cours des quatre premières semaines, jusqu'à atteindre le volume d'envoi plein. De plus, chaque adresse email est vérifiée avant la rédaction, pour que le taux de rebond reste bas et que vos messages arrivent dans la boîte de réception."
+          "a": "C'est la première chose dont nous nous occupons. Vous envoyez depuis un domaine dédié à votre entreprise, non partagé, et sa réputation chauffe progressivement, en environ 5 semaines d'envoi, jusqu'à atteindre le volume d'envoi plein. De plus, chaque adresse email est vérifiée avant la rédaction, pour que le taux de rebond reste bas et que vos messages arrivent dans la boîte de réception."
         },
         {
           "q": "Quel contrôle ai-je ?",
@@ -522,7 +522,7 @@
         },
         {
           "q": "Quand partent mes premiers emails ?",
-          "a": "Quand vous achetez, pas avant. Vous pouvez le faire à tout moment, sans terminer les lots. Le système est prêt à démarrer, mais un domaine neuf chauffe progressivement : de 4 à 16 emails par jour la première semaine jusqu'à 50 la quatrième. Ce que vous avez validé reste en file d'attente et part à ce rythme."
+          "a": "Quand vous achetez, pas avant. Vous pouvez le faire à tout moment, sans terminer les lots. Le système est prêt à démarrer, mais un domaine neuf chauffe progressivement : de 4 à 12 emails par jour la première semaine jusqu'à 50 en environ 5 semaines d'envoi. Ce que vous avez validé reste en file d'attente et part à ce rythme."
         },
         {
           "q": "Et si ça ne marche pas pour moi ?",
@@ -599,19 +599,23 @@
         "weeks": [
           {
             "label": "Semaine 1",
-            "value": "4 – 16 / jour"
+            "value": "4 – 12 / jour"
           },
           {
             "label": "Semaine 2",
-            "value": "18 – 30 / jour"
+            "value": "14 – 22 / jour"
           },
           {
             "label": "Semaine 3",
-            "value": "32 – 44 / jour"
+            "value": "24 – 32 / jour"
           },
           {
             "label": "Semaine 4",
-            "value": "50 / jour · plein régime"
+            "value": "34 – 42 / jour"
+          },
+          {
+            "label": "Semaine 5",
+            "value": "44 – 50 / jour · plein régime"
           }
         ],
         "statusLabel": "Réponse classée · Intéressé"
@@ -910,7 +914,7 @@
     "metaTitle": "Tarifs : un prix par prospect contacté, sans abonnement",
     "metaDescription": "Packs de 100, 600 et 1 300 crédits, de 0,80 € à 0,62 € par prospect contacté. Domaine d'envoi 20 €, essai gratuit de 20 messages, sans engagement.",
     "ogAlt": "RevCognition — Tarifs",
-    "h1": "Tarifs de RevCognition",
+    "h1": "À partir de 100 € pour commencer à envoyer. L'essai est gratuit.",
     "intro": "Vous payez par prospect contacté, pas par utilisateur ni par abonnement. Cette page réunit ce que cela coûte, ce qui est inclus et le fonctionnement de l'essai gratuit.",
     "trialHeading": "L'essai gratuit, expliqué",
     "calc": {
@@ -936,7 +940,7 @@
       "rows": [
         {
           "label": "Ce que vous payez",
-          "us": "1 crédit = 1 prospect contacté, avec jusqu'à 4 e-mails",
+          "us": "1 crédit = 1 personne contactée, avec jusqu'à 4 e-mails",
           "others": "Un abonnement mensuel et, souvent, des crédits de données en plus"
         },
         {
@@ -945,28 +949,28 @@
           "others": "Souvent, des crédits pour chaque e-mail trouvé"
         },
         {
-          "label": "Qui rédige",
+          "label": "Qui écrit",
           "us": "L'IA, et vous validez",
-          "others": "Vous, ou l'IA dans certaines offres"
+          "others": "Vous, ou l'IA dans certaines formules"
         },
         {
-          "label": "Domaine d'envoi et 6 boîtes d'envoi",
-          "us": "Inclus : un domaine dédié à votre entreprise (20 €, paiement unique)",
-          "others": "Souscrits à part, ou envoi depuis les domaines du fournisseur"
+          "label": "Domaine d'envoi et 6 boîtes mail",
+          "us": "Un domaine dédié à votre entreprise (20 € HT par an) et 6 boîtes mail incluses",
+          "others": "À prendre séparément, ou envoi depuis les domaines du fournisseur"
         },
         {
           "label": "Relances",
-          "us": "Incluses, sans crédit en plus",
-          "others": "Selon l'offre"
+          "us": "Incluses, sans consommer de crédit",
+          "others": "Selon la formule"
         },
         {
           "label": "Engagement",
           "us": "Aucun. Les crédits n'expirent pas tant que le compte est actif",
-          "others": "En général mensuel, trimestriel ou annuel"
+          "others": "Le plus souvent mensuel, trimestriel ou annuel"
         }
       ],
       "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger.",
-      "source": "Comparaison indicative, établie à partir des prix publiés par cinq outils de prospection par e-mail, consultés le 16/12/2026. Chaque fournisseur a ses propres conditions."
+      "source": "Comparaison indicative, établie à partir des tarifs publiés par cinq outils de prospection par e-mail, consultés le 16/12/2026. Chaque fournisseur a ses propres conditions."
     },
     "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
