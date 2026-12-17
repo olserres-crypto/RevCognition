@@ -304,9 +304,9 @@
     "ogAlt": "RevCognition — the product in detail.",
     "hero": {
       "eyebrow": "Product",
-      "heading1": "Everything the system does,",
-      "heading2": "from your website to every reply.",
-      "subtitle": "RevCognition sets up your cold outreach end to end and keeps it running, day after day. Here's what happens under the hood, no jargon."
+      "heading1": "RevCognition prospects for you.",
+      "heading2": "You approve the messages and talk to the interested people.",
+      "subtitle": "It reads your website, finds the companies, verifies every contact, follows their news, writes the messages, sends them while making sure they land well, and sorts the replies. Here you see it stage by stage."
     },
     "nav": {
       "ariaLabel": "Page sections",
@@ -998,8 +998,7 @@
         "Enriching contacts with intent signals, which tells you which companies have the most reason to listen and helps write quality messages",
         "The mailboxes and the sending domain, or sending happens from the provider's domains",
         "The hours spent writing each message, if the plan doesn't include AI"
-      ],
-      "elsewhereSource": "Source for intent signals: lemlist sells them as an add-on on top of its plan (lemlist.com/pricing, checked on 17/12/2026)."
+      ]
     },
     "comparison": {
       "heading": "One price per person contacted. Everything else is included.",

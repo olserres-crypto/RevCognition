@@ -304,9 +304,9 @@
     "ogAlt": "RevCognition — le produit en détail.",
     "hero": {
       "eyebrow": "Produit",
-      "heading1": "Tout ce que fait le système,",
-      "heading2": "de votre site à chaque réponse.",
-      "subtitle": "RevCognition met en place votre prospection à froid de bout en bout et la fait vivre au quotidien. Voici ce qui se passe en coulisses, sans jargon."
+      "heading1": "RevCognition prospecte à votre place.",
+      "heading2": "Vous validez les messages et parlez aux intéressés.",
+      "subtitle": "Il lit votre site, trouve les entreprises, vérifie chaque contact, suit leur actualité, écrit les messages, les envoie en veillant à ce qu'ils arrivent bien et trie les réponses. Voici chaque étape."
     },
     "nav": {
       "ariaLabel": "Sections de la page",
@@ -998,8 +998,7 @@
         "L'enrichissement des contacts avec des signaux d'intention, qui sert à savoir quelles entreprises ont le plus de raisons de vous écouter et à écrire des messages de qualité",
         "Les boîtes et le domaine d'envoi, ou l'envoi se fait depuis les domaines du fournisseur",
         "Le temps passé à rédiger chaque message, si la formule n'inclut pas l'IA"
-      ],
-      "elsewhereSource": "Source pour les signaux d'intention : lemlist les vend en option, en plus de sa formule (lemlist.com/pricing, consulté le 17/12/2026)."
+      ]
     },
     "comparison": {
       "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
