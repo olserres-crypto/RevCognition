@@ -637,8 +637,8 @@
           }
         ],
         "signalLabel": "Signal détecté",
-        "signalValue": "Entreprise Exemple agrandit son équipe commerciale",
-        "body": "Bonjour Laura. J'ai vu qu'Entreprise Exemple agrandit son équipe commerciale — j'imagine que la prospection fait partie de cette expansion..."
+        "signalValue": "Entreprise Exemple ouvre un nouveau site à Lyon",
+        "body": "Bonjour Laura. J'ai vu qu'Entreprise Exemple ouvre un nouveau site à Lyon. Cherchez-vous des clients dans la région pour ce site ?..."
       },
       "ramp": {
         "title": "Chauffe",

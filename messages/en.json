@@ -637,8 +637,8 @@
           }
         ],
         "signalLabel": "Signal detected",
-        "signalValue": "Example Company is expanding its sales team",
-        "body": "Hi Laura. I saw that Example Company is expanding its sales team — I imagine prospecting is part of that growth..."
+        "signalValue": "Example Company is opening a new site in Lyon",
+        "body": "Hi Laura. I saw that Example Company is opening a new site in Lyon. Are you looking for clients in the area for it?..."
       },
       "ramp": {
         "title": "Warm-up",
