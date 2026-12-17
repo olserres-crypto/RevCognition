@@ -948,12 +948,12 @@
         {
           "label": "Enrichment and signals",
           "us": "Included: each contact, with signals (news, hiring...) that give the email its hook",
-          "others": "No verified data"
+          "others": "No verified information"
         },
         {
           "label": "Campaign page",
           "us": "Included: one per campaign, written from your website, in your colors, and you can edit it",
-          "others": "No verified data"
+          "others": "No verified information"
         },
         {
           "label": "Who writes",

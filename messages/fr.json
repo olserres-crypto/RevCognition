@@ -948,12 +948,12 @@
         {
           "label": "Enrichissement et signaux",
           "us": "Inclus : chaque contact, avec des signaux (actualités, recrutements...) qui donnent son accroche à l'e-mail",
-          "others": "Pas de donnée vérifiée"
+          "others": "Pas d'information vérifiée"
         },
         {
           "label": "Page de la campagne",
           "us": "Incluse : une par campagne, rédigée à partir de votre site, à vos couleurs, et vous pouvez la modifier",
-          "others": "Pas de donnée vérifiée"
+          "others": "Pas d'information vérifiée"
         },
         {
           "label": "Qui écrit",
