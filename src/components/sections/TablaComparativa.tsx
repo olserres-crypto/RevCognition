@@ -4,7 +4,9 @@ import {getTranslations} from "next-intl/server";
 // incluido frente a creditos», SIN nombrar marcas. Es
 // publicidad comparativa: solo se pinta con TABLA_COMPARATIVA (src/lib/flags.ts), encendida
 // con el «si» del arquitecto al texto de LEGAL (1462A). La pagina de precios no depende de ella.
-// Fila 3 (`rows.3.us`): dominio de envio de 20 € al año (P1378; 1492A).
+// Fila del dominio de envio: 20 € al año (P1378; 1492A). P1388: la fila «Datos y verificacion» se
+// separa en busqueda de contactos, enriquecimiento y senales, y pagina de la campana; la columna
+// de los demas solo lleva lo contrastado (BZ-088 §3), si no, «Sin dato contrastado».
 export async function TablaComparativa() {
   const t = await getTranslations("tarifas.comparison");
   const rows = t.raw("rows") as {label: string; us: string; others: string}[];

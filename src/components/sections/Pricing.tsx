@@ -4,7 +4,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { Button } from "@/components/ui/Button";
 import { appUrl } from "@/lib/app-url";
 import { Link } from "@/i18n/navigation";
-import { PACKS } from "@/lib/packs";
+import { PACKS, PACK_ALTO } from "@/lib/packs";
 import { PROPUESTA_PRECIOS } from "@/lib/flags";
 
 const CAL_15MIN_URL = "https://cal.com/olivier-serres-js5hdw/15min";
@@ -16,7 +16,7 @@ const BCP47_BY_LOCALE: Record<string, string> = {
 };
 
 
-// `detailed` (B-2969): en la pagina de precios anade la duracion del pack de 1.300 (1428A)
+// `detailed` (B-2969): en la pagina de precios anade la duracion del pack alto (1428A; 1.600 desde P1388)
 // y quita el enlace a esa misma pagina.
 export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
   const t = useTranslations("pricing");
@@ -98,7 +98,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
                     </span>
                     {pack.discountPercent !== null && plan.discount && (
                       <span className="text-xs font-semibold text-[var(--color-warm)] bg-[var(--color-warm)]/10 rounded px-1.5 py-0.5">
-                        {pack.discountPercent}% {plan.discount}
+                        {new Intl.NumberFormat(bcp47).format(pack.discountPercent)}% {plan.discount}
                       </span>
                     )}
                   </div>
@@ -108,7 +108,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
                 </p>
                 <p className="text-[var(--color-slate)] text-sm leading-relaxed flex-1">
                   {plan.tagline}
-                  {detailed && PROPUESTA_PRECIOS && pack.prospects === 1300 && <> {t("packDuration")}</>}
+                  {detailed && PROPUESTA_PRECIOS && pack.prospects === PACK_ALTO && <> {t("packDuration")}</>}
                 </p>
                 <div className="flex flex-col gap-2 pt-2">
                   <Button

@@ -21,7 +21,6 @@
     "privacy": "Politique de confidentialité",
     "unsubscribe": "Se désinscrire",
     "copyright": "© 2026",
-    "updatedOn": "Mis à jour le {date}",
     "legal": "Mentions légales",
     "cookies": "Cookies",
     "pricing": "Tarifs"
@@ -225,10 +224,10 @@
   },
   "pricing": {
     "eyebrow": "Tarifs",
-    "heading": "De 0,62 € à 0,80 € par crédit. Plus le pack est grand, moins chacun revient cher.",
+    "heading": "De 0,50 € à 0,80 € par crédit. Plus le pack est grand, moins chacun revient cher.",
     "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond, la séquence s'arrête. Sinon, elle se termine par un dernier e-mail de clôture.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
-    "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture).",
+    "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une page pour chaque campagne, rédigée à partir de votre site.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
     "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez. Pendant ce temps, vos boîtes d'envoi continuent de chauffer ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.",
     "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
@@ -270,7 +269,7 @@
     "fiscalNote": "Prix hors taxes : la TVA ou toute autre taxe applicable est ajoutée sur la facture selon le pays de votre entreprise.",
     "ownList": "Vous avez déjà votre propre base de prospects ? Vous pouvez l'utiliser directement. Le système l'enrichit et génère les messages à partir de celle-ci.",
     "betaNote": "Un essai par entreprise, avec votre e-mail professionnel. Nous ouvrons 20 essais par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
-    "packDuration": "À 50 nouveaux prospects par jour, il dure un peu plus d'un mois.",
+    "packDuration": "À 50 nouveaux prospects par jour, il dure environ un mois et demi ; avec un domaine neuf, qui monte en charge progressivement, environ deux mois.",
     "seeAll": "Voir la page des tarifs →"
   },
   "founder": {
@@ -492,7 +491,7 @@
         },
         {
           "q": "Combien ça coûte ?",
-          "a": "L'essai est gratuit. Pour envoyer, le domaine d'envoi, 20 € par an, que nous enregistrons et préparons pour votre entreprise, puis des packs de crédits à partir de 80 € (100 crédits), avec une remise sur volume : 600 crédits pour 400 € et 1 300 crédits pour 800 €. Prix hors taxes : la TVA applicable est ajoutée sur la facture selon le pays de votre entreprise. 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail, et un e-mail qui rebondit n'en consomme aucun ; les relances de cette même séquence ne consomment pas de crédit supplémentaire. Sans engagement, et les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an."
+          "a": "L'essai est gratuit. Pour envoyer, le domaine d'envoi, 20 € par an, que nous enregistrons et préparons pour votre entreprise, puis des packs de crédits à partir de 80 € (100 crédits), avec une remise sur volume : 600 crédits pour 400 € et 1 600 crédits pour 800 €. Prix hors taxes : la TVA applicable est ajoutée sur la facture selon le pays de votre entreprise. 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail, et un e-mail qui rebondit n'en consomme aucun ; les relances de cette même séquence ne consomment pas de crédit supplémentaire. Sans engagement, et les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an."
         },
         {
           "q": "Est-ce que ça marche dans mon secteur ou mon pays ?",
@@ -910,7 +909,7 @@
   },
   "tarifas": {
     "metaTitle": "Tarifs : un prix par prospect contacté, sans abonnement",
-    "metaDescription": "Packs de 100, 600 et 1 300 crédits, de 0,80 € à 0,62 € par prospect contacté. Domaine d'envoi 20 € par an, essai gratuit de 20 messages, sans engagement.",
+    "metaDescription": "Packs de 100, 600 et 1 600 crédits, de 0,80 € à 0,50 € par prospect contacté. Domaine d'envoi 20 € par an, essai gratuit de 20 messages, sans engagement.",
     "ogAlt": "RevCognition — Tarifs",
     "h1": "À partir de 100 € pour commencer à envoyer. L'essai est gratuit.",
     "intro": "Vous payez par prospect contacté, pas par utilisateur ni par abonnement. Cette page réunit ce que cela coûte, ce qui est inclus et le fonctionnement de l'essai gratuit.",
@@ -932,7 +931,7 @@
     },
     "comparison": {
       "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
-      "subtitle": "Données, vérification, rédaction, un domaine dédié à votre entreprise, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
+      "subtitle": "Des contacts avec e-mail vérifié, des signaux pour chacun, la rédaction, la page de votre campagne, un domaine dédié à votre entreprise, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
       "colUs": "RevCognition",
       "colOthers": "Autres outils de prospection par e-mail (le plus courant)",
       "rows": [
@@ -942,9 +941,19 @@
           "others": "Un abonnement mensuel et, souvent, des crédits de données en plus"
         },
         {
-          "label": "Données et vérification",
-          "us": "Incluses",
+          "label": "Recherche de contacts",
+          "us": "Incluse : les entreprises et les contacts qui correspondent à votre client idéal, avec e-mail vérifié",
           "others": "Souvent, des crédits pour chaque e-mail trouvé"
+        },
+        {
+          "label": "Enrichissement et signaux",
+          "us": "Inclus : chaque contact, avec des signaux (actualités, recrutements...) qui donnent son accroche à l'e-mail",
+          "others": "Pas de donnée vérifiée"
+        },
+        {
+          "label": "Page de la campagne",
+          "us": "Incluse : une par campagne, rédigée à partir de votre site, à vos couleurs, et vous pouvez la modifier",
+          "others": "Pas de donnée vérifiée"
         },
         {
           "label": "Qui écrit",

@@ -2,7 +2,7 @@ import { Nav } from "@/components/sections/Nav";
 import { Producto } from "@/components/sections/Producto";
 import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
-import {UpdatedOn} from "@/components/UpdatedOn";
+import {PageDateJsonLd} from "@/components/UpdatedOn";
 import {getTranslations, setRequestLocale} from "next-intl/server";
 import {buildAlternates, buildSocial} from "@/i18n/metadata";
 import {FaqJsonLd} from "@/components/JsonLd";
@@ -36,7 +36,8 @@ export default async function ProductoPage({params}: {params: Promise<{locale: s
         <Producto />
       </main>
       <CtaFinal />
-      <Footer updated={<UpdatedOn path="/producto" />} />
+      <Footer />
+      <PageDateJsonLd locale={locale} path="/producto" />
     </>
   );
 }

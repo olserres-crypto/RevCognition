@@ -21,7 +21,6 @@
     "privacy": "Privacy policy",
     "unsubscribe": "Opt out",
     "copyright": "© 2026",
-    "updatedOn": "Updated on {date}",
     "legal": "Legal notice",
     "cookies": "Cookies",
     "pricing": "Pricing"
@@ -225,10 +224,10 @@
   },
   "pricing": {
     "eyebrow": "Pricing",
-    "heading": "€0.62 to €0.80 per credit. The bigger the pack, the cheaper each one gets.",
+    "heading": "€0.50 to €0.80 per credit. The bigger the pack, the cheaper each one gets.",
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply, the sequence stops. If not, it ends with one last closing email.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
-    "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
+    "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close). And, if you want it, a page for each campaign, written from your website.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged.",
     "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like. Your mailboxes keep warming up in the meantime; after a pause of 7 days or more, new sends resume gradually, starting with a few a day.",
     "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
@@ -270,7 +269,7 @@
     "fiscalNote": "Prices exclude tax: VAT or other applicable taxes are added to the invoice based on your company's country.",
     "ownList": "Already have your own prospect list? You can use it directly. The system enriches it and writes the messages on top of it.",
     "betaNote": "One trial per company, with your company email. We open 20 trials a month; if they fill up, you join the waiting list and we email you.",
-    "packDuration": "At 50 new people a day, it lasts a little over a month.",
+    "packDuration": "At 50 new people a day, it lasts about a month and a half; with a new domain, which ramps up gradually, about two months.",
     "seeAll": "See the full pricing page →"
   },
   "founder": {
@@ -492,7 +491,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "Trying it is free. To send, the sending domain, €20 a year, which we register and get ready for your company, then credit packs starting at €80 (100 credits), with volume discounts: 600 credits for €400 and 1,300 credits for €800. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year."
+          "a": "Trying it is free. To send, the sending domain, €20 a year, which we register and get ready for your company, then credit packs starting at €80 (100 credits), with volume discounts: 600 credits for €400 and 1,600 credits for €800. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year."
         },
         {
           "q": "Does it work in my industry or country?",
@@ -910,7 +909,7 @@
   },
   "tarifas": {
     "metaTitle": "Pricing: one price per person contacted, no subscription",
-    "metaDescription": "Packs of 100, 600 and 1,300 credits, from €0.80 to €0.62 per person contacted. €20-a-year sending domain, free 20-message trial and no commitment.",
+    "metaDescription": "Packs of 100, 600 and 1,600 credits, from €0.80 to €0.50 per person contacted. €20-a-year sending domain, free 20-message trial and no commitment.",
     "ogAlt": "RevCognition — Pricing",
     "h1": "From €100 to start sending. Trying it is free.",
     "intro": "You pay per person contacted, not per seat or by subscription. This page brings together what it costs, what is included and how the free trial works.",
@@ -932,7 +931,7 @@
     },
     "comparison": {
       "heading": "One price per person contacted. Everything else is included.",
-      "subtitle": "Data, verification, writing, a domain dedicated to your company, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
+      "subtitle": "Contacts with a verified email, signals for each one, writing, your campaign page, a domain dedicated to your company, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
       "colUs": "RevCognition",
       "colOthers": "Other email prospecting tools (most common)",
       "rows": [
@@ -942,9 +941,19 @@
           "others": "A monthly fee and, often, separate data credits"
         },
         {
-          "label": "Data and verification",
-          "us": "Included",
+          "label": "Finding contacts",
+          "us": "Included: companies and contacts that fit your ideal client, with a verified email",
           "others": "Often, credits for each email found"
+        },
+        {
+          "label": "Enrichment and signals",
+          "us": "Included: each contact, with signals (news, hiring...) that give the email its hook",
+          "others": "No verified data"
+        },
+        {
+          "label": "Campaign page",
+          "us": "Included: one per campaign, written from your website, in your colors, and you can edit it",
+          "others": "No verified data"
         },
         {
           "label": "Who writes",

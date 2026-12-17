@@ -1,13 +1,13 @@
 "use client";
 
-import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 
-// `updated`: la linea «Actualizado el …» de la pagina (B-2966), la pinta <UpdatedOn> en servidor.
-export function Footer({ updated }: { updated?: ReactNode } = {}) {
+// P1388: sin la linea «Actualizado el …» (B-2966), que rompia el pie; la fecha va en el
+// sitemap y en el JSON-LD de cada pagina (<PageDateJsonLd>).
+export function Footer() {
   const t = useTranslations("footer");
 
   return (
@@ -17,7 +17,6 @@ export function Footer({ updated }: { updated?: ReactNode } = {}) {
           {/* B-2966: sin opacity-70; al 70 % el logotipo daba 3,0:1 y Lighthouse lo marcaba. */}
           <Logo size="nav" />
           <span>{t("copyright")}</span>
-          {updated && <span className="text-xs">· {updated}</span>}
         </span>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <Link

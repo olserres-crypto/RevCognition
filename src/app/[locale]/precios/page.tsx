@@ -4,7 +4,7 @@ import { Calculadora } from "@/components/sections/Calculadora";
 import { TablaComparativa } from "@/components/sections/TablaComparativa";
 import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
-import {UpdatedOn} from "@/components/UpdatedOn";
+import {PageDateJsonLd} from "@/components/UpdatedOn";
 import {Button} from "@/components/ui/Button";
 import {appUrl} from "@/lib/app-url";
 import {getTranslations, setRequestLocale} from "next-intl/server";
@@ -43,7 +43,6 @@ export default async function PreciosPage({params}: {params: Promise<{locale: st
           <div className="max-w-5xl mx-auto px-4 sm:px-6">
             <h1 className="text-4xl sm:text-5xl text-[var(--color-ink)] mb-4">{t("h1")}</h1>
             <p className="text-[var(--color-slate)] text-lg max-w-2xl mb-3">{t("intro")}</p>
-            <p className="text-sm text-[var(--color-slate)]"><UpdatedOn path="/precios" /></p>
           </div>
         </header>
         {/* 1480A (B2): la prueba gratis, justo bajo el titulo y con el boton de alta (texto ya existente). */}
@@ -61,7 +60,8 @@ export default async function PreciosPage({params}: {params: Promise<{locale: st
         {tablaVisible(locale) && <TablaComparativa />}
       </main>
       <CtaFinal />
-      <Footer updated={<UpdatedOn path="/precios" />} />
+      <Footer />
+      <PageDateJsonLd locale={locale} path="/precios" />
     </>
   );
 }

@@ -19,7 +19,7 @@ export const LISTA_LOCALES: readonly string[] = ["es"];
 export const tablaVisible = (locale: string) => TABLA_COMPARATIVA && TABLA_LOCALES.includes(locale);
 export const listaVisible = (locale: string) => tablaVisible(locale) && LISTA_APARTE && LISTA_LOCALES.includes(locale);
 
-// Calculadora (1427A) y frase del pack de 1.300 (1428A), P1352: presentacion, sin cambiar
+// Calculadora (1427A) y frase del pack alto (1428A; 1.600 desde P1388), P1352: presentacion, sin cambiar
 // ninguna cifra. ENCENDIDAS por defecto y separables: si el arquitecto no las aprueba al dar
 // su «si» al lote, se cambia a `false` aqui (un commit, una linea) y la pagina sale sin ellas
 // (comprobado: 200 y sin su texto en el HTML). Vista previa sin ellas:
