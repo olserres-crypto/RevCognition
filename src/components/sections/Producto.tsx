@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/ui/Reveal";
@@ -112,6 +113,43 @@ function MockupClientes() {
   );
 }
 
+// B-2979 (P1389): ejemplo visual de la pagina de campana. Empresa y datos ficticios (.example).
+function MockupPagina() {
+  const t = useTranslations("producto.mockups.pagina");
+  const puntos = t.raw("points") as string[];
+  return (
+    <MockupShell icon="✦" title={t("title")} meta={{ text: t("metaText") }}>
+      <div className="px-4 pt-3 pb-1 text-[10px] text-[var(--color-slate-light)] tabular-nums">{t("domain")}</div>
+      <div className="px-4 pb-4 flex flex-col gap-3">
+        <div className="flex items-center gap-2">
+          <span aria-hidden="true" className="w-6 h-6 rounded-md bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
+            {t("company").charAt(0)}
+          </span>
+          <span className="text-[11px] font-semibold text-[var(--color-ink)]">{t("company")}</span>
+        </div>
+        <div className="text-[13px] font-semibold leading-snug text-[var(--color-ink)]">{t("headline")}</div>
+        <ul className="flex flex-col gap-1.5">
+          {puntos.map((p) => (
+            <li key={p} className="flex gap-2 text-[11px] text-[var(--color-slate)] leading-snug">
+              <span aria-hidden="true" className="mt-1 w-1.5 h-1.5 rounded-full bg-[var(--color-warm)] shrink-0" />
+              {p}
+            </li>
+          ))}
+        </ul>
+        <div className="text-[10px] text-[var(--color-slate-light)]">{t("trust")}</div>
+        <div className="flex flex-col gap-2 border-t border-[var(--color-border)] pt-3">
+          <MockupRow label={t("nameLabel")} value={t("nameValue")} />
+          <MockupRow label={t("emailLabel")} value={t("emailValue")} />
+          <span aria-hidden="true" className="h-8 rounded-lg bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
+            {t("button")}
+          </span>
+        </div>
+        <div className="text-[10px] text-[var(--color-slate-light)] text-center">{t("note")}</div>
+      </div>
+    </MockupShell>
+  );
+}
+
 function MockupRamp() {
   const t = useTranslations("producto.mockups.ramp");
   const semanas = t.raw("weeks") as { label: string; value: string }[];
@@ -191,6 +229,7 @@ function ThemeBlock({
   oneLiners,
   mockup,
   lead,
+  mockupOnMobile = false,
 }: {
   id: string;
   band: "paper" | "surface";
@@ -201,6 +240,7 @@ function ThemeBlock({
   oneLiners: Feature[];
   mockup: React.ReactNode;
   lead?: React.ReactNode;
+  mockupOnMobile?: boolean;
 }) {
   return (
     <section
@@ -243,7 +283,7 @@ function ThemeBlock({
             y={12}
             delay={0.12}
             duration={0.4}
-            className="hidden lg:block shrink-0 mt-2"
+            className={`${mockupOnMobile ? "mt-10 flex justify-center lg:block lg:mt-2" : "hidden lg:block mt-2"} shrink-0`}
           >
             {mockup}
           </Reveal>
@@ -255,10 +295,28 @@ function ThemeBlock({
 
 /* ---------- FAQ ---------- */
 
+// B-2979 (P1389): acordeon nativo (<details>), cerrado al cargar; la respuesta sigue en el HTML
+// (y en FaqJsonLd). Un enlace directo (#pregunta-N) abre esa pregunta. Sin contador propio
+// (P1390): la medicion ira a Plausible (`faq_opened`, B-2968).
+function abrirPreguntaDelHash() {
+  const id = decodeURIComponent(window.location.hash.slice(1));
+  if (!id.startsWith("pregunta-")) return;
+  const el = document.getElementById(id);
+  if (el instanceof HTMLDetailsElement) {
+    el.open = true;
+    el.scrollIntoView({ block: "start" });
+  }
+}
+
 function Faq() {
   const t = useTranslations("producto.faq");
   const tp = useTranslations("pricing");
   const faqs = t.raw("items") as { q: string; a: string }[];
+  useEffect(() => {
+    abrirPreguntaDelHash();
+    window.addEventListener("hashchange", abrirPreguntaDelHash);
+    return () => window.removeEventListener("hashchange", abrirPreguntaDelHash);
+  }, []);
   return (
     <section id="faq" className="scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 bg-[var(--color-surface)] border-t border-[var(--color-border)]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
@@ -270,15 +328,13 @@ function Faq() {
         </h2>
         <div className="max-w-3xl divide-y divide-[var(--color-border)]">
           {faqs.map((f, i) => (
-            <Reveal
-              key={f.q}
-              y={14}
-              delay={(i % 2) * 0.05}
-              className="py-6"
-            >
-              <h3 className="text-xl text-[var(--color-ink)] mb-2">{f.q}</h3>
-              <p className="text-[var(--color-slate)] leading-relaxed">{f.a}</p>
-            </Reveal>
+            <details key={f.q} id={`pregunta-${i + 1}`} className="group scroll-mt-24 md:scroll-mt-36">
+              <summary className="flex items-start justify-between gap-4 py-5 cursor-pointer list-none [&::-webkit-details-marker]:hidden rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2">
+                <h3 className="text-xl text-[var(--color-ink)]">{f.q}</h3>
+                <span aria-hidden="true" className="mt-1 text-xl leading-none text-[var(--color-warm)] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-6 text-[var(--color-slate)] leading-relaxed">{f.a}</p>
+            </details>
           ))}
         </div>
         {/* 1480A (B4): enlace a la pagina de precios, con el texto que ya existe. */}
@@ -301,6 +357,7 @@ export function Producto() {
     { id: "setup", label: t("nav.sections.setup") },
     { id: "dia-a-dia", label: t("nav.sections.diaADia") },
     { id: "clientes", label: t("nav.sections.clientes") },
+    { id: "pagina", label: t("nav.sections.pagina") },
     { id: "motor", label: t("nav.sections.motor") },
     { id: "entregabilidad", label: t("nav.sections.entregabilidad") },
     { id: "faq", label: t("nav.sections.faq") },
@@ -318,6 +375,11 @@ export function Producto() {
   const clientes = {
     depth: t.raw("clientes.depth") as Feature[],
     oneLiners: t.raw("clientes.oneLiners") as Feature[],
+  };
+  // B-2979 (P1389): la pagina de campana, en su propio bloque.
+  const pagina = {
+    depth: t.raw("pagina.depth") as Feature[],
+    oneLiners: t.raw("pagina.oneLiners") as Feature[],
   };
   const motor = {
     depth: t.raw("motor.depth") as Feature[],
@@ -408,8 +470,20 @@ export function Producto() {
       />
 
       <ThemeBlock
-        id="motor"
+        id="pagina"
         band="paper"
+        eyebrow={t("pagina.eyebrow")}
+        title={t("pagina.title")}
+        intro={t("pagina.intro")}
+        depth={pagina.depth}
+        oneLiners={pagina.oneLiners}
+        mockup={<MockupPagina />}
+        mockupOnMobile
+      />
+
+      <ThemeBlock
+        id="motor"
+        band="surface"
         eyebrow={t("motor.eyebrow")}
         title={t("motor.title")}
         intro={t("motor.intro")}
@@ -421,7 +495,7 @@ export function Producto() {
 
       <ThemeBlock
         id="entregabilidad"
-        band="surface"
+        band="paper"
         eyebrow={t("entregabilidad.eyebrow")}
         title={t("entregabilidad.title")}
         intro={t("entregabilidad.intro")}

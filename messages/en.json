@@ -306,6 +306,7 @@
         "setup": "Getting started",
         "diaADia": "Day to day",
         "clientes": "Your leads",
+        "pagina": "Campaign page",
         "motor": "The engine",
         "entregabilidad": "Deliverability",
         "faq": "FAQ"
@@ -326,7 +327,7 @@
         },
         {
           "title": "Every click lands on a page of yours, with nothing to design",
-          "body": "If you choose the campaign page, your emails lead to a page with your logo, your colours and what you offer, written from your profile. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
+          "body": "If you choose the campaign page, once your campaign goes live a page with your logo, your colours and what you offer, written from your profile, goes up on its own on the same sending domain as your campaign. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
         }
       ],
       "oneLiners": [
@@ -388,14 +389,47 @@
         },
         {
           "title": "Forms built from your website",
-          "body": "We read what your website offers and prepare the form with the questions that fit your service. You review it and change fields and wording whenever you like. If someone fills it in, we let you know and their sequence pauses."
+          "body": "We prepare the form from what your website offers. You change its wording whenever you like. If someone fills it in, we let you know and their sequence pauses."
         },
         {
-          "title": "A personalised capture page, if you want one",
-          "body": "If you would rather your emails lead to a page, we generate it with your website's colours and logo, and each contact sees it with their own details and the form. We show you a draft and you edit it as you like. It is one option: your emails can also ask for a reply or a meeting."
+          "title": "A page for your campaign, if you want one",
+          "body": "If you would rather your emails lead to a page, we write it from your website: the next section explains how. It is one option: your emails can also ask for a reply or a meeting."
         }
       ],
       "oneLiners": []
+    },
+    "pagina": {
+      "eyebrow": "Campaign page",
+      "title": "A page for your campaign, written from your website.",
+      "intro": "If you want your emails to lead to a page, we write it. There is one per campaign, not one per person, and it is optional.",
+      "depth": [
+        {
+          "title": "We read your website, we don't make things up",
+          "body": "We take from your website what you offer, what sets you apart and the problems you solve. We add no figures or results your website doesn't state."
+        },
+        {
+          "title": "A headline, clear points and trust",
+          "body": "We turn it into a headline, a few clear points and lines that build trust, with your logo and your colours."
+        },
+        {
+          "title": "The form is already set up",
+          "body": "Whoever clicks your email finds the form with their details already filled in. When they send it, you get it by email and the other emails to that person stop. Nothing to connect."
+        },
+        {
+          "title": "You change whatever you like",
+          "body": "You change all the text yourself, by hand: headline, points and button, before and after it goes live."
+        }
+      ],
+      "oneLiners": [
+        {
+          "title": "Nothing technical",
+          "body": "It goes live on the same sending domain as your campaign, without paying for another domain or touching anything technical."
+        },
+        {
+          "title": "One per campaign",
+          "body": "Every contact in the campaign sees the same page, each with their own details in the form."
+        }
+      ]
     },
     "motor": {
       "eyebrow": "The engine",
@@ -527,7 +561,7 @@
         },
         {
           "q": "What do people see when they click a link in my emails?",
-          "a": "Your company. If you choose the campaign page, the link leads to a page with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a campaign page, you can use it instead."
+          "a": "Your company. If you choose the campaign page, once your campaign is live there is a page on the same sending domain as your campaign with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a campaign page, you can use it instead."
         }
       ]
     },
@@ -626,6 +660,25 @@
         "calendarLabel": "Calendar",
         "calendarValue": "Cal.com · connected",
         "reply": "Alert by email and Telegram"
+      },
+      "pagina": {
+        "title": "Example",
+        "metaText": "Campaign page",
+        "domain": "northcool.example",
+        "company": "NorthCool Services",
+        "headline": "Office air conditioning maintenance, with no summer surprises",
+        "points": [
+          "Preventive check twice a year",
+          "A technician within 24 hours",
+          "One contract for all your sites"
+        ],
+        "trust": "Over 15 years in the trade",
+        "nameLabel": "Name",
+        "nameValue": "Laura Martin",
+        "emailLabel": "Email",
+        "emailValue": "laura@company.example",
+        "button": "Call me back",
+        "note": "Fictitious company and data"
       }
     }
   },

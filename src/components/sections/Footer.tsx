@@ -13,10 +13,10 @@ export function Footer() {
   return (
     <footer className="border-t border-[var(--color-border)] py-8">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[var(--color-slate)]">
-        <span className="flex items-baseline gap-1.5">
+        <span className="flex items-baseline gap-1.5 shrink-0">
           {/* B-2966: sin opacity-70; al 70 % el logotipo daba 3,0:1 y Lighthouse lo marcaba. */}
           <Logo size="nav" />
-          <span>{t("copyright")}</span>
+          <span className="whitespace-nowrap">{t("copyright")}</span>
         </span>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <Link

@@ -306,6 +306,7 @@
         "setup": "Puesta en marcha",
         "diaADia": "El día a día",
         "clientes": "Tus interesados",
+        "pagina": "Página de campaña",
         "motor": "El motor",
         "entregabilidad": "Entregabilidad",
         "faq": "Preguntas"
@@ -326,7 +327,7 @@
         },
         {
           "title": "Cada clic llega a una página tuya, sin diseñar nada",
-          "body": "Si eliges la página de campaña, tus correos llevan a una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
+          "body": "Si eliges la página de campaña, al activar tu campaña se publica sola en el mismo dominio de envío de tu campaña una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
         }
       ],
       "oneLiners": [
@@ -388,14 +389,47 @@
         },
         {
           "title": "Formularios hechos a partir de tu web",
-          "body": "Leemos lo que ofreces en tu web y preparamos el formulario con las preguntas que encajan con tu servicio. Lo revisas y cambias campos y textos cuando quieras. Si alguien lo rellena, te avisamos y su secuencia se pausa."
+          "body": "Preparamos el formulario a partir de lo que ofreces en tu web. Cambias sus textos cuando quieras. Si alguien lo rellena, te avisamos y su secuencia se pausa."
         },
         {
-          "title": "Una página de captación personalizada, si la quieres",
-          "body": "Si prefieres que tus correos lleven a una página, la generamos con los colores y el logo de tu web, y cada contacto la ve con sus propios datos y el formulario. Te enseñamos una propuesta y la editas a tu gusto. Es una opción: tus correos también pueden pedir una respuesta o una reunión."
+          "title": "Una página para tu campaña, si la quieres",
+          "body": "Si prefieres que tus correos lleven a una página, la escribimos a partir de tu web: te lo contamos en el bloque siguiente. Es una opción: tus correos también pueden pedir una respuesta o una reunión."
         }
       ],
       "oneLiners": []
+    },
+    "pagina": {
+      "eyebrow": "Página de campaña",
+      "title": "Una página para tu campaña, escrita a partir de tu web.",
+      "intro": "Si quieres que tus correos lleven a una página, la escribimos nosotros. Es una por campaña, no una por persona, y es opcional.",
+      "depth": [
+        {
+          "title": "Leemos tu web, no inventamos",
+          "body": "Sacamos de tu web lo que ofreces, lo que te diferencia y los problemas que resuelves. No añadimos cifras ni resultados que tu web no diga."
+        },
+        {
+          "title": "Titular, puntos claros y confianza",
+          "body": "Lo convertimos en un titular, unos puntos claros y frases que dan confianza, con tu logo y tus colores."
+        },
+        {
+          "title": "El formulario ya viene montado",
+          "body": "Quien hace clic en tu correo encuentra el formulario con sus datos ya rellenos. Cuando lo envía, te llega por correo y se paran los demás correos a esa persona. No hay que conectar nada."
+        },
+        {
+          "title": "Cambias lo que quieras",
+          "body": "Todos los textos los cambias tú, a mano: titular, puntos y botón, antes y después de publicarla."
+        }
+      ],
+      "oneLiners": [
+        {
+          "title": "Sin nada técnico",
+          "body": "Se publica en el mismo dominio de envío de tu campaña, sin pagar otro dominio ni tocar nada técnico."
+        },
+        {
+          "title": "Una por campaña",
+          "body": "Todos los contactos de la campaña ven la misma página, cada uno con sus datos en el formulario."
+        }
+      ]
     },
     "motor": {
       "eyebrow": "El motor",
@@ -527,7 +561,7 @@
         },
         {
           "q": "¿Qué ve quien hace clic en un enlace de mis correos?",
-          "a": "Tu empresa. Si eliges la página de campaña, el enlace lleva a una página con tu logo, tus colores, lo que ofreces y un formulario para contactarte: quien llega sabe quién le escribe y puede responderte sin buscarte. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web. Si ya tienes una página de campaña, puedes usarla en su lugar."
+          "a": "Tu empresa. Si eliges la página de campaña, desde que activas tu campaña hay una página en el mismo dominio de envío de tu campaña con tu logo, tus colores, lo que ofreces y un formulario para contactarte: quien llega sabe quién le escribe y puede responderte sin buscarte. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web. Si ya tienes una página de campaña, puedes usarla en su lugar."
         }
       ]
     },
@@ -626,6 +660,25 @@
         "calendarLabel": "Agenda",
         "calendarValue": "Cal.com · conectada",
         "reply": "Aviso por correo y Telegram"
+      },
+      "pagina": {
+        "title": "Ejemplo",
+        "metaText": "Página de campaña",
+        "domain": "climatiza-norte.example",
+        "company": "Climatiza Norte",
+        "headline": "Mantenimiento de climatización para oficinas, sin sustos en verano",
+        "points": [
+          "Revisión preventiva dos veces al año",
+          "Técnico en menos de 24 horas",
+          "Un solo contrato para todos tus locales"
+        ],
+        "trust": "Más de 15 años en el sector",
+        "nameLabel": "Nombre",
+        "nameValue": "Laura Martín",
+        "emailLabel": "Correo",
+        "emailValue": "laura@empresa.example",
+        "button": "Quiero que me llaméis",
+        "note": "Empresa y datos ficticios"
       }
     }
   },

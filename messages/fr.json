@@ -306,6 +306,7 @@
         "setup": "Mise en route",
         "diaADia": "Le quotidien",
         "clientes": "Vos prospects",
+        "pagina": "Page de campagne",
         "motor": "Le moteur",
         "entregabilidad": "Délivrabilité",
         "faq": "Questions"
@@ -326,7 +327,7 @@
         },
         {
           "title": "Chaque clic arrive sur une page à vous, sans rien concevoir",
-          "body": "Si vous choisissez la page de campagne, vos e-mails mènent à une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
+          "body": "Si vous choisissez la page de campagne, à l'activation de votre campagne une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil, se publie d'elle-même sur le même domaine d'envoi que votre campagne. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
         }
       ],
       "oneLiners": [
@@ -388,14 +389,47 @@
         },
         {
           "title": "Des formulaires construits à partir de votre site",
-          "body": "Nous lisons ce que propose votre site et préparons le formulaire avec les questions adaptées à votre service. Vous le relisez et modifiez champs et textes quand vous voulez. Si quelqu'un le remplit, nous vous prévenons et sa séquence se met en pause."
+          "body": "Nous préparons le formulaire à partir de ce que propose votre site. Vous en changez les textes quand vous voulez. Si quelqu'un le remplit, nous vous prévenons et sa séquence se met en pause."
         },
         {
-          "title": "Une page de capture personnalisée, si vous la voulez",
-          "body": "Si vous préférez que vos e-mails mènent à une page, nous la générons avec les couleurs et le logo de votre site, et chaque contact la voit avec ses propres données et le formulaire. Nous vous montrons une proposition que vous modifiez à votre goût. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
+          "title": "Une page pour votre campagne, si vous la voulez",
+          "body": "Si vous préférez que vos e-mails mènent à une page, nous la rédigeons à partir de votre site : nous vous l'expliquons dans le bloc suivant. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
         }
       ],
       "oneLiners": []
+    },
+    "pagina": {
+      "eyebrow": "Page de campagne",
+      "title": "Une page pour votre campagne, rédigée à partir de votre site.",
+      "intro": "Si vous voulez que vos e-mails mènent à une page, nous la rédigeons. Il y en a une par campagne, pas une par personne, et elle est facultative.",
+      "depth": [
+        {
+          "title": "Nous lisons votre site, sans rien inventer",
+          "body": "Nous tirons de votre site ce que vous proposez, ce qui vous distingue et les problèmes que vous résolvez. Nous n'ajoutons ni chiffres ni résultats que votre site ne dit pas."
+        },
+        {
+          "title": "Un titre, des points clairs, de la confiance",
+          "body": "Nous en faisons un titre, quelques points clairs et des phrases qui inspirent confiance, avec votre logo et vos couleurs."
+        },
+        {
+          "title": "Le formulaire est déjà en place",
+          "body": "La personne qui clique dans votre e-mail trouve le formulaire avec ses coordonnées déjà remplies. Quand elle l'envoie, vous le recevez par e-mail et les autres e-mails à cette personne s'arrêtent. Rien à connecter."
+        },
+        {
+          "title": "Vous changez ce que vous voulez",
+          "body": "Tous les textes, c'est vous qui les changez, à la main : titre, points et bouton, avant et après la publication."
+        }
+      ],
+      "oneLiners": [
+        {
+          "title": "Rien de technique",
+          "body": "Elle est publiée sur le même domaine d'envoi que votre campagne, sans payer un autre domaine ni toucher à quoi que ce soit de technique."
+        },
+        {
+          "title": "Une par campagne",
+          "body": "Tous les contacts de la campagne voient la même page, chacun avec ses coordonnées dans le formulaire."
+        }
+      ]
     },
     "motor": {
       "eyebrow": "Le moteur",
@@ -527,7 +561,7 @@
         },
         {
           "q": "Que voit la personne qui clique sur un lien de mes e-mails ?",
-          "a": "Votre entreprise. Si vous choisissez la page de campagne, le lien mène à une page avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
+          "a": "Votre entreprise. Si vous choisissez la page de campagne, dès l'activation de votre campagne une page s'affiche sur le même domaine d'envoi que votre campagne, avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
         }
       ]
     },
@@ -626,6 +660,25 @@
         "calendarLabel": "Agenda",
         "calendarValue": "Cal.com · connecté",
         "reply": "Alerte par e-mail et Telegram"
+      },
+      "pagina": {
+        "title": "Exemple",
+        "metaText": "Page de campagne",
+        "domain": "climatisation-nord.example",
+        "company": "Climatisation Nord",
+        "headline": "Maintenance de climatisation pour bureaux, sans mauvaise surprise l'été",
+        "points": [
+          "Visite préventive deux fois par an",
+          "Technicien en moins de 24 heures",
+          "Un seul contrat pour tous vos locaux"
+        ],
+        "trust": "Plus de 15 ans dans le métier",
+        "nameLabel": "Nom",
+        "nameValue": "Laura Martin",
+        "emailLabel": "E-mail",
+        "emailValue": "laura@entreprise.example",
+        "button": "Je veux être rappelée",
+        "note": "Entreprise et données fictives"
       }
     }
   },
