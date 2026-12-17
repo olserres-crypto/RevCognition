@@ -19,7 +19,7 @@ export function CtaFinal() {
           <p className="text-[var(--color-slate)] text-lg mb-8">
             {t("subtitle")}
           </p>
-          <Button href={APP_URL} target="_blank" rel="noopener noreferrer" className="text-base px-8 py-4">
+          <Button href={APP_URL} track="cta_signup_clicked" target="_blank" rel="noopener noreferrer" className="text-base px-8 py-4">
             {t("ctaButton")}
           </Button>
           <p className="mt-6 text-sm text-[var(--color-slate)]">
@@ -33,6 +33,7 @@ export function CtaFinal() {
             {" · "}
             <a
               href={CAL_URL}
+              data-track="cal_15min_clicked"
               target="_blank"
               rel="noopener noreferrer"
               className="underline decoration-[var(--color-slate-light)] underline-offset-4 hover:text-[var(--color-ink)] transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"

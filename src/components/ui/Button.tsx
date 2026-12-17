@@ -8,6 +8,8 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   href?: string;
   target?: string;
   rel?: string;
+  /** B-2968: objetivo de Plausible (`data-track`); inerte si Plausible esta apagado. */
+  track?: string;
 }
 
 // B-2447: feedback al PRESIONAR (no al soltar): escala .97 con curva tipo
@@ -27,17 +29,17 @@ const variants: Record<Variant, string> = {
     "bg-[var(--color-ink)] text-[var(--color-paper)] hover:opacity-90 active:opacity-80 focus-visible:ring-[var(--color-ink)]",
 };
 
-export function Button({ variant = "primary", href, target, rel, className, children, ...props }: ButtonProps) {
+export function Button({ variant = "primary", href, target, rel, track, className, children, ...props }: ButtonProps) {
   if (href) {
     return (
-      <a href={href} target={target} rel={rel} className={cn(base, variants[variant], className)}>
+      <a href={href} target={target} rel={rel} data-track={track} className={cn(base, variants[variant], className)}>
         {children}
       </a>
     );
   }
 
   return (
-    <button className={cn(base, variants[variant], className)} {...props}>
+    <button data-track={track} className={cn(base, variants[variant], className)} {...props}>
       {children}
     </button>
   );

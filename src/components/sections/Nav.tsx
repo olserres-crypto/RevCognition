@@ -69,6 +69,7 @@ export function Nav() {
           <div className="flex items-center gap-1">
             <Button
               href={APP_URL}
+              track="cta_signup_clicked"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm px-4 py-2.5"
@@ -190,6 +191,7 @@ export function Nav() {
                 <LanguageSwitcher />
                 <Button
                   href={APP_URL}
+                  track="cta_signup_clicked"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full"
