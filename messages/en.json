@@ -327,7 +327,7 @@
         },
         {
           "title": "Every click lands on a page of yours, with nothing to design",
-          "body": "If you choose the campaign page, once your campaign goes live the sending domain dedicated to your company shows a page with your logo, your colours and what you offer, written from your profile. Anyone who clicks an email, or looks up who is writing to them, finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
+          "body": "If you choose the campaign page, your emails lead to a page with your logo, your colours and what you offer, written from your profile. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
         }
       ],
       "oneLiners": [
@@ -528,7 +528,7 @@
         },
         {
           "q": "What do people see when they click a link in my emails?",
-          "a": "Your company. If you choose the campaign page, once your campaign is live there is a page on the sending domain dedicated to your company with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a campaign page, you can use it instead."
+          "a": "Your company. If you choose the campaign page, the link leads to a page with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a campaign page, you can use it instead."
         }
       ]
     },
