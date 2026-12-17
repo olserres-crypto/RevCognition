@@ -201,7 +201,7 @@
       },
       {
         "title": "Intent signals for every company",
-        "description": "Before writing, the system enriches each company: industry, size, the right contact and what happened there recently, like a new site or a launch. Those signals count when choosing who to write to, and every email gives a concrete reason to write today."
+        "description": "Before writing, the system enriches each company: industry, size, the right contact and what happened there recently, like a new site or a launch. Those signals count when choosing who to write to, and, when there is one, the email builds on it to give a concrete reason to write today."
       },
       {
         "title": "Replies sort themselves",
@@ -461,7 +461,7 @@
           },
           {
             "title": "Verifies emails",
-            "description": "Finds the right contact at each company and verifies their email address before writing, so your sends don't bounce."
+            "description": "Finds the right contact at each company and verifies their email address before writing, to reduce bounces."
           },
           {
             "title": "Enriches the data and detects buying signals",

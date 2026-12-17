@@ -201,7 +201,7 @@
       },
       {
         "title": "Señales de intención en cada empresa",
-        "description": "Antes de escribir, el sistema enriquece cada empresa: sector, tamaño, el contacto adecuado y lo que le ha pasado hace poco, como una nueva sede o un lanzamiento. Esas señales cuentan al elegir a quién escribir, y cada correo da un motivo concreto para escribir hoy."
+        "description": "Antes de escribir, el sistema enriquece cada empresa: sector, tamaño, el contacto adecuado y lo que le ha pasado hace poco, como una nueva sede o un lanzamiento. Esas señales cuentan al elegir a quién escribir, y, cuando hay una, el correo se apoya en ella para dar un motivo concreto para escribir hoy."
       },
       {
         "title": "Las respuestas se clasifican solas",
@@ -461,7 +461,7 @@
           },
           {
             "title": "Verifica los correos",
-            "description": "Localiza al contacto adecuado en cada empresa y verifica su dirección de correo antes de escribir, para que tus envíos no reboten."
+            "description": "Localiza al contacto adecuado en cada empresa y verifica su dirección de correo antes de escribir, para reducir los rebotes."
           },
           {
             "title": "Enriquece los datos y detecta señales de compra",

@@ -22,7 +22,7 @@ Source : https://revcognition.com/fr/tarifs (aussi https://revcognition.com/prec
 
 Pour commencer à envoyer : 100 € (domaine d'envoi + pack de 100 crédits).
 
-Le prix dépend du rythme de prospection : en vitesse de croisière, au maximum 50 nouvelles personnes par jour, atteint progressivement en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.
+Le prix dépend du rythme de prospection : en vitesse de croisière, au maximum 50 nouvelles personnes par jour, atteint progressivement en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.
 
 ## Comment se consomment les crédits
 

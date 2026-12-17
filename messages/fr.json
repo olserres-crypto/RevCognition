@@ -201,7 +201,7 @@
       },
       {
         "title": "Des signaux d'intention pour chaque entreprise",
-        "description": "Avant d'écrire, le système enrichit chaque entreprise : secteur, taille, le bon contact et ce qui lui est arrivé récemment, comme un nouveau site ou un lancement. Ces signaux comptent pour choisir à qui écrire, et chaque e-mail donne une raison concrète d'écrire aujourd'hui."
+        "description": "Avant d'écrire, le système enrichit chaque entreprise : secteur, taille, le bon contact et ce qui lui est arrivé récemment, comme un nouveau site ou un lancement. Ces signaux comptent pour choisir à qui écrire, et, quand il y en a un, l'e-mail s'appuie dessus pour donner une raison concrète d'écrire aujourd'hui."
       },
       {
         "title": "Les réponses se classent toutes seules",
@@ -461,7 +461,7 @@
           },
           {
             "title": "Vérifie les e-mails",
-            "description": "Repère le bon contact dans chaque entreprise et vérifie son adresse e-mail avant d'écrire, pour que vos envois ne rebondissent pas."
+            "description": "Repère le bon contact dans chaque entreprise et vérifie son adresse e-mail avant d'écrire, pour réduire les rebonds."
           },
           {
             "title": "Enrichit les données et détecte les signaux d'achat",
