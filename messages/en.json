@@ -229,7 +229,7 @@
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply, the sequence stops. If not, it ends with one last closing email.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close).",
-    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged.",
+    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged.",
     "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like. Your mailboxes keep warming up in the meantime; after a pause of 7 days or more, new sends resume gradually, starting with a few a day.",
     "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
     "noVat": "VAT excl.",
@@ -492,7 +492,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "Trying it is free. To send, the sending domain, €20 a year, which we register and get ready for your company, then credit packs starting at €80 (100 credits), with volume discounts: 600 credits for €400 and 1,300 credits for €800. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two."
+          "a": "Trying it is free. To send, the sending domain, €20 a year, which we register and get ready for your company, then credit packs starting at €80 (100 credits), with volume discounts: 600 credits for €400 and 1,300 credits for €800. Prices exclude tax: applicable VAT is added on the invoice based on your company's country. 1 credit = 1 new person who receives your first email, and a bounced email doesn't consume one; follow-ups in that same sequence don't cost extra credits. No commitment, and credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year."
         },
         {
           "q": "Does it work in my industry or country?",
@@ -972,6 +972,6 @@
     },
     "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a page, we also write your campaign page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
-    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year from year two. If you stop, it lapses and nothing else is charged."
+    "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged."
   }
 }

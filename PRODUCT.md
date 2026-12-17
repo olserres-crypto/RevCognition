@@ -37,7 +37,7 @@ Sustituir la recomendación como única fuente de clientes, la agencia de prospe
 5. Envía desde un dominio de envío dedicado (el principal nunca se toca), con 6 remitentes, SPF/DKIM/DMARC y calentamiento incluidos
 6. Clasifica las respuestas y avisa; agenda con Cal.com
 
-Modelo: pago por crédito, sin suscripción ni asientos (1 crédito = 1 persona nueva a la que llega el primer correo; los seguimientos no gastan; los rebotes devuelven el crédito; no caducan). Dominio de envío 20 € (pago único) + packs de 80 / 400 / 800 € (de 0,62 a 0,80 € por crédito); para empezar, 100 €. Hasta 50 personas nuevas al día a velocidad de crucero, a las que se llega de forma gradual. Antes de pagar, prueba gratis de 20 mensajes en 4 tandas de 5, sin tarjeta y sin enviar nada. No se prometen reuniones.
+Modelo: pago por crédito, sin suscripción ni asientos (1 crédito = 1 persona nueva a la que llega el primer correo; los seguimientos no gastan; los rebotes devuelven el crédito; no caducan). Dominio de envío 20 € al año + packs de 80 / 400 / 800 € (de 0,62 a 0,80 € por crédito); para empezar, 100 €. Hasta 50 personas nuevas al día a velocidad de crucero, a las que se llega de forma gradual. Antes de pagar, prueba gratis de 20 mensajes en 4 tandas de 5, sin tarjeta y sin enviar nada. No se prometen reuniones.
 
 The product's truth: el socio conserva el criterio y el sistema pone las horas.
 
@@ -49,7 +49,7 @@ The product's truth: el socio conserva el criterio y el sistema pone las horas.
 
 **Voice anchors** (web copy en castellano — ver DESIGN.md sección "Voz y tono"):
 - "Sin agencias. Sin perder el tiempo." → no "🎉 ¡Empieza ya!"
-- "Dominio de envío: 20€. Se paga una sola vez." → no "Precios competitivos a partir de…"
+- "Dominio de envío: 20 € al año." → no "Precios competitivos a partir de…"
 - "Ver mis 20 mensajes gratis" → no "Empieza tu prueba gratuita ya"
 - "De 0,62€ a 0,80€ por crédito" → no "Ya nos usan más de 500 empresas" (no hay clientes citables: nada de cifras de uso inventadas)
 
