@@ -327,7 +327,7 @@
         },
         {
           "title": "Cada clic llega a una página tuya, sin diseñar nada",
-          "body": "Si eliges la página de campaña, al activar tu campaña se publica sola en el mismo dominio de envío de tu campaña una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de publicarla y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
+          "body": "Si eliges la página de campaña, al activar tu campaña se publica sola en el mismo dominio de envío de tu campaña una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de activar tu campaña y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
         }
       ],
       "oneLiners": [
@@ -417,7 +417,7 @@
         },
         {
           "title": "Cambias lo que quieras",
-          "body": "Todos los textos los cambias tú, a mano: titular, puntos y botón, antes y después de publicarla."
+          "body": "Todos los textos los cambias tú, a mano: titular, puntos y botón, antes de activar la campaña y también después."
         }
       ],
       "oneLiners": [
@@ -672,7 +672,7 @@
           "Técnico en menos de 24 horas",
           "Un solo contrato para todos tus locales"
         ],
-        "trust": "Más de 15 años en el sector",
+        "trust": "Técnicos propios en toda la región",
         "nameLabel": "Nombre",
         "nameValue": "Laura Martín",
         "emailLabel": "Correo",

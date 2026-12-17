@@ -327,7 +327,7 @@
         },
         {
           "title": "Chaque clic arrive sur une page à vous, sans rien concevoir",
-          "body": "Si vous choisissez la page de campagne, à l'activation de votre campagne une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil, se publie d'elle-même sur le même domaine d'envoi que votre campagne. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant publication et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
+          "body": "Si vous choisissez la page de campagne, à l'activation de votre campagne une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil, se publie d'elle-même sur le même domaine d'envoi que votre campagne. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant d'activer votre campagne et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
         }
       ],
       "oneLiners": [
@@ -417,7 +417,7 @@
         },
         {
           "title": "Vous changez ce que vous voulez",
-          "body": "Tous les textes, c'est vous qui les changez, à la main : titre, points et bouton, avant et après la publication."
+          "body": "Tous les textes, c'est vous qui les changez, à la main : titre, points et bouton, avant d'activer la campagne et aussi après."
         }
       ],
       "oneLiners": [
@@ -672,7 +672,7 @@
           "Technicien en moins de 24 heures",
           "Un seul contrat pour tous vos locaux"
         ],
-        "trust": "Plus de 15 ans dans le métier",
+        "trust": "Des techniciens salariés dans toute la région",
         "nameLabel": "Nom",
         "nameValue": "Laura Martin",
         "emailLabel": "E-mail",

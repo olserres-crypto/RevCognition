@@ -299,7 +299,12 @@ function ThemeBlock({
 // (y en FaqJsonLd). Un enlace directo (#pregunta-N) abre esa pregunta. Sin contador propio
 // (P1390): la medicion ira a Plausible (`faq_opened`, B-2968).
 function abrirPreguntaDelHash() {
-  const id = decodeURIComponent(window.location.hash.slice(1));
+  let id: string;
+  try {
+    id = decodeURIComponent(window.location.hash.slice(1));
+  } catch {
+    return; // hash mal escapado (#%E0): se ignora, la pagina sigue
+  }
   if (!id.startsWith("pregunta-")) return;
   const el = document.getElementById(id);
   if (el instanceof HTMLDetailsElement) {
@@ -314,8 +319,18 @@ function Faq() {
   const faqs = t.raw("items") as { q: string; a: string }[];
   useEffect(() => {
     abrirPreguntaDelHash();
+    // Next cambia el hash con pushState (sin `hashchange`) y repetir el mismo enlace no lo cambia:
+    // tambien se abre al pulsar cualquier enlace a #pregunta-N.
+    const alPulsar = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.('a[href*="#pregunta-"]');
+      if (a) setTimeout(abrirPreguntaDelHash, 0);
+    };
     window.addEventListener("hashchange", abrirPreguntaDelHash);
-    return () => window.removeEventListener("hashchange", abrirPreguntaDelHash);
+    document.addEventListener("click", alPulsar);
+    return () => {
+      window.removeEventListener("hashchange", abrirPreguntaDelHash);
+      document.removeEventListener("click", alPulsar);
+    };
   }, []);
   return (
     <section id="faq" className="scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 bg-[var(--color-surface)] border-t border-[var(--color-border)]">

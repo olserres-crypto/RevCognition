@@ -327,7 +327,7 @@
         },
         {
           "title": "Every click lands on a page of yours, with nothing to design",
-          "body": "If you choose the campaign page, once your campaign goes live a page with your logo, your colours and what you offer, written from your profile, goes up on its own on the same sending domain as your campaign. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before it goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
+          "body": "If you choose the campaign page, once your campaign goes live a page with your logo, your colours and what you offer, written from your profile, goes up on its own on the same sending domain as your campaign. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before your campaign goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
         }
       ],
       "oneLiners": [
@@ -417,7 +417,7 @@
         },
         {
           "title": "You change whatever you like",
-          "body": "You change all the text yourself, by hand: headline, points and button, before and after it goes live."
+          "body": "You change all the text yourself, by hand: headline, points and button, before your campaign goes live and afterwards too."
         }
       ],
       "oneLiners": [
@@ -672,7 +672,7 @@
           "A technician within 24 hours",
           "One contract for all your sites"
         ],
-        "trust": "Over 15 years in the trade",
+        "trust": "Our own technicians across the region",
         "nameLabel": "Name",
         "nameValue": "Laura Martin",
         "emailLabel": "Email",
