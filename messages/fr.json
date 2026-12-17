@@ -94,7 +94,7 @@
         "label": "Une agence",
         "what": "Vous recevez des rapports, pas des rendez-vous, et vous ne voyez pas ce qui est envoyé en votre nom.",
         "cost": "750–1 760 €/mois",
-        "costNote": "Prix d'entrée affiché par 5 agences françaises (consulté le 16/12/2026)"
+        "costNote": "Prix d'entrée affiché par 5 agences (consulté le 16/12/2026)"
       },
       {
         "label": "Un outil générique",
@@ -122,7 +122,7 @@
       },
       {
         "title": "Le système identifie vos prospects",
-        "description": "RevCognition recherche les entreprises qui correspondent à votre profil, les enrichit avec des signaux réels (secteur, taille, activité, signaux d'intention) et construit une liste qualifiée.",
+        "description": "RevCognition cherche les entreprises qui correspondent à votre profil et les enrichit avec des données réelles : secteur, taille, le bon contact et des signaux d'intention. Il en tire une liste qualifiée.",
         "time": "Sans intervention de votre part"
       },
       {
@@ -166,8 +166,8 @@
           },
           {
             "company": "Consultoría Nexus RR.HH.",
-            "subject": "Trois postes RH ouverts ce mois-ci",
-            "signal": "Recrutement récent · il y a 4j"
+            "subject": "Nexus ouvre un bureau à Valence",
+            "signal": "Nouveau bureau · il y a 4j"
           },
           {
             "company": "Garriga Fiscalidad SL",
@@ -176,6 +176,10 @@
           }
         ]
       }
+    },
+    "signals": {
+      "title": "Qu'est-ce qu'un signal d'intention ?",
+      "body": "Un fait récent de l'entreprise qui donne une raison de lui écrire aujourd'hui : un nouveau site, un lancement, un accord avec un partenaire ou une levée de fonds. Le système le cherche dans son actualité et sur son LinkedIn, en tient compte dans la note d'adéquation de chaque entreprise et, s'il le trouve, l'e-mail s'appuie dessus. S'il n'y en a aucun, l'e-mail n'en invente pas."
     }
   },
   "featuresGrid": {
@@ -194,6 +198,10 @@
       {
         "title": "Un message écrit pour chaque prospect",
         "description": "Chaque e-mail est rédigé de zéro avec le contexte réel de votre entreprise et du destinataire. Une séquence de jusqu'à quatre messages, pas un modèle rempli."
+      },
+      {
+        "title": "Des signaux d'intention pour chaque entreprise",
+        "description": "Avant d'écrire, le système enrichit chaque entreprise : secteur, taille, le bon contact et ce qui lui est arrivé récemment, comme un nouveau site ou un lancement. Ces signaux comptent pour choisir à qui écrire, et chaque e-mail donne une raison concrète d'écrire aujourd'hui."
       },
       {
         "title": "Les réponses se classent toutes seules",
@@ -229,8 +237,8 @@
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une page pour chaque campagne, rédigée à partir de votre site.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
-    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez. Pendant ce temps, vos boîtes d'envoi continuent de chauffer ; après une pause de 7 jours ou plus, les nouveaux envois reprennent progressivement, en commençant par quelques-uns par jour.",
-    "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences françaises (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
+    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.",
+    "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",
@@ -401,7 +409,7 @@
     "pagina": {
       "eyebrow": "Page de campagne",
       "title": "Une page pour votre campagne, rédigée à partir de votre site.",
-      "intro": "Si vous voulez que vos e-mails mènent à une page, nous la rédigeons. Il y en a une par campagne, pas une par personne, et elle est facultative.",
+      "intro": "Si vous voulez que vos e-mails mènent à une page, nous l'écrivons à partir de ce que vous racontez déjà sur votre site. Une par campagne, pas une par personne, et c'est facultatif.",
       "depth": [
         {
           "title": "Nous lisons votre site, sans rien inventer",
@@ -452,8 +460,12 @@
             "description": "Croise ce profil en continu avec plusieurs bases de données d'entreprises et note chacune selon sa pertinence."
           },
           {
-            "title": "Vérifie les e-mails et détecte les signaux d'achat",
-            "description": "Repère le bon contact dans chaque entreprise, vérifie son e-mail avant d'écrire, et surveille les signaux récents, comme une embauche."
+            "title": "Vérifie les e-mails",
+            "description": "Repère le bon contact dans chaque entreprise et vérifie son adresse e-mail avant d'écrire, pour que vos envois ne rebondissent pas."
+          },
+          {
+            "title": "Enrichit les données et détecte les signaux d'achat",
+            "description": "Complète chaque entreprise avec ce qui lui est arrivé récemment : un nouveau site, un lancement, un accord avec un partenaire. Écrire sur un fait récent de l'entreprise vous donne une raison concrète d'écrire aujourd'hui."
           }
         ]
       },
@@ -464,7 +476,7 @@
         },
         {
           "title": "Quand il y a un signal, le message en profite",
-          "body": "Le système surveille aussi les signaux d'activité récente de l'entreprise ciblée, comme un recrutement. Quand l'un d'eux apparaît, le message peut s'appuyer dessus — par exemple, si l'entreprise agrandit son équipe commerciale — pour arriver au moment le plus opportun."
+          "body": "Le système surveille aussi les signaux d'activité récente de l'entreprise ciblée, comme un nouveau site, un lancement ou un accord avec un partenaire. Quand l'un d'eux apparaît, le message peut s'appuyer dessus : vous donnez ainsi une raison concrète d'écrire aujourd'hui. S'il n'y en a aucun, l'e-mail n'en invente pas."
         }
       ],
       "oneLiners": [
@@ -486,6 +498,10 @@
         {
           "title": "Une vraie chauffe, pas un interrupteur",
           "body": "Le domaine démarre avec peu d'emails par jour et augmente le volume progressivement — d'une fourchette de 4 à 12 par jour la première semaine jusqu'au volume plein de 50 en environ 5 semaines d'envoi. Le tableau de bord affiche à tout moment le jour de chauffe et le volume en cours."
+        },
+        {
+          "title": "Vous choisissez le rythme d'envoi",
+          "body": "En vitesse de croisière, le système écrit à 50 nouvelles personnes par jour, mais rien ne vous oblige à aller jusque-là : dans les Réglages, vous fixez un maximum quotidien plus bas, de 1 à 50. Vous pouvez aussi mettre la campagne en pause quand vous voulez, et vos boîtes continuent de chauffer pendant ce temps. Si la pause dure 7 jours ou plus, à la reprise les nouveaux contacts redémarrent progressivement, avec quelques-uns par jour, pour préserver la délivrabilité."
         },
         {
           "title": "Chaque réponse, lue et classée",
@@ -664,21 +680,22 @@
       "pagina": {
         "title": "Exemple",
         "metaText": "Page de campagne",
-        "domain": "climatisation-nord.example",
-        "company": "Climatisation Nord",
-        "headline": "Maintenance de climatisation pour bureaux, sans mauvaise surprise l'été",
+        "domain": "revcognition.org",
+        "company": "RevCognition",
+        "headline": "Trouvez vos clients sans y passer des heures",
         "points": [
-          "Visite préventive deux fois par an",
-          "Technicien en moins de 24 heures",
-          "Un seul contrat pour tous vos locaux"
+          "Sans agence ni abonnement : vous voyez chaque e-mail envoyé en votre nom",
+          "Vous corrigez les premiers messages, les suivants reprennent votre style",
+          "Essai gratuit : 20 messages avant de payer quoi que ce soit"
         ],
-        "trust": "Des techniciens salariés dans toute la région",
+        "trust": "Par défaut, rien ne part sans votre accord",
+        "formTitle": "Dites-nous ce que vous vendez, nous vous répondons",
         "nameLabel": "Nom",
         "nameValue": "Laura Martin",
         "emailLabel": "E-mail",
         "emailValue": "laura@entreprise.example",
-        "button": "Je veux être rappelée",
-        "note": "Entreprise et données fictives"
+        "button": "Envoyer mon message",
+        "note": "Exemple : la page de campagne de RevCognition, avec son logo et ses couleurs"
       }
     }
   },
@@ -978,9 +995,11 @@
       "elsewhere": [
         "Un abonnement mensuel pour la formule",
         "Les crédits de données pour trouver chaque e-mail",
+        "L'enrichissement des contacts avec des signaux d'intention, qui sert à savoir quelles entreprises ont le plus de raisons de vous écouter et à écrire des messages de qualité",
         "Les boîtes et le domaine d'envoi, ou l'envoi se fait depuis les domaines du fournisseur",
         "Le temps passé à rédiger chaque message, si la formule n'inclut pas l'IA"
-      ]
+      ],
+      "elsewhereSource": "Source pour les signaux d'intention : lemlist les vend en option, en plus de sa formule (lemlist.com/pricing, consulté le 17/12/2026)."
     },
     "comparison": {
       "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
@@ -1000,13 +1019,13 @@
         },
         {
           "label": "Enrichissement et signaux",
-          "us": "Inclus : chaque contact, avec des signaux (actualités, recrutements...) qui donnent son accroche à l'e-mail",
-          "others": "Pas d'information vérifiée"
+          "us": "Inclus : chaque contact, avec des signaux (un nouveau site, un lancement, un accord...) qui donnent son accroche à l'e-mail",
+          "others": "Selon l'outil"
         },
         {
           "label": "Page de la campagne",
           "us": "Incluse : une par campagne, rédigée à partir de votre site, à vos couleurs, et vous pouvez la modifier",
-          "others": "Pas d'information vérifiée"
+          "others": "Selon l'outil"
         },
         {
           "label": "Qui écrit",

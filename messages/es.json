@@ -94,7 +94,7 @@
         "label": "Una agencia",
         "what": "Recibes informes, no reuniones, y no ves qué se envía en tu nombre.",
         "cost": "750–1.760 €/mes",
-        "costNote": "Precio de entrada que publican 5 agencias francesas (consultado el 16/12/2026)"
+        "costNote": "Precio de entrada que publican 5 agencias (consultado el 16/12/2026)"
       },
       {
         "label": "Una herramienta genérica",
@@ -122,7 +122,7 @@
       },
       {
         "title": "El sistema identifica a tus prospectos",
-        "description": "RevCognition busca empresas que encajan con tu perfil, las enriquece con señales reales (sector, tamaño, actividad, señales de intención) y construye una lista cualificada.",
+        "description": "RevCognition busca empresas que encajan con tu perfil y las enriquece con datos reales: sector, tamaño, el contacto adecuado y señales de intención. Con eso construye una lista cualificada.",
         "time": "Sin intervención tuya"
       },
       {
@@ -166,8 +166,8 @@
           },
           {
             "company": "Consultoría Nexus RR.HH.",
-            "subject": "Tres puestos de RR.HH. abiertos este mes",
-            "signal": "Contratación reciente · hace 4d"
+            "subject": "Nexus abre oficina en Valencia",
+            "signal": "Nueva oficina · hace 4d"
           },
           {
             "company": "Garriga Fiscalidad SL",
@@ -176,6 +176,10 @@
           }
         ]
       }
+    },
+    "signals": {
+      "title": "Qué es una señal de intención",
+      "body": "Algo reciente de la empresa que da un motivo para escribirle hoy: una nueva sede, un lanzamiento, un acuerdo con un socio o una ronda de financiación. El sistema lo busca en sus noticias y en su LinkedIn, lo tiene en cuenta en la nota de encaje de cada empresa y, si lo encuentra, el correo se apoya en ello. Si no hay ninguna, el correo no se la inventa."
     }
   },
   "featuresGrid": {
@@ -194,6 +198,10 @@
       {
         "title": "Un mensaje escrito para cada prospecto",
         "description": "Cada correo se redacta desde cero con el contexto real de tu negocio y del destinatario. Una secuencia de hasta cuatro mensajes, no una plantilla rellenada."
+      },
+      {
+        "title": "Señales de intención en cada empresa",
+        "description": "Antes de escribir, el sistema enriquece cada empresa: sector, tamaño, el contacto adecuado y lo que le ha pasado hace poco, como una nueva sede o un lanzamiento. Esas señales cuentan al elegir a quién escribir, y cada correo da un motivo concreto para escribir hoy."
       },
       {
         "title": "Las respuestas se clasifican solas",
@@ -229,8 +237,8 @@
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre). Y, si la quieres, una página para cada campaña, escrita a partir de tu web.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año. Si lo dejas, caduca y no se cobra nada más.",
-    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras. Mientras tanto tus buzones siguen calentándose; tras una pausa de 7 días o más, los envíos nuevos se reanudan poco a poco, empezando por unos pocos al día.",
-    "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias francesas (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
+    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras.",
+    "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",
@@ -401,7 +409,7 @@
     "pagina": {
       "eyebrow": "Página de campaña",
       "title": "Una página para tu campaña, escrita a partir de tu web.",
-      "intro": "Si quieres que tus correos lleven a una página, la escribimos nosotros. Es una por campaña, no una por persona, y es opcional.",
+      "intro": "Si quieres que tus correos lleven a una página, la escribimos nosotros a partir de lo que ya cuentas en tu web. Es una por campaña, no una por persona, y es opcional.",
       "depth": [
         {
           "title": "Leemos tu web, no inventamos",
@@ -452,8 +460,12 @@
             "description": "Cruza ese perfil sin parar contra varias bases de datos de empresas y puntúa cada una por lo bien que encaja."
           },
           {
-            "title": "Verifica correos y detecta señales de compra",
-            "description": "Localiza al contacto adecuado en cada empresa, verifica su correo antes de escribir y revisa si hay señales recientes, como una contratación."
+            "title": "Verifica los correos",
+            "description": "Localiza al contacto adecuado en cada empresa y verifica su dirección de correo antes de escribir, para que tus envíos no reboten."
+          },
+          {
+            "title": "Enriquece los datos y detecta señales de compra",
+            "description": "Completa cada empresa con lo que le ha pasado hace poco: una nueva sede, un lanzamiento, un acuerdo con un socio. Escribir sobre algo reciente de la empresa te da un motivo concreto para escribir hoy."
           }
         ]
       },
@@ -464,7 +476,7 @@
         },
         {
           "title": "Cuando hay una señal, el mensaje la aprovecha",
-          "body": "El sistema también vigila señales de actividad reciente en la empresa objetivo, como una contratación. Cuando aparece una, el mensaje puede apoyarse en ella —por ejemplo, si la empresa está ampliando su equipo— para llegar en el momento en que tiene más sentido."
+          "body": "El sistema también vigila señales de actividad reciente en la empresa objetivo, como una nueva sede, un lanzamiento o un acuerdo con un socio. Cuando aparece una, el mensaje puede apoyarse en ella: así das un motivo concreto para escribir hoy. Si no hay ninguna, el correo no se la inventa."
         }
       ],
       "oneLiners": [
@@ -486,6 +498,10 @@
         {
           "title": "Calentamiento real, no un interruptor",
           "body": "El dominio empieza con pocos correos al día y sube el volumen poco a poco —de una franja de 4 a 12 diarios en la primera semana hasta el volumen pleno de 50 en unas 5 semanas de envío—. En el panel ves el día de calentamiento y el volumen actual en todo momento."
+        },
+        {
+          "title": "Tú eliges el ritmo de envío",
+          "body": "A velocidad de crucero, el sistema escribe a 50 personas nuevas al día, pero no hace falta llegar ahí: en Ajustes fijas un máximo diario más bajo, de 1 a 50. También puedes pausar la campaña cuando quieras, y tus buzones siguen calentándose mientras tanto. Si la pausa dura 7 días o más, al reanudarla los contactos nuevos vuelven a empezar poco a poco, con unos pocos al día, para cuidar la entrega."
         },
         {
           "title": "Cada respuesta, leída y clasificada",
@@ -664,21 +680,22 @@
       "pagina": {
         "title": "Ejemplo",
         "metaText": "Página de campaña",
-        "domain": "climatiza-norte.example",
-        "company": "Climatiza Norte",
-        "headline": "Mantenimiento de climatización para oficinas, sin sustos en verano",
+        "domain": "revcognition.org",
+        "company": "RevCognition",
+        "headline": "Encuentra a tus clientes sin pasar horas en ello",
         "points": [
-          "Revisión preventiva dos veces al año",
-          "Técnico en menos de 24 horas",
-          "Un solo contrato para todos tus locales"
+          "Sin agencia y sin suscripción: ves cada correo que sale en tu nombre",
+          "Corriges los primeros mensajes y los siguientes recogen tu estilo",
+          "Prueba gratis: 20 mensajes antes de pagar nada"
         ],
-        "trust": "Técnicos propios en toda la región",
+        "trust": "Por defecto, nada sale sin tu visto bueno",
+        "formTitle": "Cuéntanos qué vendes y te respondemos",
         "nameLabel": "Nombre",
         "nameValue": "Laura Martín",
         "emailLabel": "Correo",
         "emailValue": "laura@empresa.example",
-        "button": "Quiero que me llaméis",
-        "note": "Empresa y datos ficticios"
+        "button": "Enviar mi mensaje",
+        "note": "Ejemplo: la página de campaña de RevCognition, con su logo y sus colores"
       }
     }
   },
@@ -978,9 +995,11 @@
       "elsewhere": [
         "Una cuota mensual por el plan",
         "Los créditos de datos para encontrar cada correo",
+        "El enriquecimiento de los contactos con señales de intención, que sirve para saber qué empresas tienen más motivos para escucharte y escribir mensajes de calidad",
         "Los buzones y el dominio de envío, o se envía desde dominios del proveedor",
         "Las horas de quien escribe cada mensaje, si el plan no incluye la IA"
-      ]
+      ],
+      "elsewhereSource": "Fuente de las señales de intención: lemlist las vende como complemento aparte de su plan (lemlist.com/pricing, consultado el 17/12/2026)."
     },
     "comparison": {
       "heading": "Un precio por persona contactada. Todo lo demás va incluido.",
@@ -1000,13 +1019,13 @@
         },
         {
           "label": "Enriquecimiento y señales",
-          "us": "Incluido: cada contacto, con señales (noticias, contrataciones...) que sirven de gancho en el correo",
-          "others": "Sin dato contrastado"
+          "us": "Incluido: cada contacto, con señales (una nueva sede, un lanzamiento, un acuerdo...) que sirven de gancho en el correo",
+          "others": "Según la herramienta"
         },
         {
           "label": "Página de la campaña",
           "us": "Incluida: una por campaña, escrita a partir de tu web, con tus colores, y la puedes modificar",
-          "others": "Sin dato contrastado"
+          "others": "Según la herramienta"
         },
         {
           "label": "Quién escribe",

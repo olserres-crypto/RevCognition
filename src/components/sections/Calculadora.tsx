@@ -59,6 +59,8 @@ export function Calculadora() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+            {/* 139-WEB2 (P1391): fuente de la linea de las senales de intencion. */}
+            <p className="mt-2 text-xs text-[var(--color-slate-light)]">{t("elsewhereSource")}</p>
           </div>
         )}
       </div>

@@ -94,7 +94,7 @@
         "label": "An agency",
         "what": "You get reports, not meetings, and you never see what's sent in your name.",
         "cost": "€750–1,760/month",
-        "costNote": "Entry price listed by 5 French agencies (checked on 16/12/2026)"
+        "costNote": "Entry price listed by 5 agencies (checked on 16/12/2026)"
       },
       {
         "label": "A generic tool",
@@ -122,7 +122,7 @@
       },
       {
         "title": "The system identifies your prospects",
-        "description": "RevCognition finds companies that match your profile, enriches them with real signals (sector, size, activity, intent signals), and builds a qualified list.",
+        "description": "RevCognition looks for companies that match your profile and enriches them with real data: industry, size, the right contact and intent signals. From that, it builds a qualified list.",
         "time": "No effort from you"
       },
       {
@@ -166,8 +166,8 @@
           },
           {
             "company": "Consultoría Nexus RR.HH.",
-            "subject": "Three HR roles open this month",
-            "signal": "Recent hiring · 4d ago"
+            "subject": "Nexus opens an office in Valencia",
+            "signal": "New office · 4d ago"
           },
           {
             "company": "Garriga Fiscalidad SL",
@@ -176,6 +176,10 @@
           }
         ]
       }
+    },
+    "signals": {
+      "title": "What an intent signal is",
+      "body": "Something recent at the company that gives you a reason to write today: a new site, a launch, a partnership or a funding round. The system looks for it in their news and on their LinkedIn, counts it in each company's fit score and, if it finds one, the email builds on it. If there is none, the email doesn't make one up."
     }
   },
   "featuresGrid": {
@@ -194,6 +198,10 @@
       {
         "title": "A message written for each prospect",
         "description": "Every email is written from scratch with the real context of your business and the recipient. A sequence of up to four messages, not a filled-in template."
+      },
+      {
+        "title": "Intent signals for every company",
+        "description": "Before writing, the system enriches each company: industry, size, the right contact and what happened there recently, like a new site or a launch. Those signals count when choosing who to write to, and every email gives a concrete reason to write today."
       },
       {
         "title": "Replies sort themselves",
@@ -229,8 +237,8 @@
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close). And, if you want it, a page for each campaign, written from your website.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged.",
-    "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like. Your mailboxes keep warming up in the meantime; after a pause of 7 days or more, new sends resume gradually, starting with a few a day.",
-    "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 French agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
+    "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like.",
+    "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
     "perSend": "{value} / credit",
@@ -401,7 +409,7 @@
     "pagina": {
       "eyebrow": "Campaign page",
       "title": "A page for your campaign, written from your website.",
-      "intro": "If you want your emails to lead to a page, we write it. There is one per campaign, not one per person, and it is optional.",
+      "intro": "If you want your emails to lead to a page, we write it from what your website already says. It's one per campaign, not one per person, and it's optional.",
       "depth": [
         {
           "title": "We read your website, we don't make things up",
@@ -452,8 +460,12 @@
             "description": "Matches that profile non-stop against several company databases and scores each one on how well it fits."
           },
           {
-            "title": "Verifies emails and detects buying signals",
-            "description": "Finds the right contact at each company, verifies their email before writing, and checks for recent signals, like a new hire."
+            "title": "Verifies emails",
+            "description": "Finds the right contact at each company and verifies their email address before writing, so your sends don't bounce."
+          },
+          {
+            "title": "Enriches the data and detects buying signals",
+            "description": "Completes each company with what happened there recently: a new site, a launch, a partnership. Writing about something recent at the company gives you a concrete reason to write today."
           }
         ]
       },
@@ -464,7 +476,7 @@
         },
         {
           "title": "When there's a signal, the message uses it",
-          "body": "The system also watches for recent activity signals at the target company, like a new hire. When one appears, the message can build on it — for example, if the company is expanding its sales team — to land at the moment it matters most."
+          "body": "The system also watches for recent activity signals at the target company, like a new site, a launch or a partnership. When one appears, the message can build on it: that gives you a concrete reason to write today. If there is none, the email doesn't make one up."
         }
       ],
       "oneLiners": [
@@ -486,6 +498,10 @@
         {
           "title": "Real warm-up, not a switch",
           "body": "The domain starts with a few emails a day and ramps up the volume gradually — from a range of 4 to 12 a day in the first week to a full volume of 50 over about 5 weeks of sending. The dashboard always shows the warm-up day and the current volume."
+        },
+        {
+          "title": "You choose the sending pace",
+          "body": "At cruising speed, the system writes to 50 new people a day, but you don't have to go that far: in Settings you set a lower daily maximum, from 1 to 50. You can also pause the campaign whenever you like, and your mailboxes keep warming up in the meantime. If the pause lasts 7 days or more, when you resume, new contacts start again gradually, with a few a day, to protect deliverability."
         },
         {
           "title": "Every reply, read and classified",
@@ -664,21 +680,22 @@
       "pagina": {
         "title": "Example",
         "metaText": "Campaign page",
-        "domain": "northcool.example",
-        "company": "NorthCool Services",
-        "headline": "Office air conditioning maintenance, with no summer surprises",
+        "domain": "revcognition.org",
+        "company": "RevCognition",
+        "headline": "Find your clients without spending hours on it",
         "points": [
-          "Preventive check twice a year",
-          "A technician within 24 hours",
-          "One contract for all your sites"
+          "No agency, no subscription: you see every email sent in your name",
+          "You correct the first messages and the next ones pick up your style",
+          "Free trial: 20 messages before you pay anything"
         ],
-        "trust": "Our own technicians across the region",
+        "trust": "By default, nothing goes out without your approval",
+        "formTitle": "Tell us what you sell and we'll get back to you",
         "nameLabel": "Name",
         "nameValue": "Laura Martin",
         "emailLabel": "Email",
         "emailValue": "laura@company.example",
-        "button": "Call me back",
-        "note": "Fictitious company and data"
+        "button": "Send my message",
+        "note": "Example: RevCognition's own campaign page, with its logo and colours"
       }
     }
   },
@@ -978,9 +995,11 @@
       "elsewhere": [
         "A monthly fee for the plan",
         "Data credits to find each email address",
+        "Enriching contacts with intent signals, which tells you which companies have the most reason to listen and helps write quality messages",
         "The mailboxes and the sending domain, or sending happens from the provider's domains",
         "The hours spent writing each message, if the plan doesn't include AI"
-      ]
+      ],
+      "elsewhereSource": "Source for intent signals: lemlist sells them as an add-on on top of its plan (lemlist.com/pricing, checked on 17/12/2026)."
     },
     "comparison": {
       "heading": "One price per person contacted. Everything else is included.",
@@ -1000,13 +1019,13 @@
         },
         {
           "label": "Enrichment and signals",
-          "us": "Included: each contact, with signals (news, hiring...) that give the email its hook",
-          "others": "No verified information"
+          "us": "Included: each contact, with signals (a new site, a launch, a partnership...) that give the email its hook",
+          "others": "Depends on the tool"
         },
         {
           "label": "Campaign page",
           "us": "Included: one per campaign, written from your website, in your colors, and you can edit it",
-          "others": "No verified information"
+          "others": "Depends on the tool"
         },
         {
           "label": "Who writes",

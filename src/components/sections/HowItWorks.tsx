@@ -143,6 +143,16 @@ export function HowItWorks() {
             );
           })}
         </div>
+
+        {/* 139-WEB2 (P1391): bloque pequeno propio sobre enriquecimiento y senales de intencion. */}
+        <Reveal
+          y={12}
+          duration={0.4}
+          className="mt-12 sm:ml-16 max-w-2xl rounded-xl border border-[var(--color-warm)]/30 bg-[var(--color-warm)]/10 px-5 py-4"
+        >
+          <h3 className="text-base font-semibold text-[var(--color-ink)] mb-1.5">{t("signals.title")}</h3>
+          <p className="text-sm text-[var(--color-slate)] leading-relaxed">{t("signals.body")}</p>
+        </Reveal>
       </div>
     </section>
   );

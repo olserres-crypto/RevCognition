@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/ui/Reveal";
 import { MockupShell, MockupRow } from "@/components/ui/MockupShell";
+import { Logo } from "@/components/ui/Logo";
 
 /* ---------- Mockups (datos ficticios .example) ---------- */
 
@@ -113,31 +114,33 @@ function MockupClientes() {
   );
 }
 
-// B-2979 (P1389): ejemplo visual de la pagina de campana. Empresa y datos ficticios (.example).
+// B-2979 (P1389); 139-WEB2 (P1391): ejemplo visual de la pagina de campana con la landing
+// propia de RevCognition (logo y violeta de la marca), con los textos corregidos en M5:
+// formulario de contacto, sin precio ni promesa de analisis. Correo de ejemplo ficticio (.example).
 function MockupPagina() {
   const t = useTranslations("producto.mockups.pagina");
   const puntos = t.raw("points") as string[];
   return (
     <MockupShell icon="✦" title={t("title")} meta={{ text: t("metaText") }}>
-      <div className="px-4 pt-3 pb-1 text-[10px] text-[var(--color-slate-light)] tabular-nums">{t("domain")}</div>
-      <div className="px-4 pb-4 flex flex-col gap-3">
-        <div className="flex items-center gap-2">
-          <span aria-hidden="true" className="w-6 h-6 rounded-md bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
-            {t("company").charAt(0)}
-          </span>
-          <span className="text-[11px] font-semibold text-[var(--color-ink)]">{t("company")}</span>
-        </div>
-        <div className="text-[13px] font-semibold leading-snug text-[var(--color-ink)]">{t("headline")}</div>
+      <div className="px-4 pt-3 pb-2 flex items-center justify-between">
+        <Logo size="nav" className="text-[15px] text-[var(--color-ink)]" />
+        <span className="text-[10px] text-[var(--color-slate-light)] tabular-nums">{t("domain")}</span>
+      </div>
+      <div className="bg-[var(--color-warm)] px-4 py-4 flex flex-col gap-2.5">
+        <div className="text-[14px] font-semibold leading-snug text-white">{t("headline")}</div>
         <ul className="flex flex-col gap-1.5">
           {puntos.map((p) => (
-            <li key={p} className="flex gap-2 text-[11px] text-[var(--color-slate)] leading-snug">
-              <span aria-hidden="true" className="mt-1 w-1.5 h-1.5 rounded-full bg-[var(--color-warm)] shrink-0" />
+            <li key={p} className="flex gap-2 text-[11px] text-white/90 leading-snug">
+              <span aria-hidden="true" className="mt-1 w-1.5 h-1.5 rounded-full bg-white shrink-0" />
               {p}
             </li>
           ))}
         </ul>
-        <div className="text-[10px] text-[var(--color-slate-light)]">{t("trust")}</div>
+      </div>
+      <div className="px-4 pt-3 pb-4 flex flex-col gap-3">
+        <div className="text-[10px] font-medium text-[var(--color-warm)]">{t("trust")}</div>
         <div className="flex flex-col gap-2 border-t border-[var(--color-border)] pt-3">
+          <div className="text-[11px] font-semibold text-[var(--color-ink)]">{t("formTitle")}</div>
           <MockupRow label={t("nameLabel")} value={t("nameValue")} />
           <MockupRow label={t("emailLabel")} value={t("emailValue")} />
           <span aria-hidden="true" className="h-8 rounded-lg bg-[var(--color-warm)] text-white text-[11px] font-semibold flex items-center justify-center">
@@ -194,7 +197,7 @@ function HowEncuentra() {
       <p className="text-[var(--color-ink)] text-base leading-relaxed mb-8 max-w-2xl">
         {t("intro")}
       </p>
-      <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-6">
+      <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-6">
         {steps.map((step, i) => (
           <Reveal
             as="li"
@@ -232,7 +235,7 @@ function ThemeBlock({
   mockupOnMobile = false,
 }: {
   id: string;
-  band: "paper" | "surface";
+  band: "paper" | "surface" | "violet";
   eyebrow: string;
   title: string;
   intro: string;
@@ -245,7 +248,7 @@ function ThemeBlock({
   return (
     <section
       id={id}
-      className={`scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 ${band === "surface" ? "bg-[var(--color-surface)]" : ""}`}
+      className={`scroll-mt-20 md:scroll-mt-32 py-16 sm:py-24 ${band === "surface" ? "bg-[var(--color-surface)]" : band === "violet" ? "bg-[var(--color-warm)]/25" : ""}`}
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-[var(--color-warm)] mb-4">
@@ -453,7 +456,7 @@ export function Producto() {
 
       <ThemeBlock
         id="setup"
-        band="surface"
+        band="violet" // 139-WEB2 (P1391): el violeta de «Precios» en la portada y en /precios
         eyebrow={t("setup.eyebrow")}
         title={t("setup.title")}
         intro={t("setup.intro")}
