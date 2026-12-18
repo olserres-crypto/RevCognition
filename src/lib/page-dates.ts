@@ -10,6 +10,9 @@ export const PAGE_DATES: Record<string, string> = {
   "/precios": "2026-12-18",
   "/privacy": "2026-12-18",
   "/legal": "2026-12-11",
-  "/cookies": "2026-10-03",
+  // carril-139-PLAUSIBLE-LEGAL: FECHA PROVISIONAL (18-dic, dia en que se preparo). Cookies 1.1 lleva la
+  // frase de Plausible (doc 07 §7.2) y sale JUNTO a la activacion (`carril-139-PLAUSIBLE`). El dia que se
+  // publique, cambia ESTA fecha y la de `cookies.version` en messages/{es,fr,en}.json (mismo dia).
+  "/cookies": "2026-12-18",
   "/opt-out": "2026-10-13",
 };

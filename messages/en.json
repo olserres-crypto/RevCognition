@@ -740,8 +740,12 @@
             "body": "Emails sent with the platform may record whether a link is clicked and, depending on the recipient's country, whether the message is opened. This is used to avoid following up with people who show no interest and to protect sending quality."
           },
           {
+            "label": "Audience measurement.",
+            "body": "We measure visits to the website and use of the application with Plausible Analytics: pages viewed, where the visit came from, clicks on buttons and which frequently asked questions are opened. It uses no cookies and stores nothing on your device. Your IP address is used only at the moment of the visit, to count visitors and place the visit by country, region and city, and it is not stored. We do not identify you or follow your browsing on other sites. This data is processed in the European Union."
+          },
+          {
             "label": "Visits to this website",
-            "body": "measured with Cloudflare Web Analytics, which counts page views without cookies and without identifying visitors."
+            "body": "also measured with Cloudflare Web Analytics, which counts page views without cookies and without identifying visitors."
           },
           {
             "label": "Opt-out form",
@@ -921,7 +925,7 @@
     "eyebrow": "Cookie policy",
     "heading": "A single first-party cookie, and it doesn't track you.",
     "intro": "Which cookies revcognition.com may set, what for, and how to delete them. This policy covers this website only, not the platform (<appLink>app.revcognition.com</appLink>).",
-    "version": "Version 1.0 · 3 October 2026",
+    "version": "Version 1.1 · 18 December 2026",
     "backLink": "← Back to home",
     "sections": [
       {
@@ -939,7 +943,7 @@
       },
       {
         "heading": "What we don't use",
-        "body": "No analytics, advertising or social media cookies. We measure visits with Cloudflare Web Analytics, which uses no cookies and does not identify visitors. That's why you see no consent banner: there is nothing to consent to."
+        "body": "No analytics, advertising or social media cookies. We measure visits with Cloudflare Web Analytics, which uses no cookies and does not identify visitors. To measure visits we also use Plausible Analytics, which sets no cookies and stores nothing on your device. That's why you see no consent banner: there is nothing to consent to."
       },
       {
         "heading": "How to delete them",
