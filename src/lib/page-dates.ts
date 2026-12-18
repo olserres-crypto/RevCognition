@@ -8,7 +8,7 @@ export const PAGE_DATES: Record<string, string> = {
   "": "2026-12-18",
   "/producto": "2026-12-18",
   "/precios": "2026-12-18",
-  "/privacy": "2026-12-04",
+  "/privacy": "2026-12-18",
   "/legal": "2026-12-11",
   "/cookies": "2026-10-03",
   "/opt-out": "2026-10-13",

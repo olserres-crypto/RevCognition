@@ -712,7 +712,7 @@
     "eyebrow": "Política de privacidad",
     "heading": "Tratamos tus datos como nos gustaría que trataran los nuestros.",
     "intro": "Texto en lenguaje claro. Si necesitas la versión legal completa o quieres ejercer cualquiera de tus derechos, escríbenos a <email>privacy@revcognition.com</email>.",
-    "version": "Versión 2.5 · 4 de diciembre de 2026",
+    "version": "Versión 2.6 · 18 de diciembre de 2026",
     "backLink": "← Volver al inicio",
     "sections": [
       {
@@ -812,7 +812,8 @@
         "body": "El mínimo necesario. Las solicitudes de análisis se archivan durante 12 meses para poder responder a posibles dudas posteriores. Los datos fiscales asociados a pagos se conservan durante el plazo legal contable.",
         "paragraphs": [
           "<strong>Contactos profesionales:</strong> antes de escribirte comprobamos que tus datos profesionales siguen vigentes. En todo caso, los eliminamos a los 36 meses de haberlos obtenido o de tu última interacción con un correo (una respuesta o un clic).",
-          "<strong>Si te das de baja o te opones:</strong> conservamos solo el dato mínimo necesario para no volver a escribirte."
+          "<strong>Si te das de baja o te opones:</strong> conservamos solo el dato mínimo necesario para no volver a escribirte.",
+          "<strong>Si ejerces un derecho</strong> (acceso, supresión u otro): conservamos tu solicitud y nuestra respuesta durante 3 años, para poder acreditar que la atendimos."
         ]
       },
       {
