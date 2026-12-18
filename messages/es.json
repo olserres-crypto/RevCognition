@@ -712,7 +712,7 @@
     "eyebrow": "Política de privacidad",
     "heading": "Tratamos tus datos como nos gustaría que trataran los nuestros.",
     "intro": "Texto en lenguaje claro. Si necesitas la versión legal completa o quieres ejercer cualquiera de tus derechos, escríbenos a <email>privacy@revcognition.com</email>.",
-    "version": "Versión 2.5 · 4 de diciembre de 2026",
+    "version": "Versión 2.6 · 18 de diciembre de 2026",
     "backLink": "← Volver al inicio",
     "sections": [
       {
@@ -740,8 +740,12 @@
             "body": "Los correos enviados con la plataforma pueden registrar si se hace clic en un enlace y, según el país del destinatario, si se abre el mensaje. Sirve para no insistir a quien no muestra interés y para cuidar la calidad de los envíos."
           },
           {
+            "label": "Medición de visitas.",
+            "body": "Medimos las visitas a la web y el uso de la aplicación con Plausible Analytics: páginas vistas, origen de la visita, clics en botones y preguntas frecuentes que se abren. No usa cookies ni guarda nada en tu dispositivo. Tu dirección IP se utiliza solo en el momento de la visita, para contar visitantes y situar la visita por país, región y ciudad, y no se guarda. No te identificamos ni seguimos tu navegación en otros sitios. Estos datos se tratan en la Unión Europea."
+          },
+          {
             "label": "Visitas a esta web",
-            "body": "medidas con Cloudflare Web Analytics, que cuenta páginas vistas sin cookies y sin identificar a quien visita."
+            "body": "medidas también con Cloudflare Web Analytics, que cuenta páginas vistas sin cookies y sin identificar a quien visita."
           },
           {
             "label": "Formulario de baja",
@@ -812,7 +816,8 @@
         "body": "El mínimo necesario. Las solicitudes de análisis se archivan durante 12 meses para poder responder a posibles dudas posteriores. Los datos fiscales asociados a pagos se conservan durante el plazo legal contable.",
         "paragraphs": [
           "<strong>Contactos profesionales:</strong> antes de escribirte comprobamos que tus datos profesionales siguen vigentes. En todo caso, los eliminamos a los 36 meses de haberlos obtenido o de tu última interacción con un correo (una respuesta o un clic).",
-          "<strong>Si te das de baja o te opones:</strong> conservamos solo el dato mínimo necesario para no volver a escribirte."
+          "<strong>Si te das de baja o te opones:</strong> conservamos solo el dato mínimo necesario para no volver a escribirte.",
+          "<strong>Si ejerces un derecho</strong> (acceso, supresión u otro): conservamos tu solicitud y nuestra respuesta durante 3 años, para poder acreditar que la atendimos."
         ]
       },
       {
@@ -920,7 +925,7 @@
     "eyebrow": "Política de cookies",
     "heading": "Una sola cookie propia, y no sirve para seguirte.",
     "intro": "Qué cookies puede instalar revcognition.com, para qué y cómo eliminarlas. Esta política cubre solo esta web, no la plataforma (<appLink>app.revcognition.com</appLink>).",
-    "version": "Versión 1.0 · 3 de octubre de 2026",
+    "version": "Versión 1.1 · 18 de diciembre de 2026",
     "backLink": "← Volver al inicio",
     "sections": [
       {
@@ -938,7 +943,7 @@
       },
       {
         "heading": "Lo que no usamos",
-        "body": "Ni cookies de analítica, ni de publicidad, ni de redes sociales. Medimos las visitas con Cloudflare Web Analytics, que no usa cookies ni identifica a quien visita. Por eso no ves un aviso de consentimiento: no hay nada que consentir."
+        "body": "Ni cookies de analítica, ni de publicidad, ni de redes sociales. Medimos las visitas con Cloudflare Web Analytics, que no usa cookies ni identifica a quien visita. Para medir las visitas usamos también Plausible Analytics, que no instala cookies ni guarda nada en tu dispositivo. Por eso no ves un aviso de consentimiento: no hay nada que consentir."
       },
       {
         "heading": "Cómo eliminarlas",
