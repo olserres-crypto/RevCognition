@@ -740,12 +740,12 @@
             "body": "Emails sent with the platform may record whether a link is clicked and, depending on the recipient's country, whether the message is opened. This is used to avoid following up with people who show no interest and to protect sending quality."
           },
           {
-            "label": "Audience measurement.",
-            "body": "We measure visits to the website and use of the application with Plausible Analytics: pages viewed, where the visit came from, clicks on buttons and which frequently asked questions are opened. It uses no cookies and stores nothing on your device. Your IP address is used only at the moment of the visit, to count visitors and place the visit by country, region and city, and it is not stored. We do not identify you or follow your browsing on other sites. This data is processed in the European Union."
+            "label": "Visits to this website",
+            "body": "measured with Cloudflare Web Analytics, which counts page views without cookies and without identifying visitors."
           },
           {
-            "label": "Visits to this website",
-            "body": "also measured with Cloudflare Web Analytics, which counts page views without cookies and without identifying visitors."
+            "label": "Audience measurement.",
+            "body": "We measure visits to the website and use of the application with Plausible Analytics: pages viewed, where the visit came from, clicks on buttons and which frequently asked questions are opened. It uses no cookies and stores nothing on your device. Your IP address is used only at the moment of the visit, to count visitors and place the visit by country, region and city, and it is not stored. We do not identify you or follow your browsing on other sites. This data is processed in the European Union."
           },
           {
             "label": "Opt-out form",
@@ -775,6 +775,10 @@
           {
             "label": "Hosting of this website and cookieless visit measurement",
             "body": "— Cloudflare. Global network."
+          },
+          {
+            "label": "Audience measurement for the website and the platform",
+            "body": "— Plausible Analytics, in the European Union (Germany and Finland)."
           },
           {
             "label": "Payment for the packs",

@@ -740,12 +740,12 @@
             "body": "Les e-mails envoyés avec la plateforme peuvent enregistrer si l'on clique sur un lien et, selon le pays du destinataire, si le message est ouvert. Cela sert à ne pas relancer les personnes qui ne montrent pas d'intérêt et à préserver la qualité des envois."
           },
           {
-            "label": "Mesure d'audience.",
-            "body": "Nous mesurons les visites du site et l'utilisation de l'application avec Plausible Analytics : pages vues, origine de la visite, clics sur les boutons et questions fréquentes ouvertes. Cet outil n'utilise pas de cookies et n'enregistre rien sur votre appareil. Votre adresse IP sert uniquement au moment de la visite, pour compter les visiteurs et situer la visite par pays, région et ville ; elle n'est pas conservée. Nous ne vous identifions pas et ne suivons pas votre navigation sur d'autres sites. Ces données sont traitées dans l'Union européenne."
+            "label": "Visites de ce site",
+            "body": "mesurées avec Cloudflare Web Analytics, qui compte les pages vues sans cookies et sans identifier les visiteurs."
           },
           {
-            "label": "Visites de ce site",
-            "body": "mesurées également avec Cloudflare Web Analytics, qui compte les pages vues sans cookies et sans identifier les visiteurs."
+            "label": "Mesure d'audience.",
+            "body": "Nous mesurons les visites du site et l'utilisation de l'application avec Plausible Analytics : pages vues, origine de la visite, clics sur les boutons et questions fréquentes ouvertes. Cet outil n'utilise pas de cookies et n'enregistre rien sur votre appareil. Votre adresse IP sert uniquement au moment de la visite, pour compter les visiteurs et situer la visite par pays, région et ville ; elle n'est pas conservée. Nous ne vous identifions pas et ne suivons pas votre navigation sur d'autres sites. Ces données sont traitées dans l'Union européenne."
           },
           {
             "label": "Formulaire de désinscription",
@@ -775,6 +775,10 @@
           {
             "label": "Hébergement de ce site et mesure d'audience sans cookies",
             "body": "— Cloudflare. Réseau mondial."
+          },
+          {
+            "label": "Mesure d'audience du site et de la plateforme",
+            "body": "— Plausible Analytics, dans l'Union européenne (Allemagne et Finlande)."
           },
           {
             "label": "Paiement des packs",
