@@ -8,6 +8,8 @@ import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
 import {SiteJsonLd} from "@/components/JsonLd";
+import {PlausibleEvents} from "@/components/analytics/PlausibleEvents";
+import {PLAUSIBLE_INIT, plausibleScriptProps} from "@/lib/plausible";
 import "../globals.css";
 
 // B-2969 (1449A, 1459B): sin su «si», los textos comparativos y los de la propuesta de precios
@@ -103,6 +105,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const t = await getTranslations({locale, namespace: "a11y"});
+  const plausible = plausibleScriptProps();
   const cfAnalyticsToken = process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN;
 
   // La variable de next/font va en <html>, NO en <body>: el @theme de Tailwind v4
@@ -123,6 +126,13 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={await clientMessages(locale)}>
           <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
+        {plausible ? (
+          <>
+            <script {...plausible} />
+            <script dangerouslySetInnerHTML={{__html: PLAUSIBLE_INIT}} />
+            <PlausibleEvents />
+          </>
+        ) : null}
         {cfAnalyticsToken ? (
           <script
             defer

@@ -113,6 +113,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
                 <div className="flex flex-col gap-2 pt-2">
                   <Button
                     variant="ink-solid"
+                    track={`pack_clicked_${pack.plan}`}
                     href={appUrl("/", "pricing", {plan: pack.plan})}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -122,6 +123,7 @@ export function Pricing({ detailed = false }: { detailed?: boolean } = {}) {
                   </Button>
                   <a
                     href={CAL_15MIN_URL}
+                    data-track="cal_15min_clicked"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full py-2.5 px-4 text-sm text-center rounded-md text-[var(--color-slate)] hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"

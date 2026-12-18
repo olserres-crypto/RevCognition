@@ -10,7 +10,9 @@
     "i18n:check": "node scripts/check-i18n-parity.mjs",
     "check:hero-ssr": "node scripts/check-hero-ssr.mjs",
     "check:faq": "node scripts/check-faq-condicion.mjs",
-    "check:live": "node scripts/check-live.mjs"
+    "check:live": "node scripts/check-live.mjs",
+    "test:plausible": "node --test scripts/plausible.test.ts",
+    "check:plausible-off": "node scripts/check-plausible-off.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
