@@ -48,7 +48,8 @@ jobs:
           NODE_ENV: production
           NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
           # B-2968 / P1400 punto 8: URL del script propio del sitio (https://plausible.io/js/pa-<id>.js).
-          # Variable de repositorio SIN crear = vacia = Plausible APAGADO (ni script, ni CSP).
+          # Variable de repositorio SIN crear = vacia = Plausible APAGADO (ni script, ni CSP). Valor: nota de
+          # activacion B-2968 en Growth_Engine (P1401).
           NEXT_PUBLIC_PLAUSIBLE_SCRIPT_SRC: ${{ vars.PLAUSIBLE_SCRIPT_SRC }}
 
       - name: Deploy to Cloudflare Pages

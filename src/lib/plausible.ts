@@ -2,7 +2,7 @@
 // la URL del script PROPIO del sitio que da la cuenta (`https://plausible.io/js/pa-<id>.js`, P1400
 // punto 8; ya no `script.js` + `data-domain`). En el build sale de la variable de repositorio
 // PLAUSIBLE_SCRIPT_SRC (.github/workflows/deploy.yml). Vacia, ausente o con otra forma = apagado:
-// ni script, ni CSP, ni peticion. HUECO: el <id> aun no ha llegado; no se inventa.
+// ni script, ni CSP, ni peticion. El valor (P1401) va en la nota de activacion, no en el codigo.
 // Plan Starter: eventos sin propiedades, asi que cada pregunta o pack es un OBJETIVO distinto
 // (`faq_opened_pregunta-3`, `pack_clicked_pack_600`). Sin datos personales en ningun nombre.
 // Fichero sin dependencias: lo ejecuta tambien `node --test` (scripts/plausible.test.ts).
@@ -25,11 +25,12 @@ export function plausibleScriptProps(src: string = plausibleScriptSrc()) {
   return {async: true as const, src};
 }
 
-// Fragmento de la cuenta (P1400 punto 8), tal cual: cola hasta que carga el script y `init()`.
+// Fragmento de la cuenta (P1401), literal: cola hasta que carga el script y `init()`. Va inline:
+// el CSP de la web ya lleva 'unsafe-inline' en script-src (paginas estaticas sin nonce).
 // El `||` lo hace valido en cualquier orden respecto al script asincrono.
 export const PLAUSIBLE_INIT =
   "window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)}," +
-  "plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()";
+  "plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init()";
 
 /** Origenes que el CSP debe admitir: [] si esta apagado (el CSP no cambia). */
 export function plausibleCspSources(src: string = plausibleScriptSrc()): string[] {

@@ -37,6 +37,13 @@ test("encendido: script propio del sitio, async, y CSP solo en script-src y conn
   assert.deepEqual(hit, ["script-src", "connect-src"]);
 });
 
+test("P1401: la URL real de la cuenta enciende; el fragmento es el literal de la cuenta", () => {
+  const real = "https://plausible.io/js/pa-uEoTM082B-EVA3nv1RfL_.js";
+  assert.equal(plausibleScriptSrc(real), real);
+  assert.equal(PLAUSIBLE_INIT,
+    "window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init()");
+});
+
 test("init: el fragmento crea la cola y llama a plausible.init()", () => {
   const g = globalThis as {plausible?: {(...a: unknown[]): void; q?: unknown[][]; o?: unknown; init?: unknown}};
   delete g.plausible;
