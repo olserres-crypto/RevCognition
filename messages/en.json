@@ -37,7 +37,7 @@
       "items": [
         "20 messages written for real companies in your market, in 4 batches of 5.",
         "You correct each batch; the next one picks up your corrections.",
-        "A page for your campaign, written from your website, that you edit as you like (if you choose that option).",
+        "A landing page for your campaign, written from your website, that you edit as you like (if you choose that option).",
         "The whole process takes only a few minutes a day."
       ],
       "after": "To send: from €100 ex. VAT (sending domain €20 a year + 100 credits)."
@@ -212,8 +212,8 @@
         "description": "Your emails go out across six mailboxes, included with the sending domain: you don't buy any. Each has a real name and title, to protect the domain's reputation."
       },
       {
-        "title": "Your campaign page, with nothing to design",
-        "description": "If you want your emails to lead to a page, the AI writes a single one for your whole campaign from your website, with your logo, your colours and a form each contact sees already filled in with their details. You edit it as you like before publishing it. You see it in the free trial if you choose that option, or generate it later from Settings. If someone fills in the form or replies with interest, their sequence pauses and we let you know."
+        "title": "Your campaign landing page, with nothing to design",
+        "description": "If you want your emails to lead to a landing page, the AI writes a single one for your whole campaign from your website, with your logo, your colours and a form each contact sees already filled in with their details. You edit it as you like before publishing it. You see it in the free trial if you choose that option, or generate it later from Settings. If someone fills in the form or replies with interest, their sequence pauses and we let you know."
       },
       {
         "title": "In your market's language",
@@ -235,7 +235,7 @@
     "heading": "€0.50 to €0.80 per credit. The bigger the pack, the cheaper each one gets.",
     "intro": "You don't pay for seats or tools. You pay per credit: 1 credit = 1 new person who receives your first email (if it bounces, the credit comes back automatically), and the follow-ups in that same sequence don't cost extra. If they reply, the sequence stops. If not, it ends with one last closing email.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
-    "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close). And, if you want it, a page for each campaign, written from your website.",
+    "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close). And, if you want it, a landing page for each campaign, written from your website.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged.",
     "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like.",
     "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
@@ -271,7 +271,7 @@
         "Automatic domain warm-up: volume ramps up gradually to reach full volume over about 5 weeks of sending",
         "Six senders with their own name and signature",
         "Direct booking on your calendar (Cal.com)",
-        "If you choose it, a page for your campaign, written by AI from your website, which you tailor before publishing it"
+        "If you choose it, a landing page for your campaign, written by AI from your website, which you tailor before publishing it"
       ]
     },
     "fiscalNote": "Prices exclude tax: VAT or other applicable taxes are added to the invoice based on your company's country.",
@@ -314,7 +314,7 @@
         "setup": "Getting started",
         "diaADia": "Day to day",
         "clientes": "Your leads",
-        "pagina": "Campaign page",
+        "pagina": "Landing page",
         "motor": "The engine",
         "entregabilidad": "Deliverability",
         "faq": "FAQ"
@@ -334,8 +334,8 @@
           "body": "When you buy, you choose a dedicated domain for your outreach: your main domain is never touched. The system authenticates it (SPF, DKIM, DMARC) and builds its reputation from zero, with no shared IP. It's then ready for your first emails, which go out gradually as it warms up. What you approved in the trial stays queued and goes out once the domain is ready, after each contact is rechecked."
         },
         {
-          "title": "Every click lands on a page of yours, with nothing to design",
-          "body": "If you choose the campaign page, once your campaign goes live a page with your logo, your colours and what you offer, written from your profile, goes up on its own on the same sending domain as your campaign. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the page before your campaign goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own page, your emails link there instead."
+          "title": "Every click goes to a landing page of yours, with nothing to design",
+          "body": "If you choose the landing page, once your campaign goes live a landing page with your logo, your colours and what you offer, written from your profile, goes up on its own on the same sending domain as your campaign. Anyone who clicks an email finds your company instead of an empty address. They can contact you right there, through a form that notifies you by email or your booking button if you have one. If they fill in the form, their sequence pauses: they get no further email after writing to you. You design and host nothing. You review the landing page before your campaign goes live and change copy, logo or colour from Settings whenever you like. It shows in English, Spanish or French depending on the visitor's language and links to your website and your legal pages. If you don't choose it, the domain shows a short card with your company name and a link to your website; and if you'd rather use your own landing page, your emails link there instead."
         }
       ],
       "oneLiners": [
@@ -400,16 +400,16 @@
           "body": "We prepare the form from what your website offers. You change its wording whenever you like. If someone fills it in, we let you know and their sequence pauses."
         },
         {
-          "title": "A page for your campaign, if you want one",
-          "body": "If you would rather your emails lead to a page, we write it from your website: the next section explains how. It is one option: your emails can also ask for a reply or a meeting."
+          "title": "A landing page for your campaign, if you want one",
+          "body": "If you would rather your emails lead to a landing page, we write it from your website: the next section explains how. It is one option: your emails can also ask for a reply or a meeting."
         }
       ],
       "oneLiners": []
     },
     "pagina": {
-      "eyebrow": "Campaign page",
-      "title": "A page for your campaign, written from your website.",
-      "intro": "If you want your emails to lead to a page, we write it from what your website already says. It's one per campaign, not one per person, and it's optional.",
+      "eyebrow": "Landing page",
+      "title": "A landing page for your campaign, written from your website.",
+      "intro": "If you want your emails to lead to a landing page, we write it from what your website already says. It's one per campaign, not one per person, and it's optional.",
       "depth": [
         {
           "title": "We read your website, we don't make things up",
@@ -435,7 +435,7 @@
         },
         {
           "title": "One per campaign",
-          "body": "Every contact in the campaign sees the same page, each with their own details in the form."
+          "body": "Every contact in the campaign sees the same landing page, each with their own details in the form."
         }
       ]
     },
@@ -553,7 +553,7 @@
         },
         {
           "q": "What's in the free trial?",
-          "a": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a page, we also write your campaign page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
+          "a": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a landing page, we also write your campaign landing page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you."
         },
         {
           "q": "What does the system learn from my corrections?",
@@ -577,7 +577,7 @@
         },
         {
           "q": "What do people see when they click a link in my emails?",
-          "a": "Your company. If you choose the campaign page, once your campaign is live there is a page on the same sending domain as your campaign with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a campaign page, you can use it instead."
+          "a": "Your company. If you choose the landing page, once your campaign is live there is a landing page on the same sending domain as your campaign with your logo, your colours, what you offer and a form to contact you: visitors know who is writing to them and can reply without looking you up. If you don't choose it, the domain shows a short card with your company name and a link to your website. If you already have a landing page, you can use it instead."
         }
       ]
     },
@@ -679,7 +679,7 @@
       },
       "pagina": {
         "title": "Example",
-        "metaText": "Campaign page",
+        "metaText": "Landing page",
         "domain": "revcognition.org",
         "company": "RevCognition",
         "headline": "Find your clients without spending hours on it",
@@ -695,7 +695,7 @@
         "emailLabel": "Email",
         "emailValue": "laura@company.example",
         "button": "Send my message",
-        "note": "Example: RevCognition's own campaign page, with its logo and colours"
+        "note": "Example: RevCognition's own landing page, with its logo and colours"
       }
     }
   },
@@ -1011,7 +1011,7 @@
     },
     "comparison": {
       "heading": "One price per person contacted. Everything else is included.",
-      "subtitle": "Contacts with a verified email, signals for each one, writing, your campaign page, a domain dedicated to your company, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
+      "subtitle": "Contacts with a verified email, signals for each one, writing, your campaign landing page, a domain dedicated to your company, 6 mailboxes and 3 follow-ups. No subscription and no credits spent on searching.",
       "colUs": "RevCognition",
       "colOthers": "Other email prospecting tools (most common)",
       "rows": [
@@ -1031,7 +1031,7 @@
           "others": "Depends on the tool"
         },
         {
-          "label": "Campaign page",
+          "label": "Landing page",
           "us": "Included: one per campaign, written from your website, in your colors, and you can edit it",
           "others": "Depends on the tool"
         },
@@ -1059,7 +1059,7 @@
       "note": "Comparing with another tool? Add up the plan, the data credits, the mailboxes, the domain and the hours spent writing.",
       "source": "Indicative comparison, based on the prices published by five email prospecting tools, checked on 16/12/2026. Each provider has its own terms."
     },
-    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a page, we also write your campaign page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
+    "trialBody": "We analyze your website, propose your ideal client and write 20 messages for real people in your market, in four batches of 5, each with its full sequence. You approve, reject or correct them, and each batch picks up what came before. If you choose to have your emails lead to a landing page, we also write your campaign landing page with AI from your website, and you edit it before publishing it; if you don't choose it, you can generate it later from Settings. Nothing is sent and we don't ask for a card. One trial per company and 20 a month; if they fill up, you join the waiting list and we email you.",
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged."
   }

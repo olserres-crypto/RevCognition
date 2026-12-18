@@ -37,7 +37,7 @@
       "items": [
         "20 mensajes escritos para empresas reales de tu mercado, en 4 tandas de 5.",
         "Corriges cada tanda; la siguiente recoge tus correcciones.",
-        "Una página para tu campaña, escrita a partir de tu web, que editas a tu gusto (si eliges esa opción).",
+        "Una landing page para tu campaña, escrita a partir de tu web, que editas a tu gusto (si eliges esa opción).",
         "Todo el proceso te lleva solo unos minutos al día."
       ],
       "after": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € al año + 100 créditos)."
@@ -212,8 +212,8 @@
         "description": "Tus correos salen repartidos entre seis buzones, incluidos con el dominio de envío: no compras ninguno. Cada uno lleva nombre y cargo reales, para cuidar la reputación del dominio."
       },
       {
-        "title": "Tu página de campaña, sin diseñar nada",
-        "description": "Si quieres que tus correos lleven a una página, la IA escribe una sola para toda tu campaña a partir de tu web, con tu logo, tus colores y un formulario que cada contacto ve ya relleno con sus datos. La editas a tu gusto antes de publicarla. La ves en la prueba gratis si eliges esa opción, o la generas después desde Ajustes. Si alguien rellena el formulario o contesta con interés, su secuencia se pausa y te avisamos."
+        "title": "Tu landing page de campaña, sin diseñar nada",
+        "description": "Si quieres que tus correos lleven a una landing page, la IA escribe una sola para toda tu campaña a partir de tu web, con tu logo, tus colores y un formulario que cada contacto ve ya relleno con sus datos. La editas a tu gusto antes de publicarla. La ves en la prueba gratis si eliges esa opción, o la generas después desde Ajustes. Si alguien rellena el formulario o contesta con interés, su secuencia se pausa y te avisamos."
       },
       {
         "title": "En el idioma de tu mercado",
@@ -235,7 +235,7 @@
     "heading": "De 0,50€ a 0,80€ por crédito. Cuanto mayor el pack, más barato sale cada uno.",
     "intro": "No pagas por asientos ni por herramientas. Pagas por crédito: 1 crédito = 1 persona nueva a la que llega tu primer email (si rebota, el crédito vuelve solo), y los seguimientos de esa misma secuencia no gastan crédito adicional. Si contesta, la secuencia se para. Si no contesta, termina con un último correo de cierre.",
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
-    "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre). Y, si la quieres, una página para cada campaña, escrita a partir de tu web.",
+    "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre). Y, si la quieres, una landing page para cada campaña, escrita a partir de tu web.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año. Si lo dejas, caduca y no se cobra nada más.",
     "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras.",
     "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
@@ -271,7 +271,7 @@
         "Calentamiento automático del dominio: el volumen sube poco a poco hasta alcanzar el volumen pleno en unas 5 semanas de envío",
         "Seis remitentes con nombre y firma propios",
         "Agenda directa con tu calendario (Cal.com)",
-        "Si la eliges, una página para tu campaña, escrita con IA a partir de tu web, que personalizas antes de publicarla"
+        "Si la eliges, una landing page para tu campaña, escrita con IA a partir de tu web, que personalizas antes de publicarla"
       ]
     },
     "fiscalNote": "Precios sin impuestos: el IVA u otros impuestos aplicables se añaden en factura según el país de tu empresa.",
@@ -314,7 +314,7 @@
         "setup": "Puesta en marcha",
         "diaADia": "El día a día",
         "clientes": "Tus interesados",
-        "pagina": "Página de campaña",
+        "pagina": "Landing page",
         "motor": "El motor",
         "entregabilidad": "Entregabilidad",
         "faq": "Preguntas"
@@ -334,8 +334,8 @@
           "body": "Al comprar eliges un dominio dedicado para tus envíos: tu dominio principal nunca se toca. El sistema lo autentica (SPF, DKIM, DMARC) y arranca su reputación desde cero, sin IP compartida. Queda listo para tus primeros correos, que salen poco a poco, respetando el calentamiento. Lo que aprobaste en la prueba queda en cola y sale cuando el dominio está listo, tras revalidar cada contacto."
         },
         {
-          "title": "Cada clic llega a una página tuya, sin diseñar nada",
-          "body": "Si eliges la página de campaña, al activar tu campaña se publica sola en el mismo dominio de envío de tu campaña una página con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de activar tu campaña y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia página, tus correos enlazan a ella."
+          "title": "Cada clic llega a una landing page tuya, sin diseñar nada",
+          "body": "Si eliges la landing page, al activar tu campaña se publica sola en el mismo dominio de envío de tu campaña una landing page con tu logo, tus colores y lo que ofreces, escrita a partir de tu perfil. Quien hace clic en un correo encuentra tu empresa y no una dirección vacía. Puede contactarte ahí mismo, con un formulario que te avisa por email o con el botón de tu agenda si la tienes. Si rellena el formulario, su secuencia se pausa: no le llega otro correo después de haberte escrito. No diseñas ni alojas nada. La revisas antes de activar tu campaña y cambias textos, logo o color desde Ajustes cuando quieras. Se muestra en español, inglés o francés según el idioma de quien la visita y enlaza a tu web y a tus páginas legales. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web; y si prefieres tu propia landing page, tus correos enlazan a ella."
         }
       ],
       "oneLiners": [
@@ -400,16 +400,16 @@
           "body": "Preparamos el formulario a partir de lo que ofreces en tu web. Cambias sus textos cuando quieras. Si alguien lo rellena, te avisamos y su secuencia se pausa."
         },
         {
-          "title": "Una página para tu campaña, si la quieres",
-          "body": "Si prefieres que tus correos lleven a una página, la escribimos a partir de tu web: te lo contamos en el bloque siguiente. Es una opción: tus correos también pueden pedir una respuesta o una reunión."
+          "title": "Una landing page para tu campaña, si la quieres",
+          "body": "Si prefieres que tus correos lleven a una landing page, la escribimos a partir de tu web: te lo contamos en el bloque siguiente. Es una opción: tus correos también pueden pedir una respuesta o una reunión."
         }
       ],
       "oneLiners": []
     },
     "pagina": {
-      "eyebrow": "Página de campaña",
-      "title": "Una página para tu campaña, escrita a partir de tu web.",
-      "intro": "Si quieres que tus correos lleven a una página, la escribimos nosotros a partir de lo que ya cuentas en tu web. Es una por campaña, no una por persona, y es opcional.",
+      "eyebrow": "Landing page",
+      "title": "Una landing page para tu campaña, escrita a partir de tu web.",
+      "intro": "Si quieres que tus correos lleven a una landing page, la escribimos nosotros a partir de lo que ya cuentas en tu web. Es una por campaña, no una por persona, y es opcional.",
       "depth": [
         {
           "title": "Leemos tu web, no inventamos",
@@ -435,7 +435,7 @@
         },
         {
           "title": "Una por campaña",
-          "body": "Todos los contactos de la campaña ven la misma página, cada uno con sus datos en el formulario."
+          "body": "Todos los contactos de la campaña ven la misma landing page, cada uno con sus datos en el formulario."
         }
       ]
     },
@@ -553,7 +553,7 @@
         },
         {
           "q": "¿Qué incluye la prueba gratis?",
-          "a": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una página, también escribimos con IA la página de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
+          "a": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una landing page, también escribimos con IA la landing page de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email."
         },
         {
           "q": "¿Qué aprende el sistema de mis correcciones?",
@@ -577,7 +577,7 @@
         },
         {
           "q": "¿Qué ve quien hace clic en un enlace de mis correos?",
-          "a": "Tu empresa. Si eliges la página de campaña, desde que activas tu campaña hay una página en el mismo dominio de envío de tu campaña con tu logo, tus colores, lo que ofreces y un formulario para contactarte: quien llega sabe quién le escribe y puede responderte sin buscarte. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web. Si ya tienes una página de campaña, puedes usarla en su lugar."
+          "a": "Tu empresa. Si eliges la landing page, desde que activas tu campaña hay una landing page en el mismo dominio de envío de tu campaña con tu logo, tus colores, lo que ofreces y un formulario para contactarte: quien llega sabe quién le escribe y puede responderte sin buscarte. Si no la eliges, el dominio muestra una ficha breve con el nombre de tu empresa y un enlace a tu web. Si ya tienes una landing page, puedes usarla en su lugar."
         }
       ]
     },
@@ -679,7 +679,7 @@
       },
       "pagina": {
         "title": "Ejemplo",
-        "metaText": "Página de campaña",
+        "metaText": "Landing page",
         "domain": "revcognition.org",
         "company": "RevCognition",
         "headline": "Encuentra a tus clientes sin pasar horas en ello",
@@ -695,7 +695,7 @@
         "emailLabel": "Correo",
         "emailValue": "laura@empresa.example",
         "button": "Enviar mi mensaje",
-        "note": "Ejemplo: la página de campaña de RevCognition, con su logo y sus colores"
+        "note": "Ejemplo: la landing page de RevCognition, con su logo y sus colores"
       }
     }
   },
@@ -1011,7 +1011,7 @@
     },
     "comparison": {
       "heading": "Un precio por persona contactada. Todo lo demás va incluido.",
-      "subtitle": "Contactos con correo verificado, señales para cada uno, redacción, la página de tu campaña, un dominio dedicado a tu empresa, 6 buzones y 3 seguimientos. Sin suscripción y sin créditos que se gastan por buscar.",
+      "subtitle": "Contactos con correo verificado, señales para cada uno, redacción, la landing page de tu campaña, un dominio dedicado a tu empresa, 6 buzones y 3 seguimientos. Sin suscripción y sin créditos que se gastan por buscar.",
       "colUs": "RevCognition",
       "colOthers": "Otras herramientas de prospección por correo (lo más habitual)",
       "rows": [
@@ -1031,7 +1031,7 @@
           "others": "Según la herramienta"
         },
         {
-          "label": "Página de la campaña",
+          "label": "Landing page de la campaña",
           "us": "Incluida: una por campaña, escrita a partir de tu web, con tus colores, y la puedes modificar",
           "others": "Según la herramienta"
         },
@@ -1059,7 +1059,7 @@
       "note": "¿Comparas con otra herramienta? Suma el plan, los créditos de datos, los buzones, el dominio y las horas de quien escribe.",
       "source": "Comparación orientativa, elaborada con los precios publicados por cinco herramientas de prospección por correo, consultados el 16/12/2026. Cada proveedor tiene sus propias condiciones."
     },
-    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una página, también escribimos con IA la página de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
+    "trialBody": "Analizamos tu web, proponemos tu cliente ideal y escribimos 20 mensajes para personas reales de tu mercado, en cuatro tandas de 5, cada uno con su secuencia completa. Los apruebas, rechazas o corriges, y cada tanda recoge lo anterior. Si eliges que tus correos lleven a una landing page, también escribimos con IA la landing page de tu campaña a partir de tu web, y la editas antes de publicarla; si no la eliges, puedes generarla después desde Ajustes. No se envía nada y no te pedimos tarjeta. Hay una prueba por empresa y 20 al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año. Si lo dejas, caduca y no se cobra nada más."
   }

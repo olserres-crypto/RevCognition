@@ -37,7 +37,7 @@
       "items": [
         "20 messages écrits pour de vraies entreprises de votre marché, en 4 lots de 5.",
         "Vous corrigez chaque lot ; le suivant reprend vos corrections.",
-        "Une page pour votre campagne, rédigée à partir de votre site, que vous modifiez à votre goût (si vous choisissez cette option).",
+        "Une landing page pour votre campagne, rédigée à partir de votre site, que vous modifiez à votre goût (si vous choisissez cette option).",
         "Tout le processus ne vous prend que quelques minutes par jour."
       ],
       "after": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € par an + 100 crédits)."
@@ -212,8 +212,8 @@
         "description": "Vos e-mails partent de six boîtes mail, incluses avec le domaine d'envoi : vous n'en achetez aucune. Chacune porte un nom et un poste réels, pour préserver la réputation du domaine."
       },
       {
-        "title": "Votre page de campagne, sans rien concevoir",
-        "description": "Si vous voulez que vos e-mails mènent à une page, l'IA en rédige une seule pour toute votre campagne à partir de votre site, à votre logo et à vos couleurs, avec un formulaire que chaque contact voit déjà rempli avec ses coordonnées. Vous la modifiez à votre goût avant de la publier. Vous la voyez pendant l'essai gratuit si vous choisissez cette option, ou vous la générez plus tard depuis les Paramètres. Si quelqu'un remplit le formulaire ou répond avec intérêt, sa séquence se met en pause et nous vous prévenons."
+        "title": "Votre landing page de campagne, sans rien concevoir",
+        "description": "Si vous voulez que vos e-mails mènent à une landing page, l'IA en rédige une seule pour toute votre campagne à partir de votre site, à votre logo et à vos couleurs, avec un formulaire que chaque contact voit déjà rempli avec ses coordonnées. Vous la modifiez à votre goût avant de la publier. Vous la voyez pendant l'essai gratuit si vous choisissez cette option, ou vous la générez plus tard depuis les Paramètres. Si quelqu'un remplit le formulaire ou répond avec intérêt, sa séquence se met en pause et nous vous prévenons."
       },
       {
         "title": "En français, de bout en bout",
@@ -235,7 +235,7 @@
     "heading": "De 0,50 € à 0,80 € par crédit. Plus le pack est grand, moins chacun revient cher.",
     "intro": "Vous ne payez ni sièges ni outils. Vous payez par crédit : 1 crédit = 1 nouvelle personne qui reçoit votre premier e-mail (s'il rebondit, le crédit revient automatiquement), et les relances de cette même séquence ne consomment pas de crédit supplémentaire. S'il répond, la séquence s'arrête. Sinon, elle se termine par un dernier e-mail de clôture.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
-    "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une page pour chaque campagne, rédigée à partir de votre site.",
+    "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une landing page pour chaque campagne, rédigée à partir de votre site.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
     "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.",
     "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
@@ -271,7 +271,7 @@
         "Montée en puissance automatique du domaine : le volume augmente progressivement jusqu'à son volume plein en environ 5 semaines d'envoi",
         "Six expéditeurs avec nom et signature propres",
         "Réservation directe sur votre calendrier (Cal.com)",
-        "Si vous la choisissez, une page pour votre campagne, rédigée par IA à partir de votre site, que vous personnalisez avant de la publier"
+        "Si vous la choisissez, une landing page pour votre campagne, rédigée par IA à partir de votre site, que vous personnalisez avant de la publier"
       ]
     },
     "fiscalNote": "Prix hors taxes : la TVA ou toute autre taxe applicable est ajoutée sur la facture selon le pays de votre entreprise.",
@@ -314,7 +314,7 @@
         "setup": "Mise en route",
         "diaADia": "Le quotidien",
         "clientes": "Vos prospects",
-        "pagina": "Page de campagne",
+        "pagina": "Landing page",
         "motor": "Le moteur",
         "entregabilidad": "Délivrabilité",
         "faq": "Questions"
@@ -334,8 +334,8 @@
           "body": "À l'achat, vous choisissez un domaine dédié pour vos envois : votre domaine principal n'est jamais touché. Le système l'authentifie (SPF, DKIM, DMARC) et construit sa réputation à partir de zéro, sans IP partagée. Il est alors prêt pour vos premiers emails, qui partent progressivement, au rythme de la chauffe. Ce que vous avez validé pendant l'essai reste en file d'attente et part quand le domaine est prêt, après une nouvelle vérification de chaque contact."
         },
         {
-          "title": "Chaque clic arrive sur une page à vous, sans rien concevoir",
-          "body": "Si vous choisissez la page de campagne, à l'activation de votre campagne une page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil, se publie d'elle-même sur le même domaine d'envoi que votre campagne. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la page avant d'activer votre campagne et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre page, vos e-mails y renvoient."
+          "title": "Chaque clic arrive sur une landing page à vous, sans rien concevoir",
+          "body": "Si vous choisissez la landing page, à l'activation de votre campagne une landing page à votre logo et à vos couleurs, avec ce que vous proposez, rédigée à partir de votre profil, se publie d'elle-même sur le même domaine d'envoi que votre campagne. Quiconque clique dans un e-mail trouve votre entreprise et non une adresse vide. Il peut vous contacter sur place, via un formulaire qui vous prévient par e-mail ou le bouton de votre agenda si vous en avez un. S'il remplit le formulaire, sa séquence se met en pause : il ne reçoit plus d'e-mail après vous avoir écrit. Vous ne concevez ni n'hébergez rien. Vous relisez la landing page avant d'activer votre campagne et modifiez textes, logo ou couleur depuis les Paramètres quand vous voulez. Elle s'affiche en français, anglais ou espagnol selon la langue du visiteur et renvoie vers votre site et vos pages légales. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site ; et si vous préférez votre propre landing page, vos e-mails y renvoient."
         }
       ],
       "oneLiners": [
@@ -400,16 +400,16 @@
           "body": "Nous préparons le formulaire à partir de ce que propose votre site. Vous en changez les textes quand vous voulez. Si quelqu'un le remplit, nous vous prévenons et sa séquence se met en pause."
         },
         {
-          "title": "Une page pour votre campagne, si vous la voulez",
-          "body": "Si vous préférez que vos e-mails mènent à une page, nous la rédigeons à partir de votre site : nous vous l'expliquons dans le bloc suivant. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
+          "title": "Une landing page pour votre campagne, si vous la voulez",
+          "body": "Si vous préférez que vos e-mails mènent à une landing page, nous la rédigeons à partir de votre site : nous vous l'expliquons dans le bloc suivant. C'est une option : vos e-mails peuvent aussi demander une réponse ou un rendez-vous."
         }
       ],
       "oneLiners": []
     },
     "pagina": {
-      "eyebrow": "Page de campagne",
-      "title": "Une page pour votre campagne, rédigée à partir de votre site.",
-      "intro": "Si vous voulez que vos e-mails mènent à une page, nous l'écrivons à partir de ce que vous racontez déjà sur votre site. Une par campagne, pas une par personne, et c'est facultatif.",
+      "eyebrow": "Landing page",
+      "title": "Une landing page pour votre campagne, rédigée à partir de votre site.",
+      "intro": "Si vous voulez que vos e-mails mènent à une landing page, nous l'écrivons à partir de ce que vous racontez déjà sur votre site. Une par campagne, pas une par personne, et c'est facultatif.",
       "depth": [
         {
           "title": "Nous lisons votre site, sans rien inventer",
@@ -435,7 +435,7 @@
         },
         {
           "title": "Une par campagne",
-          "body": "Tous les contacts de la campagne voient la même page, chacun avec ses coordonnées dans le formulaire."
+          "body": "Tous les contacts de la campagne voient la même landing page, chacun avec ses coordonnées dans le formulaire."
         }
       ]
     },
@@ -553,7 +553,7 @@
         },
         {
           "q": "Que comprend l'essai gratuit ?",
-          "a": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une page, nous rédigeons aussi par IA la page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
+          "a": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une landing page, nous rédigeons aussi par IA la landing page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail."
         },
         {
           "q": "Qu'apprend le système de mes corrections ?",
@@ -577,7 +577,7 @@
         },
         {
           "q": "Que voit la personne qui clique sur un lien de mes e-mails ?",
-          "a": "Votre entreprise. Si vous choisissez la page de campagne, dès l'activation de votre campagne une page s'affiche sur le même domaine d'envoi que votre campagne, avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site. Si vous avez déjà une page de campagne, vous pouvez l'utiliser à la place."
+          "a": "Votre entreprise. Si vous choisissez la landing page, dès l'activation de votre campagne une landing page s'affiche sur le même domaine d'envoi que votre campagne, avec votre logo, vos couleurs, ce que vous proposez et un formulaire pour vous contacter : le visiteur sait qui lui écrit et peut vous répondre sans vous chercher. Si vous ne la choisissez pas, le domaine affiche une courte fiche avec le nom de votre entreprise et un lien vers votre site. Si vous avez déjà une landing page, vous pouvez l'utiliser à la place."
         }
       ]
     },
@@ -679,7 +679,7 @@
       },
       "pagina": {
         "title": "Exemple",
-        "metaText": "Page de campagne",
+        "metaText": "Landing page",
         "domain": "revcognition.org",
         "company": "RevCognition",
         "headline": "Trouvez vos clients sans y passer des heures",
@@ -695,7 +695,7 @@
         "emailLabel": "E-mail",
         "emailValue": "laura@entreprise.example",
         "button": "Envoyer mon message",
-        "note": "Exemple : la page de campagne de RevCognition, avec son logo et ses couleurs"
+        "note": "Exemple : la landing page de RevCognition, avec son logo et ses couleurs"
       }
     }
   },
@@ -1011,7 +1011,7 @@
     },
     "comparison": {
       "heading": "Un prix par prospect contacté. Tout le reste est inclus.",
-      "subtitle": "Des contacts avec e-mail vérifié, des signaux pour chacun, la rédaction, la page de votre campagne, un domaine dédié à votre entreprise, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
+      "subtitle": "Des contacts avec e-mail vérifié, des signaux pour chacun, la rédaction, la landing page de votre campagne, un domaine dédié à votre entreprise, 6 boîtes d'envoi et 3 relances. Sans abonnement, et aucun crédit dépensé pour chercher.",
       "colUs": "RevCognition",
       "colOthers": "Autres outils de prospection par e-mail (le plus courant)",
       "rows": [
@@ -1031,7 +1031,7 @@
           "others": "Selon l'outil"
         },
         {
-          "label": "Page de la campagne",
+          "label": "Landing page de la campagne",
           "us": "Incluse : une par campagne, rédigée à partir de votre site, à vos couleurs, et vous pouvez la modifier",
           "others": "Selon l'outil"
         },
@@ -1059,7 +1059,7 @@
       "note": "Vous comparez avec un autre outil ? Additionnez l'abonnement, les crédits de données, les boîtes d'envoi, le domaine et le temps passé à rédiger.",
       "source": "Comparaison indicative, établie à partir des tarifs publiés par cinq outils de prospection par e-mail, consultés le 16/12/2026. Chaque fournisseur a ses propres conditions."
     },
-    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une page, nous rédigeons aussi par IA la page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
+    "trialBody": "Nous analysons votre site, proposons votre client idéal et écrivons 20 messages pour de vraies personnes de votre marché, en quatre lots de 5, chacun avec sa séquence complète. Vous les validez, les rejetez ou les corrigez, et chaque lot tient compte du précédent. Si vous choisissez que vos e-mails mènent à une landing page, nous rédigeons aussi par IA la landing page de votre campagne à partir de votre site, et vous la modifiez avant de la publier ; si vous ne la choisissez pas, vous pouvez la générer plus tard depuis les Paramètres. Rien ne part et nous ne demandons pas de carte bancaire. Un seul essai par entreprise et 20 par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé."
   }
