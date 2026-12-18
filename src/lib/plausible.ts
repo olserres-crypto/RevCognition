@@ -1,31 +1,39 @@
-// B-2968: Plausible preparado y APAGADO. Un unico interruptor: NEXT_PUBLIC_PLAUSIBLE_DOMAIN
-// (el dominio del sitio en Plausible). Vacia o ausente = apagado: ni script, ni CSP, ni peticion.
+// B-2968: Plausible preparado y APAGADO. Un unico interruptor: NEXT_PUBLIC_PLAUSIBLE_SCRIPT_SRC,
+// la URL del script PROPIO del sitio que da la cuenta (`https://plausible.io/js/pa-<id>.js`, P1400
+// punto 8; ya no `script.js` + `data-domain`). En el build sale de la variable de repositorio
+// PLAUSIBLE_SCRIPT_SRC (.github/workflows/deploy.yml). Vacia, ausente o con otra forma = apagado:
+// ni script, ni CSP, ni peticion. HUECO: el <id> aun no ha llegado; no se inventa.
 // Plan Starter: eventos sin propiedades, asi que cada pregunta o pack es un OBJETIVO distinto
 // (`faq_opened_pregunta-3`, `pack_clicked_pack_600`). Sin datos personales en ningun nombre.
 // Fichero sin dependencias: lo ejecuta tambien `node --test` (scripts/plausible.test.ts).
 
 export const PLAUSIBLE_ORIGIN = "https://plausible.io";
-export const PLAUSIBLE_SCRIPT_SRC = `${PLAUSIBLE_ORIGIN}/js/script.js`;
 
-const DOMAIN_RE = /^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$/i;
+const SCRIPT_RE = /^https:\/\/plausible\.io\/js\/pa-[A-Za-z0-9_-]{1,64}\.js$/;
 const TRACK_RE = /^[a-z0-9_-]{1,100}$/;
 const FAQ_ID_RE = /^pregunta-\d{1,3}$/;
 
-/** Dominio valido o "" (apagado). Un valor con forma rara cuenta como apagado, nunca se cuela en el CSP. */
-export function plausibleDomain(raw: string | undefined = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN): string {
+/** URL valida del script del sitio, o "" (apagado). Otra forma cuenta como apagado: nunca llega al CSP. */
+export function plausibleScriptSrc(raw: string | undefined = process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_SRC): string {
   const v = (raw ?? "").trim();
-  return DOMAIN_RE.test(v) ? v : "";
+  return SCRIPT_RE.test(v) ? v : "";
 }
 
-/** Atributos del <script>, o null si esta apagado. */
-export function plausibleScriptProps(domain: string = plausibleDomain()) {
-  if (!domain) return null;
-  return {defer: true as const, "data-domain": domain, src: PLAUSIBLE_SCRIPT_SRC};
+/** Atributos del <script> del sitio, o null si esta apagado. */
+export function plausibleScriptProps(src: string = plausibleScriptSrc()) {
+  if (!src) return null;
+  return {async: true as const, src};
 }
+
+// Fragmento de la cuenta (P1400 punto 8), tal cual: cola hasta que carga el script y `init()`.
+// El `||` lo hace valido en cualquier orden respecto al script asincrono.
+export const PLAUSIBLE_INIT =
+  "window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)}," +
+  "plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()";
 
 /** Origenes que el CSP debe admitir: [] si esta apagado (el CSP no cambia). */
-export function plausibleCspSources(domain: string = plausibleDomain()): string[] {
-  return domain ? [PLAUSIBLE_ORIGIN] : [];
+export function plausibleCspSources(src: string = plausibleScriptSrc()): string[] {
+  return src ? [PLAUSIBLE_ORIGIN] : [];
 }
 
 type ElLike = {

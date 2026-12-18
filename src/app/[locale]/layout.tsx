@@ -8,7 +8,7 @@ import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
 import {SiteJsonLd} from "@/components/JsonLd";
 import {PlausibleEvents} from "@/components/analytics/PlausibleEvents";
-import {plausibleScriptProps} from "@/lib/plausible";
+import {PLAUSIBLE_INIT, plausibleScriptProps} from "@/lib/plausible";
 import "../globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -105,6 +105,7 @@ export default async function LocaleLayout({
         {plausible ? (
           <>
             <script {...plausible} />
+            <script dangerouslySetInnerHTML={{__html: PLAUSIBLE_INIT}} />
             <PlausibleEvents />
           </>
         ) : null}

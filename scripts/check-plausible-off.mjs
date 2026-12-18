@@ -1,4 +1,4 @@
-// B-2968: prueba de que, con NEXT_PUBLIC_PLAUSIBLE_DOMAIN vacia, la web construida no carga ni
+// B-2968: prueba de que, con NEXT_PUBLIC_PLAUSIBLE_SCRIPT_SRC vacia, la web construida no carga ni
 // nombra Plausible. Se ejecuta DESPUES de `npm run build` SIN la variable:
 //   node scripts/check-plausible-off.mjs        -> exige 0 apariciones (apagado)
 //   node scripts/check-plausible-off.mjs --on   -> control positivo (build con la variable): exige >0
@@ -6,7 +6,7 @@ import {readdirSync, readFileSync, statSync} from "node:fs";
 import {join} from "node:path";
 
 const ROOT = ".next";
-const NEEDLES = ["plausible.io", "data-domain"];
+const NEEDLES = ["plausible.io", "plausible.init"];
 const on = process.argv.includes("--on");
 
 function* walk(dir) {

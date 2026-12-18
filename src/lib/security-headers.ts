@@ -2,7 +2,7 @@
 // Se aplican en DOS sitios: next.config (ficheros estaticos) y el middleware (paginas).
 // Medido el 11-dic: en next-on-pages las de next.config no llegan a las rutas que
 // pasan por el middleware de next-intl.
-// B-2968: Plausible entra al CSP SOLO con NEXT_PUBLIC_PLAUSIBLE_DOMAIN puesta (apagado = CSP identico).
+// B-2968: Plausible entra al CSP SOLO con NEXT_PUBLIC_PLAUSIBLE_SCRIPT_SRC valida (apagado = CSP identico).
 // 'unsafe-inline' en script-src: Next incrusta scripts sin nonce en paginas estaticas.
 // Origenes externos: analitica de Cloudflare, Turnstile de /opt-out y su API.
 import {plausibleCspSources} from "./plausible.ts";
