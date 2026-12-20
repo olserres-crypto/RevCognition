@@ -929,7 +929,7 @@
     "eyebrow": "Cookie policy",
     "heading": "A single first-party cookie, and it doesn't track you.",
     "intro": "Which cookies revcognition.com may set, what for, and how to delete them. This policy covers this website only, not the platform (<appLink>app.revcognition.com</appLink>).",
-    "version": "Version 1.1 · 18 December 2026",
+    "version": "Version 1.2 · 20 December 2026",
     "backLink": "← Back to home",
     "sections": [
       {
@@ -947,7 +947,15 @@
       },
       {
         "heading": "What we don't use",
-        "body": "No analytics, advertising or social media cookies. We measure visits with Cloudflare Web Analytics, which uses no cookies and does not identify visitors. To measure visits we also use Plausible Analytics, which sets no cookies and stores nothing on your device. That's why you see no consent banner: there is nothing to consent to."
+        "body": "No analytics, advertising or social media cookies. We measure visits with Cloudflare Web Analytics, which uses no cookies and does not identify visitors. To measure visits we also use Plausible Analytics, which sets no cookies and stores nothing on your device. That's why you see no consent banner: there is nothing to consent to.",
+        "optOut": {
+          "text": "If you would rather your visits were not counted, you can turn it off here: [toggle]. To remember your choice we store a marker in your browser.",
+          "turnOff": "don't count my visits with Plausible",
+          "turnOn": "Count my visits with Plausible again",
+          "stateCounted": "Right now: Plausible counts your visits.",
+          "stateIgnored": "Right now: Plausible does not count your visits in this browser.",
+          "failed": "Your browser did not allow the marker to be stored: Plausible still counts your visits."
+        }
       },
       {
         "heading": "How to delete them",

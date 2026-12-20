@@ -13,7 +13,8 @@ export const PAGE_DATES: Record<string, string> = {
   // carril-139-PLAUSIBLE-LEGAL: FECHA PROVISIONAL (18-dic, dia en que se preparo). Cookies 1.1 lleva la
   // frase de Plausible (doc 07 §7.2) y sale JUNTO a la activacion (`carril-139-PLAUSIBLE`). El dia que se
   // publique, cambia ESTA fecha y la de `cookies.version` en messages/{es,fr,en}.json (mismo dia).
-  "/cookies": "2026-12-18",
+  // 140-WEB (B-3009): 1.2 con el interruptor de Plausible. FECHA PROVISIONAL (20-dic), misma regla.
+  "/cookies": "2026-12-20",
   "/opt-out": "2026-10-13",
   // B-2970: FECHA PROVISIONAL (20-dic). Es la unica: la linea «Dernière mise à jour» sale de aqui.
   "/rgpd-francia": "2026-12-20",
