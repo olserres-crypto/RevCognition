@@ -947,15 +947,7 @@
       },
       {
         "heading": "Ce que nous n'utilisons pas",
-        "body": "Aucun cookie de mesure d'audience, de publicité ni de réseaux sociaux. Nous mesurons les visites avec Cloudflare Web Analytics, qui n'utilise pas de cookies et n'identifie pas les visiteurs. Pour mesurer les visites, nous utilisons également Plausible Analytics, qui ne dépose aucun cookie et n'enregistre rien sur votre appareil. C'est pourquoi vous ne voyez pas de bandeau de consentement : il n'y a rien à consentir.",
-        "optOut": {
-          "text": "Si vous préférez que vos visites ne soient pas comptées, vous pouvez le désactiver ici : [toggle]. Pour nous en souvenir, nous enregistrons un marqueur dans votre navigateur.",
-          "turnOff": "ne pas compter mes visites avec Plausible",
-          "turnOn": "Compter à nouveau mes visites avec Plausible",
-          "stateCounted": "Actuellement : Plausible compte vos visites.",
-          "stateIgnored": "Actuellement : Plausible ne compte pas vos visites dans ce navigateur.",
-          "failed": "Votre navigateur n'a pas permis d'enregistrer le marqueur : Plausible compte toujours vos visites."
-        }
+        "body": "Aucun cookie de mesure d'audience, de publicité ni de réseaux sociaux. Nous mesurons les visites avec Cloudflare Web Analytics, qui n'utilise pas de cookies et n'identifie pas les visiteurs. Pour mesurer les visites, nous utilisons également Plausible Analytics, qui ne dépose aucun cookie et n'enregistre rien sur votre appareil. C'est pourquoi vous ne voyez pas de bandeau de consentement : il n'y a rien à consentir."
       },
       {
         "heading": "Comment les supprimer",

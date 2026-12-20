@@ -1,9 +1,8 @@
 // B-2968: pruebas del interruptor de Plausible. `node --test scripts/plausible.test.ts` (Node >= 22.18).
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {readFileSync} from "node:fs";
 import {
-  plausibleScriptSrc, plausibleScriptProps, plausibleCspSources, PLAUSIBLE_INIT, eventFromClick, eventFromToggle, track, isOptedOut, setOptOut,
+  plausibleScriptSrc, plausibleScriptProps, plausibleCspSources, PLAUSIBLE_INIT, eventFromClick, eventFromToggle, track,
 } from "../src/lib/plausible.ts";
 import {buildCsp} from "../src/lib/security-headers.ts";
 
@@ -77,51 +76,4 @@ test("track sin Plausible cargado no hace nada ni lanza", () => {
   track("cta_signup_clicked");
   delete (globalThis as {plausible?: unknown}).plausible;
   assert.deepEqual(calls, ["cta_signup_clicked"]);
-});
-
-// B-3009: interruptor de la politica de cookies.
-const memoria = (init: Record<string, string> = {}) => {
-  const m = new Map(Object.entries(init));
-  return {
-    getItem: (k: string) => m.get(k) ?? null,
-    setItem: (k: string, v: string) => void m.set(k, v),
-    removeItem: (k: string) => void m.delete(k),
-  };
-};
-
-test("exclusion: activar deja la marca que lee el script de Plausible; desactivar la borra", () => {
-  const s = memoria();
-  assert.equal(isOptedOut(s), false);
-  assert.equal(setOptOut(s, true), true);
-  // El script compara con la cadena "true", no con 1 ni con cualquier valor.
-  assert.equal(s.getItem("plausible_ignore"), "true");
-  assert.equal(isOptedOut(s), true);
-  assert.equal(setOptOut(s, false), true);
-  assert.equal(s.getItem("plausible_ignore"), null);
-  assert.equal(isOptedOut(s), false);
-});
-
-test("exclusion: otro valor en la marca cuenta como NO excluido (el script tampoco lo respeta)", () => {
-  assert.equal(isOptedOut(memoria({plausible_ignore: "1"})), false);
-});
-
-test("exclusion: si el navegador no deja guardar, no lanza y dice que no se guardo", () => {
-  const roto = {
-    getItem: () => { throw new Error("SecurityError"); },
-    setItem: () => { throw new Error("QuotaExceededError"); },
-    removeItem: () => { throw new Error("SecurityError"); },
-  };
-  assert.equal(isOptedOut(roto), false);
-  assert.equal(setOptOut(roto, true), false);
-  assert.equal(isOptedOut(null), false);
-  assert.equal(setOptOut(null, true), false);
-});
-
-test("B-3009: los tres idiomas traen el hueco del boton, una sola vez", () => {
-  for (const l of ["es", "fr", "en"]) {
-    const m = JSON.parse(readFileSync(new URL(`../messages/${l}.json`, import.meta.url), "utf8"));
-    const texts = m.cookies.sections.flatMap((x: {optOut?: {text: string}}) => (x.optOut ? [x.optOut.text] : []));
-    assert.equal(texts.length, 1, l);
-    assert.equal(texts[0].split("[toggle]").length, 2, l);
-  }
 });

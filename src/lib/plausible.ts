@@ -63,38 +63,3 @@ export function track(name: string): void {
   const w = globalThis as {plausible?: (n: string) => void};
   if (typeof w.plausible === "function") w.plausible(name);
 }
-
-// B-3009: exclusion voluntaria. El script de Plausible no envia nada si localStorage.plausible_ignore
-// es la cadena "true" (leido en el script del sitio el 20-dic). Es por navegador y por dominio: no
-// alcanza a app.revcognition.com.
-const IGNORE_KEY = "plausible_ignore";
-type StorageLike = Pick<Storage, "getItem" | "setItem" | "removeItem">;
-
-/** localStorage, o null si el navegador no lo da (en algunos, solo leer la propiedad ya lanza). */
-export function browserStorage(): StorageLike | null {
-  try {
-    return window.localStorage;
-  } catch {
-    return null;
-  }
-}
-
-/** true si este navegador esta excluido del contador. */
-export function isOptedOut(storage: StorageLike | null): boolean {
-  try {
-    return storage?.getItem(IGNORE_KEY) === "true";
-  } catch {
-    return false;
-  }
-}
-
-/** Pone o quita la marca. Devuelve false si el navegador no la ha guardado. */
-export function setOptOut(storage: StorageLike | null, out: boolean): boolean {
-  try {
-    if (out) storage?.setItem(IGNORE_KEY, "true");
-    else storage?.removeItem(IGNORE_KEY);
-  } catch {
-    return false;
-  }
-  return storage !== null && isOptedOut(storage) === out;
-}

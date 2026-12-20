@@ -2,8 +2,6 @@ import type {ReactNode} from "react";
 import {Link} from "@/i18n/navigation";
 import {Nav} from "@/components/sections/Nav";
 import {Footer} from "@/components/sections/Footer";
-import {PlausibleOptOut, type OptOutText} from "@/components/analytics/PlausibleOptOut";
-import {plausibleScriptSrc} from "@/lib/plausible";
 import {getLocale, getTranslations} from "next-intl/server";
 
 // Shared renderer for the legal documents (/privacy, /legal, /cookies).
@@ -39,8 +37,6 @@ type Section = {
   intro?: string;
   items?: {label: string; body: string}[];
   outro?: string;
-  /** B-3009: interruptor para excluirse de Plausible (solo en cookies). */
-  optOut?: OptOutText;
 };
 
 export type LegalNamespace = "privacy" | "legal" | "cookies";
@@ -158,8 +154,6 @@ export async function LegalDoc({namespace}: {namespace: LegalNamespace}) {
                 {section.outro !== undefined && (
                   <p className="mt-3">{t.rich(`sections.${i}.outro`, tags)}</p>
                 )}
-                {/* Con Plausible apagado no hay nada de lo que excluirse. */}
-                {section.optOut && plausibleScriptSrc() !== "" && <PlausibleOptOut text={section.optOut} />}
               </section>
             ))}
           </div>
