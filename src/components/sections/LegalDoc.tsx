@@ -12,7 +12,7 @@ export const CONTACT_EMAIL = "privacy@revcognition.com";
 const APP_URL = "https://app.revcognition.com";
 const AEPD_URL = "https://www.aepd.es";
 // Condiciones de contratacion: viven en la app (carril 137-1, /terms), no en esta web.
-const TERMS_URL = `${APP_URL}/terms`;
+export const TERMS_URL = `${APP_URL}/terms`;
 
 // Carril 137-2 (1221A): sin numero de version visible, como la app. El mensaje `version`
 // sigue siendo «Versión N.N · <fecha>» (la app copia la privacidad y su test compara ese

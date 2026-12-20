@@ -95,13 +95,17 @@ export async function SiteJsonLd({locale}: {locale: string}) {
 /** FAQPage con las preguntas que /producto muestra de verdad (mismo texto, misma fuente). */
 export async function FaqJsonLd({locale}: {locale: string}) {
   const t = await getTranslations({locale, namespace: "producto.faq"});
-  const items = t.raw("items") as {q: string; a: string}[];
+  return <FaqPageJsonLd url={localeUrl(locale, "/producto")} items={t.raw("items") as {q: string; a: string}[]} />;
+}
+
+/** FAQPage de una pagina cualquiera: `items` tiene que ser el mismo texto que la pagina muestra. */
+export function FaqPageJsonLd({url, items}: {url: string; items: {q: string; a: string}[]}) {
   return (
     <JsonLdScript
       data={{
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        url: localeUrl(locale, "/producto"),
+        url,
         mainEntity: items.map(({q, a}) => ({
           "@type": "Question",
           name: q,

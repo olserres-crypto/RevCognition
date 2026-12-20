@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/ui/Reveal";
 import { MockupShell, MockupRow } from "@/components/ui/MockupShell";
 import { Logo } from "@/components/ui/Logo";
+import { RGPD_FR } from "@/lib/rgpd-fr";
 
 /* ---------- Mockups (datos ficticios .example) ---------- */
 
@@ -319,6 +320,7 @@ function abrirPreguntaDelHash() {
 function Faq() {
   const t = useTranslations("producto.faq");
   const tp = useTranslations("pricing");
+  const locale = useLocale();
   const faqs = t.raw("items") as { q: string; a: string }[];
   useEffect(() => {
     abrirPreguntaDelHash();
@@ -361,6 +363,14 @@ function Faq() {
             {tp("seeAll")}
           </Link>
         </p>
+        {/* B-2970: la pagina solo existe en frances. */}
+        {locale === "fr" && (
+          <p className="mt-4 text-sm">
+            <Link href="/rgpd-francia" className="font-semibold text-[var(--color-warm-hover)] underline underline-offset-4 hover:text-[var(--color-ink)]">
+              {RGPD_FR.title}
+            </Link>
+          </p>
+        )}
       </div>
     </section>
   );

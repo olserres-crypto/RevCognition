@@ -1,4 +1,4 @@
-import {localizedPath, routing} from "./routing";
+import {localesFor, localizedPath, routing} from "./routing";
 
 const BASE = "https://revcognition.com";
 
@@ -8,15 +8,11 @@ const BASE = "https://revcognition.com";
 export function buildAlternates(locale: string, path: string) {
   const url = (l: string) =>
     `${BASE}${l === routing.defaultLocale ? "" : `/${l}`}${localizedPath(l, path)}`;
-  return {
-    canonical: url(locale),
-    languages: {
-      es: url("es"),
-      en: url("en"),
-      fr: url("fr"),
-      "x-default": url(routing.defaultLocale),
-    },
-  };
+  const locales = localesFor(path);
+  const languages: Record<string, string> = Object.fromEntries(locales.map((l) => [l, url(l)]));
+  // x-default solo si la pagina existe en el idioma por defecto (B-2970: la de RGPD es solo fr).
+  if (locales.includes(routing.defaultLocale)) languages["x-default"] = url(routing.defaultLocale);
+  return {canonical: url(locale), languages};
 }
 
 const OG_LOCALE: Record<string, string> = {es: "es_ES", en: "en_US", fr: "fr_FR"};

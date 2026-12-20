@@ -1,14 +1,16 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import { RGPD_FR } from "@/lib/rgpd-fr";
 
 // P1388: sin la linea «Actualizado el …» (B-2966), que rompia el pie; la fecha va en el
 // sitemap y en el JSON-LD de cada pagina (<PageDateJsonLd>).
 export function Footer() {
   const t = useTranslations("footer");
+  const locale = useLocale();
 
   return (
     <footer className="border-t border-[var(--color-border)] py-8">
@@ -31,6 +33,15 @@ export function Footer() {
           >
             {t("privacy")}
           </Link>
+          {/* B-2970: la pagina solo existe en frances. */}
+          {locale === "fr" && (
+            <Link
+              href="/rgpd-francia"
+              className="px-2 py-2 rounded-md hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"
+            >
+              {RGPD_FR.footer}
+            </Link>
+          )}
           <Link
             href="/legal"
             className="px-2 py-2 rounded-md hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"

@@ -15,4 +15,6 @@ export const PAGE_DATES: Record<string, string> = {
   // publique, cambia ESTA fecha y la de `cookies.version` en messages/{es,fr,en}.json (mismo dia).
   "/cookies": "2026-12-18",
   "/opt-out": "2026-10-13",
+  // B-2970: FECHA PROVISIONAL (20-dic). Es la unica: la linea «Dernière mise à jour» sale de aqui.
+  "/rgpd-francia": "2026-12-20",
 };

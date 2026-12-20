@@ -1,7 +1,7 @@
 import type {MetadataRoute} from "next";
 import {PAGE_DATES} from "@/lib/page-dates";
 import {buildAlternates} from "@/i18n/metadata";
-import {routing} from "@/i18n/routing";
+import {localesFor, routing} from "@/i18n/routing";
 
 // Rutas sin prefijo de locale (la raiz canonica ES) con la fecha REAL del ultimo
 // cambio de contenido (src/lib/page-dates.ts, la misma que la linea visible
@@ -15,7 +15,7 @@ const PAGES = Object.entries(PAGE_DATES).map(([path, lastModified]) => ({path, l
 export default function sitemap(): MetadataRoute.Sitemap {
   return PAGES.flatMap(({path, lastModified}) => {
     const {languages} = buildAlternates(routing.defaultLocale, path);
-    return routing.locales.map((locale) => ({
+    return localesFor(path).map((locale) => ({
       url: buildAlternates(locale, path).canonical,
       lastModified,
       alternates: {languages},
