@@ -3,7 +3,7 @@ import {Instrument_Sans} from "next/font/google";
 import {notFound} from "next/navigation";
 import {NextIntlClientProvider, hasLocale} from "next-intl";
 import {setRequestLocale, getTranslations, getMessages} from "next-intl/server";
-import {PROPUESTA_PRECIOS, listaVisible, tablaVisible} from "@/lib/flags";
+import {PROPUESTA_PRECIOS, listaVisible} from "@/lib/flags";
 import {routing} from "@/i18n/routing";
 import {buildAlternates} from "@/i18n/metadata";
 import {MotionProvider} from "@/components/providers/MotionProvider";
@@ -15,12 +15,19 @@ import "../globals.css";
 // B-2969 (1449A, 1459B): sin su «si», los textos comparativos y los de la propuesta de precios
 // no viajan al navegador. El proveedor del cliente lleva TODOS los mensajes en el HTML (carga de RSC): sin este filtro,
 // la tabla apagada seguiria legible para buscadores e IA dentro del propio HTML.
+// B-2966 (Lighthouse, 20-dic): la carga de React viaja dentro del HTML, y con todos los mensajes cada
+// portada llevaba tambien los textos legales y los de /producto. Estos espacios solo se leen en el
+// servidor; `producto` lo recibe su pagina con un proveedor propio. Un componente cliente que use uno
+// de ellos necesita quitarlo de aqui.
+const SERVER_ONLY = ["metadata", "a11y", "privacy", "legal", "cookies", "gracias", "producto"];
+
 async function clientMessages(locale: string) {
   const messages = await getMessages();
   const tarifas = {...(messages.tarifas as Record<string, unknown>)};
   const calc = {...(tarifas.calc as Record<string, unknown>)};
   const pricing = {...(messages.pricing as Record<string, unknown>)};
-  if (!tablaVisible(locale)) delete tarifas.comparison;
+  // La tabla la pinta el servidor (TablaComparativa): su texto no hace falta en el cliente, se vea o no.
+  delete tarifas.comparison;
   if (!listaVisible(locale)) {
     delete calc.elsewhere;
     delete calc.elsewhereHeading;
@@ -32,7 +39,9 @@ async function clientMessages(locale: string) {
   } else {
     tarifas.calc = calc;
   }
-  return {...messages, tarifas, pricing};
+  const out: Record<string, unknown> = {...messages, tarifas, pricing};
+  for (const ns of SERVER_ONLY) delete out[ns];
+  return out as typeof messages;
 }
 
 const instrumentSans = Instrument_Sans({

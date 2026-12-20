@@ -3,7 +3,8 @@ import { Producto } from "@/components/sections/Producto";
 import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
 import {PageDateJsonLd} from "@/components/UpdatedOn";
-import {getTranslations, setRequestLocale} from "next-intl/server";
+import {NextIntlClientProvider} from "next-intl";
+import {getMessages, getTranslations, setRequestLocale} from "next-intl/server";
 import {buildAlternates, buildSocial} from "@/i18n/metadata";
 import {FaqJsonLd} from "@/components/JsonLd";
 
@@ -28,12 +29,16 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
 export default async function ProductoPage({params}: {params: Promise<{locale: string}>}) {
   const {locale} = await params;
   setRequestLocale(locale);
+  // B-2966: el layout no manda `producto` al cliente; aqui va lo que usa <Producto>, y nada mas.
+  const {producto, pricing} = await getMessages();
   return (
     <>
       <FaqJsonLd locale={locale} />
       <Nav />
       <main id="main">
-        <Producto />
+        <NextIntlClientProvider messages={{producto, pricing: {seeAll: (pricing as {seeAll: string}).seeAll}}}>
+          <Producto />
+        </NextIntlClientProvider>
       </main>
       <CtaFinal />
       <Footer />

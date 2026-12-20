@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence } from "framer-motion";
+import * as m from "framer-motion/m";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
@@ -118,7 +119,7 @@ export function Nav() {
       <AnimatePresence>
         {open && (
           <>
-            <motion.div
+            <m.div
               key="backdrop"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -128,7 +129,7 @@ export function Nav() {
               className="fixed inset-0 z-40 bg-[var(--color-ink)]/30 sm:hidden"
               aria-hidden="true"
             />
-            <motion.div
+            <m.div
               id="mobile-nav-drawer"
               key="drawer"
               role="dialog"
@@ -200,7 +201,7 @@ export function Nav() {
                   {t("accederApp")}
                 </Button>
               </div>
-            </motion.div>
+            </m.div>
           </>
         )}
       </AnimatePresence>

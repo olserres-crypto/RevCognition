@@ -5,11 +5,11 @@ import { useTranslations } from "next-intl";
 import {
   AnimatePresence,
   animate,
-  motion,
   useMotionValue,
   useReducedMotion,
   useTransform,
 } from "framer-motion";
+import * as m from "framer-motion/m";
 import { StatusMark } from "@/components/ui/StatusMark";
 
 type QueueItem = { company: string; subject: string; signal: string };
@@ -72,16 +72,16 @@ function SwipeRow({
   return (
     <div className="relative overflow-hidden rounded-[10px]">
       {hydrated && (
-        <motion.div
+        <m.div
           aria-hidden="true"
           style={{ backgroundColor: drawerBg, opacity: drawerOpacity }}
           className="absolute inset-0 flex items-center justify-between px-4 text-xs font-semibold text-white"
         >
-          <motion.span style={{ opacity: approveOpacity }}>✓ {t("approve")}</motion.span>
-          <motion.span style={{ opacity: discardOpacity }}>{t("discard")} ✕</motion.span>
-        </motion.div>
+          <m.span style={{ opacity: approveOpacity }}>✓ {t("approve")}</m.span>
+          <m.span style={{ opacity: discardOpacity }}>{t("discard")} ✕</m.span>
+        </m.div>
       )}
-      <motion.div
+      <m.div
         ref={ref}
         onPointerDown={(e) => {
           if (decided.current || (e.target as HTMLElement).closest("button")) return;
@@ -121,7 +121,7 @@ function SwipeRow({
             {t("discard")}
           </button>
         </span>
-      </motion.div>
+      </m.div>
     </div>
   );
 }
@@ -166,7 +166,7 @@ export function ApprovalQueue() {
       <ul ref={listRef} className="list-none m-0 p-2 grid gap-2">
         <AnimatePresence initial={false}>
           {left.map((i) => (
-            <motion.li
+            <m.li
               key={i}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: reduce ? 0 : 0.35, ease: EASE }}
@@ -181,7 +181,7 @@ export function ApprovalQueue() {
                   setLeft((l) => l.filter((j) => j !== i));
                 }}
               />
-            </motion.li>
+            </m.li>
           ))}
         </AnimatePresence>
       </ul>
