@@ -28,10 +28,11 @@ export function plausibleScriptProps(src: string = plausibleScriptSrc()) {
 // B-3037 (BZ-117): ningun identificador de persona sale hacia Plausible. Un correo puede enlazar
 // con `?rc_ref_id=...`; `transformRequest` (opcion oficial de `plausible.init`, docs
 // plausible.io/docs/custom-locations) reescribe la direccion (`u`) y la de procedencia (`r`) ANTES
-// de enviar: de la query solo quedan estos nombres de campana, sin valor personal; todo lo demas
-// (rc_ref_id, email, gclid, ...) y el `#` se borran. `r` importa: tras la primera pagina, la
+// de enviar: de la query solo quedan estos tres nombres de campana (en minusculas, exactos); todo
+// lo demas (rc_ref_id, ref, source, email, gclid, ...) y el `#` se borran. Sus VALORES no se
+// filtran: quien construya un enlace no debe poner en ellos un dato de persona. `r` importa: tras la primera pagina, la
 // procedencia de la siguiente es nuestra propia URL, con su query.
-export const PLAUSIBLE_KEEP_PARAMS = ["utm_source", "utm_medium", "utm_campaign", "ref", "source"] as const;
+export const PLAUSIBLE_KEEP_PARAMS = ["utm_source", "utm_medium", "utm_campaign"] as const;
 
 // JS inline (ES5, sin dependencias): es lo que corre en el navegador y lo que prueba el test.
 export const PLAUSIBLE_TRANSFORM =

@@ -74,8 +74,10 @@ test("B-3037: rc_ref_id (y todo parametro que no sea de campana) no sale hacia P
   ]) {
     assert.equal(tr({u}).u, "https://revcognition.com/", u);
   }
-  const keep = "https://revcognition.com/precios?utm_source=li&utm_medium=social&utm_campaign=dic&ref=ph&source=x";
+  const keep = "https://revcognition.com/precios?utm_source=li&utm_medium=social&utm_campaign=dic";
   assert.equal(tr({u: keep}).u, keep);
+  // ref y source son texto libre: tambien se borran (revision B-3037).
+  assert.equal(tr({u: keep + "&ref=8f2c-uuid&source=x&UTM_SOURCE=y"}).u, keep);
 });
 
 test("B-3037: la procedencia (r) tambien se limpia; la que no es URL queda null", () => {
