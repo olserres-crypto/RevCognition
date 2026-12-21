@@ -25,12 +25,29 @@ export function plausibleScriptProps(src: string = plausibleScriptSrc()) {
   return {async: true as const, src};
 }
 
-// Fragmento de la cuenta (P1401), literal: cola hasta que carga el script y `init()`. Va inline:
-// el CSP de la web ya lleva 'unsafe-inline' en script-src (paginas estaticas sin nonce).
-// El `||` lo hace valido en cualquier orden respecto al script asincrono.
+// B-3037 (BZ-117): ningun identificador de persona sale hacia Plausible. Un correo puede enlazar
+// con `?rc_ref_id=...`; `transformRequest` (opcion oficial de `plausible.init`, docs
+// plausible.io/docs/custom-locations) reescribe la direccion (`u`) y la de procedencia (`r`) ANTES
+// de enviar: de la query solo quedan estos nombres de campana, sin valor personal; todo lo demas
+// (rc_ref_id, email, gclid, ...) y el `#` se borran. `r` importa: tras la primera pagina, la
+// procedencia de la siguiente es nuestra propia URL, con su query.
+export const PLAUSIBLE_KEEP_PARAMS = ["utm_source", "utm_medium", "utm_campaign", "ref", "source"] as const;
+
+// JS inline (ES5, sin dependencias): es lo que corre en el navegador y lo que prueba el test.
+export const PLAUSIBLE_TRANSFORM =
+  "function(p){var k=" + JSON.stringify(PLAUSIBLE_KEEP_PARAMS) + ";" +
+  "function c(s){try{var u=new URL(s),q=new URLSearchParams();" +
+  "u.searchParams.forEach(function(v,n){if(k.indexOf(n)>=0)q.append(n,v)});" +
+  "u.search=q.toString();u.hash=\"\";return u.href}catch(e){return null}}" +
+  "p.u=c(p.u)||String(p.u).split(/[?#]/)[0];if(p.r)p.r=c(p.r);return p}";
+
+// Fragmento de la cuenta (P1401): cola hasta que carga el script e `init()`, ahora con
+// `transformRequest` (B-3037). Va inline: el CSP de la web ya lleva 'unsafe-inline' en script-src
+// (paginas estaticas sin nonce). El `||` lo hace valido en cualquier orden respecto al script asincrono.
 export const PLAUSIBLE_INIT =
   "window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)}," +
-  "plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init()";
+  "plausible.init=plausible.init||function(i){plausible.o=i||{}}; plausible.init({transformRequest:" +
+  PLAUSIBLE_TRANSFORM + "})";
 
 /** Origenes que el CSP debe admitir: [] si esta apagado (el CSP no cambia). */
 export function plausibleCspSources(src: string = plausibleScriptSrc()): string[] {
