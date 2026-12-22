@@ -64,15 +64,15 @@ const ES: AgencyDoc = {
         ["100", "50 a 80 €"],
         ["200", "100 a 160 €"],
         ["500", "250 a 400 €"],
-        ["900", "450 a 720 €"],
+        ["1.100", "550 a 880 €"],
       ],
     },
     {t: "p", text: "La cifra baja de cada fila sale del pack de 1.600 créditos, que cuesta 800 €. La alta, del pack de 100, que cuesta 80 €. A eso se suma un dominio de envío dedicado a tu empresa: 20 € al año, sin IVA. Los créditos no caducan mientras uses la cuenta."},
     // LEGAL cambio 2: sin la cifra ni el calculo del cruce de volumen.
     {
       t: "p",
-      lead: "900 personas al mes es el máximo aproximado de una cuenta.",
-      text: "A ese ritmo tendrías que revisar más de 40 mensajes cada día laborable. Y un servicio con una cuota mensual baja puede costarte menos que nuestros créditos a partir de cierto volumen: pide su precio y compáralo con tu número de personas al mes. Donde más se nota la diferencia es entre 100 y 500 personas al mes.",
+      lead: "1.100 personas al mes es el máximo aproximado de una cuenta.",
+      text: "A ese ritmo tendrías que revisar unos 50 mensajes cada día laborable. Y un servicio con una cuota mensual baja puede costarte menos que nuestros créditos a partir de cierto volumen: pide su precio y compáralo con tu número de personas al mes. Donde más se nota la diferencia es entre 100 y 500 personas al mes.",
     },
     {t: "pricing"},
     {t: "h2", text: "Qué cambia, además del precio"},
@@ -95,7 +95,7 @@ const ES: AgencyDoc = {
         "Quieres que alguien llame por teléfono o escriba por LinkedIn.",
         "Prefieres que te pongan la reunión en la agenda.",
         "No vas a tener unos minutos al día para revisar mensajes.",
-        "Necesitas escribir a más de 900 personas nuevas al mes.",
+        "Necesitas escribir a más de 1.100 personas nuevas al mes.",
         "Quieres hablar con una persona que conozca tu mercado y te proponga la estrategia.",
         // LEGAL cambio 4, literal.
         "Quieres prospectar empresas en España. RevCognition está pensada para escribir a empresas de fuera de España: en España, el correo comercial exige por regla general el consentimiento previo del destinatario.",
@@ -118,7 +118,7 @@ const ES: AgencyDoc = {
     },
     {
       q: "¿RevCognition es más barato que una agencia?",
-      a: "Frente a esas cinco, sí: 500 personas al mes cuestan como mucho 400 € en créditos, y 900, como mucho 720 €. También hay servicios con cuotas menores, que a partir de cierto volumen pueden costar menos que nuestros créditos. Y una agencia hace cosas que RevCognition no hace, como llamar o agendar por ti.",
+      a: "Frente a esas cinco, sí: 500 personas al mes cuestan como mucho 400 € en créditos, y 1.100, como mucho 880 €. También hay servicios con cuotas menores, que a partir de cierto volumen pueden costar menos que nuestros créditos. Y una agencia hace cosas que RevCognition no hace, como llamar o agendar por ti.",
     },
     {
       q: "¿Tengo que escribir yo los mensajes?",
@@ -167,7 +167,7 @@ const EN: AgencyDoc = {
         ["100", "€50 to €80", "£42 to £67"],
         ["200", "€100 to €160", "£84 to £134"],
         ["500", "€250 to €400", "£209 to £335"],
-        ["900", "€450 to €720", "£376 to £602"],
+        ["1,100", "€550 to €880", "£460 to £736"],
       ],
       note: "We charge in euros. Pounds are a guide, at the European Central Bank reference rate of 18 December 2026 (€1 = £0.83648).",
     },
@@ -175,7 +175,7 @@ const EN: AgencyDoc = {
     {
       t: "p",
       lead: "We aren't always the cheapest.",
-      text: "Somewhere between 300 and 480 people a month, depending on your pack, our credits cost more than Agency 1's £200 guide price. If its 120 emails a day run on 22 working days, with four emails per person, that is about 660 people a month. Our credits for 660 people would cost about £276 to £442. Agency 3 works out at about 50p per contact if you need 3,000 a month, which is close to what we charge per person. One RevCognition account reaches about 900 new people a month at most, and at that pace you'd have more than 40 messages to review every working day.",
+      text: "Somewhere between 300 and 480 people a month, depending on your pack, our credits cost more than Agency 1's £200 guide price. If its 120 emails a day run on 22 working days, with four emails per person, that is about 660 people a month. Our credits for 660 people would cost about £276 to £442. Agency 3 works out at about 50p per contact if you need 3,000 a month, which is close to what we charge per person. One RevCognition account reaches about 1,100 new people a month at most, and at that pace you'd have about 50 messages to review every working day.",
     },
     {t: "pricing"},
     {t: "h2", text: "What changes, apart from the price"},
@@ -198,7 +198,7 @@ const EN: AgencyDoc = {
         "You want LinkedIn messages as well as email.",
         "You'd like someone to book the meetings for you.",
         "You won't have a few minutes a day to review messages.",
-        "You need to reach more than 900 new people a month.",
+        "You need to reach more than 1,100 new people a month.",
         "You want a person to talk through your market and plan the campaign with you.",
       ],
       after: "RevCognition suits you better if you want to read what goes out in your name and start with a small spend. We don't promise meetings.",
