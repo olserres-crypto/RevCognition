@@ -93,8 +93,8 @@
       {
         "label": "Una agencia",
         "what": "Recibes informes, no reuniones, y no ves qué se envía en tu nombre.",
-        "cost": "750–1.760 €/mes",
-        "costNote": "Precio de entrada que publican 5 agencias (consultado el 16/12/2026)"
+        "cost": "Desde 1.500 €/mes",
+        "costNote": "8 de las 12 agencias que publican una cuota mensual de correo parten de 1.500 € o más (consultadas el 21 y 22/12/2026)"
       },
       {
         "label": "Una herramienta genérica",
@@ -238,7 +238,7 @@
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre). Y, si la quieres, una landing page para cada campaña, escrita a partir de tu web.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año. Si lo dejas, caduca y no se cobra nada más.",
     "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras.",
-    "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
+    "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: 8 de las 12 agencias que publican una cuota mensual de correo parten de 1.500 € o más (consultadas el 21 y 22/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
     "perSend": "{value} / crédito",

@@ -93,8 +93,8 @@
       {
         "label": "Une agence",
         "what": "Vous recevez des rapports, pas des rendez-vous, et vous ne voyez pas ce qui est envoyé en votre nom.",
-        "cost": "750–1 760 €/mois",
-        "costNote": "Prix d'entrée affiché par 5 agences (consulté le 16/12/2026)"
+        "cost": "Dès 1 500 €/mois",
+        "costNote": "8 des 12 agences qui affichent un forfait mensuel pour l'e-mail démarrent à 1 500 € ou plus (consultées les 21 et 22/12/2026)"
       },
       {
         "label": "Un outil générique",
@@ -238,7 +238,7 @@
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une landing page pour chaque campagne, rédigée à partir de votre site.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
     "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.",
-    "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
+    "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : 8 des 12 agences qui affichent un forfait mensuel pour l'e-mail démarrent à 1 500 € ou plus (consultées les 21 et 22/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
     "perSend": "{value} / crédit",
