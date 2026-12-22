@@ -31,7 +31,7 @@ const ES: AgencyDoc = {
   path: "/alternativa-agencia",
   title: "Alternativa a una agencia de prospección B2B | RevCognition",
   description:
-    "Cuánto cuesta una agencia de prospección en España (5 tarifas consultadas el 21/12/2026), cuánto cuesta RevCognition y cuándo te conviene más la agencia.",
+    "Cuánto cuesta una agencia de prospección en España (5 tarifas leídas el 21/12/2026), cuánto cuesta RevCognition y cuándo te conviene más la agencia.",
   back: "Inicio",
   h1: "Una alternativa a la agencia de prospección, para despachos que viven de la recomendación",
   summary: {
@@ -53,7 +53,7 @@ const ES: AgencyDoc = {
       ],
       note: "Comparación orientativa, elaborada con los precios publicados por cinco agencias españolas, consultados el 21/12/2026 en la web de cada una. Son precios de partida: el final depende del alcance. Solo indicamos el IVA cuando la agencia lo hace. La lista de agencias y las páginas consultadas están disponibles si las pides: support@revcognition.com.",
     },
-    // LEGAL cambio 1: sin la cifra del servicio de Mexico (moneda sin comprobar).
+    // LEGAL cambio 1: sin cifra del servicio de otro pais (moneda sin comprobar).
     {t: "p", text: "También hay servicios con cuotas menores que las de estas cinco agencias."},
     {t: "h2", text: "Cuánto cuesta RevCognition"},
     {t: "p", text: "1 crédito es 1 persona nueva que recibe tu primer correo. Los seguimientos, hasta completar 4 correos, no gastan más. Si el correo rebota, el crédito vuelve."},
@@ -68,7 +68,7 @@ const ES: AgencyDoc = {
       ],
     },
     {t: "p", text: "La cifra baja de cada fila sale del pack de 1.600 créditos, que cuesta 800 €. La alta, del pack de 100, que cuesta 80 €. A eso se suma un dominio de envío dedicado a tu empresa: 20 € al año, sin IVA. Los créditos no caducan mientras uses la cuenta."},
-    // LEGAL cambio 2: sin la cifra ni el calculo de 690.
+    // LEGAL cambio 2: sin la cifra ni el calculo del cruce de volumen.
     {
       t: "p",
       lead: "900 personas al mes es el máximo aproximado de una cuenta.",
