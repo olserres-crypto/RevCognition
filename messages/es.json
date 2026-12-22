@@ -237,7 +237,7 @@
     "whyPerCredit": "Qué pagas con cada crédito: un mensaje escrito para esa persona, que tú corriges y, por defecto, apruebas antes de que salga. Sale desde un dominio de envío dedicado a tu empresa y sus seis remitentes, que dejamos listos al empezar. Los seguimientos de la secuencia no gastan más crédito, y si el correo rebota, el crédito vuelve.",
     "perProspectIncludes": "Cada prospecto incluye: identificación, enriquecimiento con señales reales y secuencia completa (apertura, seguimiento, nuevo ángulo, cierre). Y, si la quieres, una landing page para cada campaña, escrita a partir de tu web.",
     "noCommitment": "Sin permanencia y sin suscripción. Los créditos no caducan mientras uses la cuenta. Lo único recurrente es el dominio de envío: 20 € al año. Si lo dejas, caduca y no se cobra nada más.",
-    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, escribes como máximo a 50 personas nuevas al día; a ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras.",
+    "pace": "El precio depende del ritmo de prospección que quieras. A velocidad de crucero, hasta 50 contactos nuevos al día laborable (unos 1.100 al mes). Los seguimientos a esos mismos contactos no cuentan aparte. A ese ritmo se llega de forma gradual, en unas 5 semanas de envío. Puedes bajar el ritmo o pausar cuando quieras.",
     "startPrice": "Probar es gratis. Para empezar a enviar: 100€ (sin IVA), el dominio de envío (20 € al año) más el primer pack de 100 créditos (80€). Los mensajes que apruebes en la prueba son los primeros en salir cuando tu dominio esté listo, tras revalidar cada contacto, y descuentan de esos créditos. Una agencia de prospección suele cobrar una cuota mensual: de 750 a 1.760 € de entrada, según las tarifas que publican 5 agencias (consultadas el 16/12/2026). Aquí pagas por persona contactada, según tu volumen, sin cuota mensual.",
     "noVat": "sin IVA",
     "qualifiedProspects": "{count} créditos",
@@ -277,7 +277,7 @@
     "fiscalNote": "Precios sin impuestos: el IVA u otros impuestos aplicables se añaden en factura según el país de tu empresa.",
     "ownList": "¿Tienes una base de prospectos propia? Puedes usarla directamente. El sistema la enriquece y genera los mensajes sobre ella.",
     "betaNote": "Una prueba por empresa, con el email de tu empresa. Abrimos 20 pruebas al mes; si se llenan, quedas en lista de espera y te avisamos por email.",
-    "packDuration": "A 50 personas nuevas al día, da para alrededor de un mes y medio; con un dominio nuevo, que sube poco a poco, unos dos meses.",
+    "packDuration": "A velocidad de crucero, hasta 50 contactos nuevos al día laborable (unos 1.100 al mes), da para alrededor de un mes y medio; con un dominio nuevo, que sube poco a poco, unos dos meses. Los seguimientos a esos mismos contactos no cuentan aparte.",
     "seeAll": "Ver la página de precios completa →"
   },
   "founder": {
@@ -501,7 +501,7 @@
         },
         {
           "title": "Tú eliges el ritmo de envío",
-          "body": "A velocidad de crucero, el sistema escribe a 50 personas nuevas al día, pero no hace falta llegar ahí: en Ajustes fijas un máximo diario más bajo, de 1 a 50. También puedes pausar la campaña cuando quieras, y tus buzones siguen calentándose mientras tanto. Si la pausa dura 7 días o más, al reanudarla los contactos nuevos vuelven a empezar poco a poco, con unos pocos al día, para cuidar la entrega."
+          "body": "A velocidad de crucero, hasta 50 contactos nuevos al día laborable (unos 1.100 al mes). Los seguimientos a esos mismos contactos no cuentan aparte. No hace falta llegar ahí: en Ajustes fijas un máximo diario más bajo, de 1 a 50. También puedes pausar la campaña cuando quieras, y tus buzones siguen calentándose mientras tanto. Si la pausa dura 7 días o más, al reanudarla los contactos nuevos vuelven a empezar poco a poco, con unos pocos al día, para cuidar la entrega."
         },
         {
           "title": "Cada respuesta, leída y clasificada",

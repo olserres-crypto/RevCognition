@@ -237,7 +237,7 @@
     "whyPerCredit": "Ce que vous payez avec chaque crédit : un message écrit pour cette personne, que vous corrigez et, par défaut, validez avant son départ. Il part d'un domaine d'envoi dédié à votre entreprise et de ses six expéditeurs, que nous préparons au démarrage. Les relances de la séquence ne consomment pas d'autre crédit, et si l'e-mail rebondit, le crédit revient.",
     "perProspectIncludes": "Chaque prospect inclut : identification, enrichissement avec des signaux réels et séquence complète (ouverture, relance, nouvel angle, clôture). Et, si vous le souhaitez, une landing page pour chaque campagne, rédigée à partir de votre site.",
     "noCommitment": "Sans engagement et sans abonnement. Les crédits n'expirent pas tant que vous utilisez le compte. Le seul coût récurrent est le domaine d'envoi : 20 € par an. Si vous arrêtez, il expire et rien d'autre n'est facturé.",
-    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, vous écrivez au maximum à 50 nouvelles personnes par jour ; ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.",
+    "pace": "Le prix dépend du rythme de prospection que vous souhaitez. En vitesse de croisière, jusqu'à 50 nouveaux contacts par jour ouvré (environ 1 100 par mois). Les relances à ces mêmes contacts ne comptent pas à part. Ce rythme s'atteint progressivement, en environ 5 semaines d'envoi. Vous pouvez ralentir ou mettre en pause quand vous voulez.",
     "startPrice": "L'essai est gratuit. Pour commencer à envoyer : 100 € (HT), le domaine d'envoi (20 € par an) plus le premier pack de 100 crédits (80 €). Les messages que vous validez pendant l'essai partent en premier dès que votre domaine est prêt, après une nouvelle vérification de chaque contact, et se déduisent de ces crédits. Une agence de prospection facture généralement un forfait mensuel : de 750 à 1 760 € pour commencer, selon les tarifs affichés par 5 agences (consultés le 16/12/2026). Ici, vous payez par personne contactée, selon votre volume, sans abonnement mensuel.",
     "noVat": "HT",
     "qualifiedProspects": "{count} crédits",
@@ -277,7 +277,7 @@
     "fiscalNote": "Prix hors taxes : la TVA ou toute autre taxe applicable est ajoutée sur la facture selon le pays de votre entreprise.",
     "ownList": "Vous avez déjà votre propre base de prospects ? Vous pouvez l'utiliser directement. Le système l'enrichit et génère les messages à partir de celle-ci.",
     "betaNote": "Un essai par entreprise, avec votre e-mail professionnel. Nous ouvrons 20 essais par mois ; s'ils sont tous pris, vous passez sur liste d'attente et nous vous prévenons par e-mail.",
-    "packDuration": "À 50 nouveaux prospects par jour, il dure environ un mois et demi ; avec un domaine neuf, qui monte en charge progressivement, environ deux mois.",
+    "packDuration": "En vitesse de croisière, jusqu'à 50 nouveaux contacts par jour ouvré (environ 1 100 par mois), il dure environ un mois et demi ; avec un domaine neuf, qui monte en charge progressivement, environ deux mois. Les relances à ces mêmes contacts ne comptent pas à part.",
     "seeAll": "Voir la page des tarifs →"
   },
   "founder": {
@@ -501,7 +501,7 @@
         },
         {
           "title": "Vous choisissez le rythme d'envoi",
-          "body": "En vitesse de croisière, le système écrit à 50 nouvelles personnes par jour, mais rien ne vous oblige à aller jusque-là : dans les Réglages, vous fixez un maximum quotidien plus bas, de 1 à 50. Vous pouvez aussi mettre la campagne en pause quand vous voulez, et vos boîtes continuent de chauffer pendant ce temps. Si la pause dure 7 jours ou plus, à la reprise les nouveaux contacts redémarrent progressivement, avec quelques-uns par jour, pour préserver la délivrabilité."
+          "body": "En vitesse de croisière, jusqu'à 50 nouveaux contacts par jour ouvré (environ 1 100 par mois). Les relances à ces mêmes contacts ne comptent pas à part. Rien ne vous oblige à aller jusque-là : dans les Réglages, vous fixez un maximum quotidien plus bas, de 1 à 50. Vous pouvez aussi mettre la campagne en pause quand vous voulez, et vos boîtes continuent de chauffer pendant ce temps. Si la pause dure 7 jours ou plus, à la reprise les nouveaux contacts redémarrent progressivement, avec quelques-uns par jour, pour préserver la délivrabilité."
         },
         {
           "title": "Chaque réponse, lue et classée",

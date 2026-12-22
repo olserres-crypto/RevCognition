@@ -237,7 +237,7 @@
     "whyPerCredit": "What each credit pays for: a message written for that person, which you correct and, by default, approve before it goes out. It's sent from a sending domain dedicated to your company and its six senders, which we get ready at the start. Follow-ups in the sequence use no extra credit, and if the email bounces, the credit comes back.",
     "perProspectIncludes": "Every prospect includes: identification, enrichment with real signals, and a full sequence (opener, follow-up, new angle, close). And, if you want it, a landing page for each campaign, written from your website.",
     "noCommitment": "No commitment, no subscription. Credits don't expire while you use the account. The only recurring cost is the sending domain: €20 a year. If you stop, it lapses and nothing else is charged.",
-    "pace": "The price depends on the prospecting pace you want. At cruising speed, you write to at most 50 new people a day; you reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like.",
+    "pace": "The price depends on the prospecting pace you want. At cruising speed, up to 50 new contacts per working day (about 1,100 a month). Follow-ups to those same contacts don't count separately. You reach that pace gradually, over about 5 weeks of sending. You can slow down or pause whenever you like.",
     "startPrice": "Trying it is free. To start sending: €100 (VAT excl.), the sending domain (€20 a year) plus the first pack of 100 credits (€80). The messages you approve in the trial are the first to go out once your domain is ready, after each contact is checked again, and they come out of those credits. A prospecting agency usually charges a monthly fee: €750 to €1,760 to start, according to the prices listed by 5 agencies (checked on 16/12/2026). Here, you pay per person contacted, according to your volume, with no monthly fee.",
     "noVat": "VAT excl.",
     "qualifiedProspects": "{count} credits",
@@ -277,7 +277,7 @@
     "fiscalNote": "Prices exclude tax: VAT or other applicable taxes are added to the invoice based on your company's country.",
     "ownList": "Already have your own prospect list? You can use it directly. The system enriches it and writes the messages on top of it.",
     "betaNote": "One trial per company, with your company email. We open 20 trials a month; if they fill up, you join the waiting list and we email you.",
-    "packDuration": "At 50 new people a day, it lasts about a month and a half; with a new domain, which ramps up gradually, about two months.",
+    "packDuration": "At cruising speed, up to 50 new contacts per working day (about 1,100 a month), it lasts about a month and a half; with a new domain, which ramps up gradually, about two months. Follow-ups to those same contacts don't count separately.",
     "seeAll": "See the full pricing page →"
   },
   "founder": {
@@ -501,7 +501,7 @@
         },
         {
           "title": "You choose the sending pace",
-          "body": "At cruising speed, the system writes to 50 new people a day, but you don't have to go that far: in Settings you set a lower daily maximum, from 1 to 50. You can also pause the campaign whenever you like, and your mailboxes keep warming up in the meantime. If the pause lasts 7 days or more, when you resume, new contacts start again gradually, with a few a day, to protect deliverability."
+          "body": "At cruising speed, up to 50 new contacts per working day (about 1,100 a month). Follow-ups to those same contacts don't count separately. You don't have to go that far: in Settings you set a lower daily maximum, from 1 to 50. You can also pause the campaign whenever you like, and your mailboxes keep warming up in the meantime. If the pause lasts 7 days or more, when you resume, new contacts start again gradually, with a few a day, to protect deliverability."
         },
         {
           "title": "Every reply, read and classified",
