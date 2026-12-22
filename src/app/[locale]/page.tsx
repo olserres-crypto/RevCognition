@@ -1,6 +1,5 @@
 import { Nav } from "@/components/sections/Nav";
 import { Hero } from "@/components/sections/Hero";
-import { Problem } from "@/components/sections/Problem";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { FeaturesGrid } from "@/components/sections/FeaturesGrid";
 import { Pricing } from "@/components/sections/Pricing";
@@ -24,7 +23,6 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
       <Nav />
       <main id="main">
         <Hero />
-        <Problem />
         <HowItWorks />
         <FeaturesGrid />
         <Pricing />

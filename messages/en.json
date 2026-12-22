@@ -74,43 +74,6 @@
       "unsubscribe": "Unsubscribe in every email"
     }
   },
-  "problem": {
-    "eyebrow": "The problem",
-    "heading": "How do you win clients beyond referrals today?",
-    "intro": "Each one costs you something: time, money or your reputation.",
-    "columns": {
-      "option": "Option",
-      "what": "What happens",
-      "cost": "What it costs you"
-    },
-    "rows": [
-      {
-        "label": "Your contact network",
-        "what": "You prospect when you have time, which is almost never.",
-        "cost": "€0",
-        "costNote": "It stops when you stop"
-      },
-      {
-        "label": "An agency",
-        "what": "You get reports, not meetings, and you never see what's sent in your name.",
-        "cost": "€750–1,760/month",
-        "costNote": "Entry price listed by 5 agencies (checked on 16/12/2026)"
-      },
-      {
-        "label": "A generic tool",
-        "what": "Either you're technical, or the messages go out with no context.",
-        "cost": "Subscription + hours of tuning",
-        "costNote": "Spam messages"
-      }
-    ],
-    "answer": {
-      "label": "RevCognition",
-      "what": "Finds prospects that fit, writes a message for each one, and sends nothing you haven't seen.",
-      "cost": "Trial: €0",
-      "costNote": "To send: from €100 ex. VAT (sending domain €20 a year + 100 credits).",
-      "link": "See pricing →"
-    }
-  },
   "howItWorks": {
     "eyebrow": "How it works",
     "heading": "Three steps, all of them free.",

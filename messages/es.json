@@ -74,43 +74,6 @@
       "unsubscribe": "Baja en cada correo"
     }
   },
-  "problem": {
-    "eyebrow": "El problema",
-    "heading": "¿Cómo consigues hoy clientes fuera de la recomendación?",
-    "intro": "Todas te cuestan algo: tiempo, dinero o tu reputación.",
-    "columns": {
-      "option": "Opción",
-      "what": "Qué pasa",
-      "cost": "Qué te cuesta"
-    },
-    "rows": [
-      {
-        "label": "Tu red de contactos",
-        "what": "Prospectas cuando tienes tiempo, que es casi nunca.",
-        "cost": "0€",
-        "costNote": "Se para cuando tú te paras"
-      },
-      {
-        "label": "Una agencia",
-        "what": "Recibes informes, no reuniones, y no ves qué se envía en tu nombre.",
-        "cost": "750–1.760 €/mes",
-        "costNote": "Precio de entrada que publican 5 agencias (consultado el 16/12/2026)"
-      },
-      {
-        "label": "Una herramienta genérica",
-        "what": "O eres técnico, o los mensajes salen sin contexto.",
-        "cost": "Suscripción + horas de ajuste",
-        "costNote": "Mensajes de spam"
-      }
-    ],
-    "answer": {
-      "label": "RevCognition",
-      "what": "Encuentra prospectos que encajan, escribe un mensaje para cada uno y no envía nada sin que lo veas.",
-      "cost": "Probar: 0 €",
-      "costNote": "Para enviar: desde 100 € sin IVA (dominio de envío 20 € al año + 100 créditos).",
-      "link": "Ver precios →"
-    }
-  },
   "howItWorks": {
     "eyebrow": "Cómo funciona",
     "heading": "Tres pasos, los tres gratis.",

@@ -74,43 +74,6 @@
       "unsubscribe": "Désinscription dans chaque e-mail"
     }
   },
-  "problem": {
-    "eyebrow": "Le problème",
-    "heading": "Comment trouvez-vous des clients en dehors du bouche-à-oreille ?",
-    "intro": "Toutes vous coûtent quelque chose : du temps, de l'argent ou votre réputation.",
-    "columns": {
-      "option": "Option",
-      "what": "Ce qui se passe",
-      "cost": "Ce que ça vous coûte"
-    },
-    "rows": [
-      {
-        "label": "Votre réseau de contacts",
-        "what": "Vous prospectez quand vous avez le temps, c'est-à-dire presque jamais.",
-        "cost": "0€",
-        "costNote": "Tout s'arrête quand vous vous arrêtez"
-      },
-      {
-        "label": "Une agence",
-        "what": "Vous recevez des rapports, pas des rendez-vous, et vous ne voyez pas ce qui est envoyé en votre nom.",
-        "cost": "750–1 760 €/mois",
-        "costNote": "Prix d'entrée affiché par 5 agences (consulté le 16/12/2026)"
-      },
-      {
-        "label": "Un outil générique",
-        "what": "Soit vous êtes technique, soit les messages partent sans contexte.",
-        "cost": "Abonnement + heures de réglage",
-        "costNote": "Des messages de spam"
-      }
-    ],
-    "answer": {
-      "label": "RevCognition",
-      "what": "Trouve les prospects qui correspondent, écrit un message pour chacun et n'envoie rien que vous n'ayez vu.",
-      "cost": "Essai : 0 €",
-      "costNote": "Pour envoyer : à partir de 100 € HT (domaine d'envoi 20 € par an + 100 crédits).",
-      "link": "Voir les tarifs →"
-    }
-  },
   "howItWorks": {
     "eyebrow": "Comment ça marche",
     "heading": "Trois étapes, toutes gratuites.",
