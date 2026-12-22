@@ -1,6 +1,8 @@
 import createMiddleware from 'next-intl/middleware';
 import {NextResponse, type NextRequest} from 'next/server';
 import {RGPD_FR_PATH, routing} from './i18n/routing';
+
+const AGENCY_PUBLIC_PATHS = ['/alternativa-agencia-prospeccion', '/prospecting-agency-alternative'];
 import {SECURITY_HEADERS} from './lib/security-headers';
 
 // localeDetection por defecto = true → detecta Accept-Language en la primera
@@ -32,6 +34,8 @@ export default function middleware(request: NextRequest) {
     // B-2970: pagina solo en frances. next-intl anuncia los tres idiomas en la cabecera `Link`, y los
     // otros dos dan 404; el hreflang correcto va en el HTML (buildAlternates).
     if (pathname.endsWith(RGPD_FR_PATH)) response.headers.delete('Link');
+    // B-2973: la de agencias existe en es y en; en fr da 404, asi que tampoco se anuncia en la cabecera `Link`.
+    if (AGENCY_PUBLIC_PATHS.some((p) => pathname.endsWith(p))) response.headers.delete('Link');
   }
   for (const {key, value} of SECURITY_HEADERS) response.headers.set(key, value);
   return response;

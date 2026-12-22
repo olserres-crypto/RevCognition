@@ -6,6 +6,9 @@ import { Logo } from "@/components/ui/Logo";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 import { RGPD_FR } from "@/lib/rgpd-fr";
 
+// B-2973: texto del enlace; solo en es y en, como la pagina (no va en messages/*.json: parity exige los 3 idiomas).
+const AGENCY_LINK = { es: "Alternativa a una agencia", en: "Agency alternative" } as const;
+
 // P1388: sin la linea «Actualizado el …» (B-2966), que rompia el pie; la fecha va en el
 // sitemap y en el JSON-LD de cada pagina (<PageDateJsonLd>).
 export function Footer() {
@@ -40,6 +43,15 @@ export function Footer() {
               className="px-2 py-2 rounded-md hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"
             >
               {RGPD_FR.footer}
+            </Link>
+          )}
+          {/* B-2973: la pagina de agencias solo existe en español (agencias de España) e inglés (Reino Unido). */}
+          {(locale === "es" || locale === "en") && (
+            <Link
+              href="/alternativa-agencia"
+              className="px-2 py-2 rounded-md hover:text-[var(--color-ink)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-warm)] focus-visible:ring-offset-2"
+            >
+              {AGENCY_LINK[locale]}
             </Link>
           )}
           <Link

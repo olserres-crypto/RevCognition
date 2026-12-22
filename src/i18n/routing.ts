@@ -21,12 +21,14 @@ export const routing = defineRouting({
     '/cookies': '/cookies',
     '/opt-out': '/opt-out',
     '/gracias': '/gracias',
-    '/rgpd-francia': RGPD_FR_PATH
+    '/rgpd-francia': RGPD_FR_PATH,
+    // B-2973: «alternativa a una agencia», solo es (agencias de Espana) y en (Reino Unido). El valor de fr no se usa (ONLY_IN).
+    '/alternativa-agencia': {es: '/alternativa-agencia-prospeccion', en: '/prospecting-agency-alternative', fr: '/alternativa-agencia-prospeccion'}
   }
 });
 
 // Paginas que existen solo en algunos idiomas: en los demas dan 404 y no se anuncian (hreflang, sitemap).
-const ONLY_IN: Record<string, readonly string[]> = {'/rgpd-francia': ['fr']};
+const ONLY_IN: Record<string, readonly string[]> = {'/rgpd-francia': ['fr'], '/alternativa-agencia': ['es', 'en']};
 
 /** Idiomas en los que existe una ruta interna. */
 export function localesFor(path: string): readonly string[] {

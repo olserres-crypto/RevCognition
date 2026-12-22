@@ -3,7 +3,7 @@
 // `trial` (1480A, B2): boton de la prueba bajo el titulo de /precios, aparte de los de los packs.
 const APP_URL = "https://app.revcognition.com";
 
-export type CtaPlace = "hero" | "nav" | "pricing" | "final" | "trial";
+export type CtaPlace = "hero" | "nav" | "pricing" | "final" | "trial" | "agencia";
 
 export function appUrl(path: string, place: CtaPlace, extra: Record<string, string> = {}) {
   const params = new URLSearchParams({

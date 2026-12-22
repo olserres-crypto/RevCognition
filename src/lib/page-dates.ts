@@ -18,4 +18,6 @@ export const PAGE_DATES: Record<string, string> = {
   "/opt-out": "2026-10-13",
   // B-2970: FECHA PROVISIONAL (20-dic). Es la unica: la linea «Dernière mise à jour» sale de aqui.
   "/rgpd-francia": "2026-12-20",
+  // B-2973: FECHA PROVISIONAL (22-dic, dia de la vista previa). Se cambia el dia que se publique.
+  "/alternativa-agencia": "2026-12-22",
 };
