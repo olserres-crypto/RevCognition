@@ -93,8 +93,8 @@
       {
         "label": "Una agencia",
         "what": "Recibes informes, no reuniones, y no ves qué se envía en tu nombre.",
-        "cost": "Desde 1.500 €/mes",
-        "costNote": "8 de las 12 agencias que publican una cuota mensual de correo parten de 1.500 € o más (consultadas el 21 y 22/12/2026)"
+        "cost": "8 de 12: 1.500 €/mes o más",
+        "costNote": "Entre las 12 agencias que publican una cuota mensual de correo (consultadas el 21 y 22/12/2026)"
       },
       {
         "label": "Una herramienta genérica",

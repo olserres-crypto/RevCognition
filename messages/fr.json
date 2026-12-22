@@ -93,8 +93,8 @@
       {
         "label": "Une agence",
         "what": "Vous recevez des rapports, pas des rendez-vous, et vous ne voyez pas ce qui est envoyé en votre nom.",
-        "cost": "Dès 1 500 €/mois",
-        "costNote": "8 des 12 agences qui affichent un forfait mensuel pour l'e-mail démarrent à 1 500 € ou plus (consultées les 21 et 22/12/2026)"
+        "cost": "8 sur 12 : 1 500 €/mois ou plus",
+        "costNote": "Parmi les 12 agences qui affichent un forfait mensuel pour l'e-mail (consultées les 21 et 22/12/2026)"
       },
       {
         "label": "Un outil générique",

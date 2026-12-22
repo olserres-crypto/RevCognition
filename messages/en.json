@@ -93,8 +93,8 @@
       {
         "label": "An agency",
         "what": "You get reports, not meetings, and you never see what's sent in your name.",
-        "cost": "From €1,500/month",
-        "costNote": "8 of the 12 agencies that list a monthly email fee start at €1,500 or more (checked on 21 and 22/12/2026)"
+        "cost": "8 of 12: €1,500/month or more",
+        "costNote": "Among the 12 agencies that list a monthly email fee (checked on 21 and 22/12/2026)"
       },
       {
         "label": "A generic tool",
