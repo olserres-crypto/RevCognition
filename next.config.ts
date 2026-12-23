@@ -32,6 +32,9 @@ const nextConfig: NextConfig = {
       // el 2026-10-03 y Search Console la tiene indexada. 301 directo a la app, tambien desde /es/terms.
       {source: "/terms", destination: `${APP_URL}/terms`, statusCode: 301},
       {source: "/:locale(es|en|fr)/terms", destination: `${APP_URL}/terms`, statusCode: 301},
+      // Search Console: /$ (simbolo dolar literal, ruido de un enlace mal escrito) da 404. 301 a la portada.
+      {source: "/$", destination: "/", statusCode: 301},
+      {source: "/%24", destination: "/", statusCode: 301},
     ];
   },
 };
