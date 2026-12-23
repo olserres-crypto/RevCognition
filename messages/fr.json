@@ -674,7 +674,7 @@
     "eyebrow": "Politique de confidentialité",
     "heading": "Nous traitons vos données comme nous aimerions que l'on traite les nôtres.",
     "intro": "Un texte en langage clair. Si vous avez besoin de la version juridique complète ou souhaitez exercer l'un de vos droits, écrivez-nous à <email>privacy@revcognition.com</email>.",
-    "version": "Version 2.6 · 18 décembre 2026",
+    "version": "Version 2.7 · 23 décembre 2026",
     "backLink": "← Retour à l'accueil",
     "sections": [
       {
@@ -692,6 +692,10 @@
           {
             "label": "Données de paiement",
             "body": "(traitées par Stripe, non stockées par nous) : pour exécuter le paiement des packs souscrits depuis l'application."
+          },
+          {
+            "label": "Justificatif fiscal.",
+            "body": "Si cela est nécessaire pour appliquer la TVA, nous vous demandons votre numéro d'identification fiscale ou un document justifiant votre activité. Nous le conservons avec vos factures, pendant la durée légale comptable."
           },
           {
             "label": "Base de contacts professionnels.",

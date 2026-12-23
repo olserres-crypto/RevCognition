@@ -674,7 +674,7 @@
     "eyebrow": "Privacy policy",
     "heading": "We treat your data the way we'd want ours treated.",
     "intro": "Written in plain language. If you need the full legal version or want to exercise any of your rights, write to us at <email>privacy@revcognition.com</email>.",
-    "version": "Version 2.6 · 18 December 2026",
+    "version": "Version 2.7 · 23 December 2026",
     "backLink": "← Back to home",
     "sections": [
       {
@@ -692,6 +692,10 @@
           {
             "label": "Payment data",
             "body": "(processed by Stripe, not stored by us): to process payment for the packs purchased in the app."
+          },
+          {
+            "label": "Tax evidence.",
+            "body": "Where needed to apply VAT, we ask for your tax identification number or a document proving your business activity. We keep it with your invoices, for the statutory accounting retention period."
           },
           {
             "label": "Professional contact database.",
